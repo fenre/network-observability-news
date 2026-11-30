@@ -1,5 +1,34 @@
 [
   {
+    "id": "e4e54bb494f75e94",
+    "title": "2027 Activity Plan published",
+    "url": "https://blog.apnic.net/2026/11/26/2027-activity-plan-published/",
+    "canonicalUrl": "https://blog.apnic.net/2026/11/26/2027-activity-plan-published",
+    "source": {
+      "id": "apnic-blog",
+      "name": "APNIC Blog",
+      "homepage": "https://blog.apnic.net"
+    },
+    "author": "Jia Rong Low",
+    "publishedAt": "2026-11-26T06:38:59+00:00",
+    "fetchedAt": "2026-11-30T05:31:46+00:00",
+    "topics": [],
+    "tags": [],
+    "categories": [
+      "product-release",
+      "standards"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "The 2027 APNIC Activity Plan is now available.",
+    "summarySource": "extractive",
+    "clusterId": "e4e54bb494f75e94",
+    "lang": "en",
+    "license": null,
+    "attribution": "via APNIC Blog"
+  },
+  {
     "id": "170ba12c1bada862",
     "title": "Introducing Search for Agents",
     "url": "https://blog.cloudflare.com/search-for-agents/",
@@ -55,12 +84,40 @@
     "audiences": [
       "global"
     ],
-    "summary": "Release notes for Splunk Enterprise Security Splunk",
+    "summary": "Release notes for Splunk Enterprise Security - Splunk",
     "summarySource": "extractive",
     "clusterId": "a72bd4a7853e2e3f",
     "lang": "en",
     "license": null,
     "attribution": "via Splunk (Google News)"
+  },
+  {
+    "id": "b2444db8cb00572f",
+    "title": "The model inside the server: Network design for inference on a few GPU nodes",
+    "url": "https://blog.apnic.net/2026/11/25/the-model-inside-the-server-network-design-for-inference-on-a-few-gpu-nodes/",
+    "canonicalUrl": "https://blog.apnic.net/2026/11/25/the-model-inside-the-server-network-design-for-inference-on-a-few-gpu-nodes",
+    "source": {
+      "id": "apnic-blog",
+      "name": "APNIC Blog",
+      "homepage": "https://blog.apnic.net"
+    },
+    "author": "Sabina Anja",
+    "publishedAt": "2026-11-25T06:11:44+00:00",
+    "fetchedAt": "2026-11-30T05:31:46+00:00",
+    "topics": [],
+    "tags": [],
+    "categories": [
+      "news"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "Small AI inference deployments do not necessarily need the expensive network architecture of a large training cluster. When a model fits within each GPU server, existing data centre networks can often handle the workload with careful attention to uplinks, reverse proxies, model transfers, and QoS.",
+    "summarySource": "extractive",
+    "clusterId": "b2444db8cb00572f",
+    "lang": "en",
+    "license": null,
+    "attribution": "via APNIC Blog"
   },
   {
     "id": "93ccc28030e9e756",
@@ -117,6 +174,34 @@
     "audiences": [
       "global"
     ]
+  },
+  {
+    "id": "667fc3472e291a81",
+    "title": "Solar PV for Internet resilience (Part 3): Installing and operating your system",
+    "url": "https://blog.apnic.net/2026/11/24/solar-pv-for-internet-resilience-part-3-installing-and-operating-your-system/",
+    "canonicalUrl": "https://blog.apnic.net/2026/11/24/solar-pv-for-internet-resilience-part-3-installing-and-operating-your-system",
+    "source": {
+      "id": "apnic-blog",
+      "name": "APNIC Blog",
+      "homepage": "https://blog.apnic.net"
+    },
+    "author": "Ulrich Speidel",
+    "publishedAt": "2026-11-23T22:51:47+00:00",
+    "fetchedAt": "2026-11-30T05:31:46+00:00",
+    "topics": [],
+    "tags": [],
+    "categories": [
+      "news"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "Guest Post: Installation is only the beginning of a successful solar PV project. Careful commissioning, ongoing monitoring, and learning how your system behaves are essential to achieving long-term reliability and resilience.",
+    "summarySource": "extractive",
+    "clusterId": "667fc3472e291a81",
+    "lang": "en",
+    "license": null,
+    "attribution": "via APNIC Blog"
   },
   {
     "id": "64195d5006c97664",
@@ -329,6 +414,34 @@
     "attribution": "via AiThority (Google News)"
   },
   {
+    "id": "eadfc0c446c85b24",
+    "title": "The supply chain risk beneath our network services: Maybe it’s us",
+    "url": "https://blog.apnic.net/2026/11/23/the-supply-chain-risk-beneath-our-network-services-maybe-its-us/",
+    "canonicalUrl": "https://blog.apnic.net/2026/11/23/the-supply-chain-risk-beneath-our-network-services-maybe-its-us",
+    "source": {
+      "id": "apnic-blog",
+      "name": "APNIC Blog",
+      "homepage": "https://blog.apnic.net"
+    },
+    "author": "George Michaelson",
+    "publishedAt": "2026-11-23T05:39:14+00:00",
+    "fetchedAt": "2026-11-30T05:31:46+00:00",
+    "topics": [],
+    "tags": [],
+    "categories": [
+      "security"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "A vulnerability does not have to exist in BGP, DNS, or another application to put those services at risk. Vulnerabilities in the underlying network stack remind operators that dependencies they rarely think about can become part of their attack surface.",
+    "summarySource": "extractive",
+    "clusterId": "eadfc0c446c85b24",
+    "lang": "en",
+    "license": null,
+    "attribution": "via APNIC Blog"
+  },
+  {
     "id": "f93ea93941f60201",
     "title": "How Cloudflare WAF protects against ruby2shell (CVE-2026-132825)",
     "url": "https://blog.cloudflare.com/ruby2shell-waf-protection/",
@@ -509,12 +622,12 @@
   },
   {
     "id": "56ac863aeb02d60f",
-    "title": "Monitor Valkey clusters with OpenTelemetry metrics in Amazon ElastiCache - Amazon Web Services (AWS)",
+    "title": "Monitor Valkey clusters with OpenTelemetry metrics in Amazon ElastiCache - Amazon Web Services",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT19Oc0lIb1Vma2JHVDNLTXVyZUx4eE9JMC1PTElSMzlyTjBhN3VTeWZHNnl4NE85c0ZhR2ZuT01wYWk3TFZ0LXM3dW82UmpCNUd2SlhYbHFpNTE5TkdWNl9yX0hKcGxDamFBN1RXUm9jemZhNjhzR2hfSC1RTFB0aThfR1JHbjFTdHF3a1cyS1V6WFhIbS0zV29aVV9hU3JKS3Q1WFEycW9wdGF2RzBLSA?oc=5",
     "canonicalUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT19Oc0lIb1Vma2JHVDNLTXVyZUx4eE9JMC1PTElSMzlyTjBhN3VTeWZHNnl4NE85c0ZhR2ZuT01wYWk3TFZ0LXM3dW82UmpCNUd2SlhYbHFpNTE5TkdWNl9yX0hKcGxDamFBN1RXUm9jemZhNjhzR2hfSC1RTFB0aThfR1JHbjFTdHF3a1cyS1V6WFhIbS0zV29aVV9hU3JKS3Q1WFEycW9wdGF2RzBLSA?oc=5",
     "source": {
       "id": "gnews-opentelemetry-network",
-      "name": "Amazon Web Services (AWS)",
+      "name": "Amazon Web Services",
       "homepage": "https://news.google.com/search?q=OpenTelemetry%20network"
     },
     "author": null,
@@ -532,12 +645,12 @@
     "audiences": [
       "global"
     ],
-    "summary": "Monitor Valkey clusters with OpenTelemetry metrics in Amazon ElastiCache Amazon Web Services (AWS)",
+    "summary": "Monitor Valkey clusters with OpenTelemetry metrics in Amazon ElastiCache Amazon Web Services",
     "summarySource": "extractive",
     "clusterId": "56ac863aeb02d60f",
     "lang": "en",
     "license": null,
-    "attribution": "via Amazon Web Services (AWS) (Google News)"
+    "attribution": "via Amazon Web Services (Google News)"
   },
   {
     "id": "31c1af491332501a",
@@ -562,7 +675,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "SPL2 release notes Splunk",
+    "summary": "SPL2 release notes - Splunk",
     "summarySource": "extractive",
     "clusterId": "31c1af491332501a",
     "lang": "en",
@@ -709,13 +822,14 @@
       "splunk"
     ],
     "tags": [
-      "splunk-enterprise",
       "10.4",
-      "release-notes"
+      "enterprise-security",
+      "release-notes",
+      "splunk-enterprise"
     ],
     "categories": [
       "product-release",
-      "tutorial"
+      "security"
     ],
     "audiences": [
       "global"
@@ -1587,7 +1701,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "SIDN publishes RSSAC002 traffic metrics for .nl",
+    "summary": "Guest Post: SIDN Labs shares insight into traffic to the authoritative .nl nameservers.",
     "summarySource": "extractive",
     "clusterId": "0372e4d6836a13e9",
     "lang": "en",
@@ -1934,7 +2048,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "What's new | Splunk Cloud Platform (last updated 2026-11-08T15:22:50.733Z) Splunk",
+    "summary": "What's new | Splunk Cloud Platform (last updated 2026-11-08T15:22:50.733Z) - Splunk",
     "summarySource": "extractive",
     "clusterId": "c46f361650e66ff8",
     "lang": "en",
@@ -1964,7 +2078,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Welcome to Splunk Cloud Platform | Splunk Cloud Platform (last updated 2026-11-08T15:22:50.733Z) Splunk",
+    "summary": "Welcome to Splunk Cloud Platform | Splunk Cloud Platform (last updated 2026-11-08T15:22:50.733Z) - Splunk",
     "summarySource": "extractive",
     "clusterId": "478f95e024c4d847",
     "lang": "en",
@@ -2056,7 +2170,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Install Splunk Enterprise Splunk",
+    "summary": "Install Splunk Enterprise - Splunk",
     "summarySource": "extractive",
     "clusterId": "6ec9bedef15e07c8",
     "lang": "en",
@@ -2204,7 +2318,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Set up and use HTTP Event Collector in Splunk Web | Splunk Cloud Platform (last updated 2026-11-06T23:24:16.390Z) Splunk",
+    "summary": "Set up and use HTTP Event Collector in Splunk Web | Splunk Cloud Platform (last updated 2026-11-06T23:24:16.390Z) - Splunk",
     "summarySource": "extractive",
     "clusterId": "335c8197b35960c9",
     "lang": "en",
@@ -2224,7 +2338,9 @@
     "author": "Xavier Marjou",
     "publishedAt": "2026-11-06T00:04:21+00:00",
     "fetchedAt": "2026-11-06T04:32:12+00:00",
-    "topics": [],
+    "topics": [
+      "network-observability"
+    ],
     "tags": [],
     "categories": [
       "news"
@@ -2232,7 +2348,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "PCAP-LM: Helping AI assistants read network traffic",
+    "summary": "Guest Post: Packet captures are the ground truth of network operations, but analysing them is slow, requires specialist expertise, and does not scale. PCAP-LM rewrites captures into a form that AI assistants can read, helping address that mismatch.",
     "summarySource": "extractive",
     "clusterId": "3f9f09ab48b1c565",
     "lang": "en",
@@ -2975,7 +3091,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "[Podcast] Quad9 — Measurement in the privacy-preserving public DNS service",
+    "summary": "Darren Kara discusses how the Quad9 Public DNS server balances privacy, measurement, and global threat intelligence to help protect users from malicious destinations.",
     "summarySource": "extractive",
     "clusterId": "ab31e938a36f1077",
     "lang": "en",
@@ -3212,7 +3328,8 @@
     "publishedAt": "2026-10-27T22:32:41+00:00",
     "fetchedAt": "2026-10-28T03:24:20+00:00",
     "topics": [
-      "cisco-data-fabric"
+      "cisco-data-fabric",
+      "network-observability"
     ],
     "tags": [],
     "categories": [
@@ -3221,7 +3338,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "The EVPN trust challenge: How to detect and contain internal MAC hijacks",
+    "summary": "Guest Post: EVPN MAC mobility enables seamless workload movement, but it can also amplify the impact of MAC spoofing. A forged MAC address can redirect traffic across the fabric through BGP, making access-layer controls, route-reflector visibility, and MAC-move monitoring critical defences.",
     "summarySource": "extractive",
     "clusterId": "fec94df3d33a86c8",
     "lang": "en",
@@ -4593,7 +4710,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Deploy and upgrade Splunk Enterprise Security - Splunk Help",
+    "summary": "Deploy and upgrade Splunk Enterprise Security Splunk Help",
     "summarySource": "extractive",
     "clusterId": "7e4a3a46646c71e1",
     "lang": "en",
@@ -4684,7 +4801,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Overview of threat intelligence in Splunk Enterprise Security - Splunk",
+    "summary": "Overview of threat intelligence in Splunk Enterprise Security Splunk",
     "summarySource": "extractive",
     "clusterId": "09f22d91dcb2e4d7",
     "lang": "en",
@@ -4708,9 +4825,9 @@
       "splunk"
     ],
     "tags": [
+      "splunk-enterprise",
       "10.4",
-      "release-notes",
-      "splunk-enterprise"
+      "release-notes"
     ],
     "categories": [
       "product-release",
@@ -5216,7 +5333,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Elevating Public Sector Data Security: Edge and Ingest Processors with SPL2 and Splunk AI Assistant Achieve FedRAMP High - Splunk",
+    "summary": "Elevating Public Sector Data Security: Edge and Ingest Processors with SPL2 and Splunk AI Assistant Achieve FedRAMP High Splunk",
     "summarySource": "extractive",
     "clusterId": "71936385c4a8ce8b",
     "lang": "en",
@@ -5248,7 +5365,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Troubleshooting MySQL with OpenTelemetry Metrics - Oracle Blogs",
+    "summary": "Troubleshooting MySQL with OpenTelemetry Metrics Oracle Blogs",
     "summarySource": "extractive",
     "clusterId": "33d9d9319238afe7",
     "lang": "en",
@@ -7192,7 +7309,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "IBM SevOne - Enterprise network performance monitoring yespress.io",
+    "summary": "IBM SevOne - Enterprise network performance monitoring - yespress.io",
     "summarySource": "extractive",
     "clusterId": "c33fe6b60659d2d6",
     "lang": "en",
@@ -8399,11 +8516,11 @@
       "splunk"
     ],
     "tags": [
-      "splunk-enterprise",
-      "splunk-cloud",
       "10.4",
+      "dashboard-studio",
       "federated-search",
-      "dashboard-studio"
+      "splunk-cloud",
+      "splunk-enterprise"
     ],
     "categories": [
       "product-release"
@@ -8469,13 +8586,12 @@
       "splunk"
     ],
     "tags": [
-      "splunk-enterprise",
       "10.4",
-      "release-notes"
+      "release-notes",
+      "splunk-enterprise"
     ],
     "categories": [
-      "product-release",
-      "tutorial"
+      "product-release"
     ],
     "summary": "Splunk Enterprise 10.4 release notes: Federated Search, Dashboard Studio visualization enhancements, consolidated Data Management, modern navigation, SPL2 pre-built pipeline templates, FIPS 140-3 for Edge Processor, and scalability/resilience improvements. Use this page when briefing customers on upgrade scope.",
     "summarySource": "curated",
@@ -8510,7 +8626,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Quick Reference for SPL2 | Splunk Enterprise, Splunk Cloud Platform (last updated 2026-09-30T17:04:29.904Z) - Splunk",
+    "summary": "Quick Reference for SPL2 | Splunk Enterprise, Splunk Cloud Platform (last updated 2026-09-30T17:04:29.904Z) Splunk",
     "summarySource": "extractive",
     "clusterId": "776f5ce51945a1b4",
     "lang": "en",
@@ -10230,7 +10346,7 @@
       "global",
       "nordics"
     ],
-    "summary": "Cyber Round Up: AI Risks Get Real, Agents Take On More UC Today",
+    "summary": "Cyber Round Up: AI Risks Get Real, Agents Take On More - UC Today",
     "summarySource": "extractive",
     "clusterId": "3cea95a5a02a66b4",
     "lang": "en",
@@ -10372,7 +10488,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Kubernetes Network Policy: 12 Steps to Zero Trust [2026] - shattered.io",
+    "summary": "Kubernetes Network Policy: 12 Steps to Zero Trust [2026] shattered.io",
     "summarySource": "extractive",
     "clusterId": "cfdad6a70f3514f6",
     "lang": "en",
@@ -10903,8 +11019,7 @@
     "publishedAt": "2026-09-15T07:00:00+00:00",
     "fetchedAt": "2026-10-22T02:45:28+00:00",
     "topics": [
-      "splunk",
-      "network-observability"
+      "splunk"
     ],
     "tags": [],
     "categories": [
@@ -10913,7 +11028,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Cisco brings Splunk AI on premises, expands agent observability, monitors token costs Network World",
+    "summary": "Cisco brings Splunk AI on premises, expands agent observability, monitors token costs - Network World",
     "summarySource": "extractive",
     "clusterId": "696cf3e533059832",
     "lang": "en",
@@ -10969,7 +11084,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Top 10 Best Kubernetes Security Tools in 2026 CyberSecurityNews",
+    "summary": "Top 10 Best Kubernetes Security Tools in 2026 - CyberSecurityNews",
     "summarySource": "extractive",
     "clusterId": "3a02f800a8aa60bf",
     "lang": "en",
@@ -12710,38 +12825,6 @@
     "attribution": "via Splunk (Google News)"
   },
   {
-    "id": "686c315836109e08",
-    "title": "The 10 Best Splunk SOAR Alternatives in 2026: Compared Before the Python Playbook Migration - Security Boulevard",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUjFPeVZ1b1pVUFhaYVNZLUJ3VUk2Smc3NzZBVmJVV1l0eWtQd0tXZVVGQVRQTTdtcUFQZExVVEItOW9ScjgxamJNTmdpM2paTGdyaktDa1EwRWFWRjloSWo4blV2R09EQk1HeGlzSEprMzJtUzJXV0VBaUNPX3drNmlSekhlYkpZN3F5RF9rSm9vRHFFYXJNNzhXWjIwX19XVjRZeHZLbG1oclQ5UkdKZW53SmhacThqa2pXYmhiUkd2ZTNOMW8weg?oc=5",
-    "canonicalUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUjFPeVZ1b1pVUFhaYVNZLUJ3VUk2Smc3NzZBVmJVV1l0eWtQd0tXZVVGQVRQTTdtcUFQZExVVEItOW9ScjgxamJNTmdpM2paTGdyaktDa1EwRWFWRjloSWo4blV2R09EQk1HeGlzSEprMzJtUzJXV0VBaUNPX3drNmlSekhlYkpZN3F5RF9rSm9vRHFFYXJNNzhXWjIwX19XVjRZeHZLbG1oclQ5UkdKZW53SmhacThqa2pXYmhiUkd2ZTNOMW8weg?oc=5",
-    "source": {
-      "id": "gnews-splunk-es-soar",
-      "name": "Security Boulevard",
-      "homepage": "https://news.google.com/search?q=Splunk%20Enterprise%20Security"
-    },
-    "author": null,
-    "publishedAt": "2026-09-01T01:26:19+00:00",
-    "fetchedAt": "2026-09-01T02:56:23+00:00",
-    "topics": [
-      "splunk"
-    ],
-    "tags": [
-      "splunk-soar"
-    ],
-    "categories": [
-      "security"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "The 10 Best Splunk SOAR Alternatives in 2026: Compared Before the Python Playbook Migration - Security Boulevard",
-    "summarySource": "extractive",
-    "clusterId": "686c315836109e08",
-    "lang": "en",
-    "license": null,
-    "attribution": "via Security Boulevard (Google News)"
-  },
-  {
     "id": "6ae37150f8034b95",
     "title": "What's New in Splunk Enterprise Security (ES) 8.6 - Splunk Community",
     "url": "https://docs.splunk.com/Documentation/Splunk/10.4.0/WhatsNew/Overview",
@@ -13354,12 +13437,13 @@
       "splunk"
     ],
     "tags": [
+      "splunk-enterprise",
       "10.4",
-      "release-notes",
-      "splunk-enterprise"
+      "release-notes"
     ],
     "categories": [
-      "product-release"
+      "product-release",
+      "tutorial"
     ],
     "audiences": [
       "global"
