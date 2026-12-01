@@ -1,5 +1,35 @@
 [
   {
+    "id": "ca5d3e830d7812c0",
+    "title": "Post-quantum cryptography is still safe",
+    "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+    "canonicalUrl": "https://blog.cloudflare.com/pq-is-still-safe",
+    "source": {
+      "id": "cloudflare-blog",
+      "name": "Cloudflare Blog",
+      "homepage": "https://blog.cloudflare.com"
+    },
+    "author": "JP Aumasson",
+    "publishedAt": "2026-12-01T01:04:14+00:00",
+    "fetchedAt": "2026-12-01T08:21:15+00:00",
+    "topics": [
+      "network-observability"
+    ],
+    "tags": [],
+    "categories": [
+      "tutorial"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy. Your encrypted data and Internet connections are still safe.",
+    "summarySource": "extractive",
+    "clusterId": "ca5d3e830d7812c0",
+    "lang": "en",
+    "license": null,
+    "attribution": "via Cloudflare Blog"
+  },
+  {
     "id": "0d8b18cc99f2eb11",
     "title": "Secure innovation in financial services: Building lasting trust in the AI era",
     "url": "https://blogs.cisco.com/networking/secure-innovation-in-financial-services-building-lasting-trust-in-the-ai-era/",
@@ -43,9 +73,7 @@
     "author": "Evan Typanski",
     "publishedAt": "2026-11-30T17:00:00+00:00",
     "fetchedAt": "2026-11-30T17:57:57+00:00",
-    "topics": [
-      "network-observability"
-    ],
+    "topics": [],
     "tags": [],
     "categories": [
       "tutorial"
@@ -53,7 +81,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Zeek is security software, and as such, it should not be the weak link in anyone’s security stack. The Zeek team has a longstanding history of proactively finding and fixing bugs, with OSS-fuzz, multiple sanitizers in CI, mandatory code review, and a formal security reporting process. In the age of Large Language Models (LLMs), we’ve […]",
+    "summary": "90 Days Later: a First Look at LLM Scans of Zeek",
     "summarySource": "extractive",
     "clusterId": "bb3fad60c5bda710",
     "lang": "en",
@@ -113,7 +141,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "2027 Activity Plan published",
+    "summary": "The 2027 APNIC Activity Plan is now available.",
     "summarySource": "extractive",
     "clusterId": "e4e54bb494f75e94",
     "lang": "en",
@@ -133,21 +161,17 @@
     "author": "Bartłomiej Płotka (@bwplotka), Jan Fajerski (@jan--f)",
     "publishedAt": "2026-11-26T00:00:00+00:00",
     "fetchedAt": "2026-11-30T17:57:57+00:00",
-    "topics": [
-      "network-observability"
-    ],
+    "topics": [],
     "tags": [
       "grafana"
     ],
     "categories": [
-      "product-release",
-      "tutorial",
-      "research"
+      "news"
     ],
     "audiences": [
       "global"
     ],
-    "summary": "At the November 2026 Prometheus DevSummit , the Prometheus community reached consensus on PROM-116: Horizontally scalable Prometheus in Rust and merged the proposal. Let's get the most important expectation straight right at the top. No, Prometheus is not being rewritten in Rust next month, and Go prometheus/prometheus is not going anywhere.",
+    "summary": "Exploring Distributed Prometheus.rs: Horizontally Scalable Metrics in Rust",
     "summarySource": "extractive",
     "clusterId": "ed118398e6d6a3f3",
     "lang": "en",
@@ -238,7 +262,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "The model inside the server: Network design for inference on a few GPU nodes",
+    "summary": "Small AI inference deployments do not necessarily need the expensive network architecture of a large training cluster. When a model fits within each GPU server, existing data centre networks can often handle the workload with careful attention to uplinks, reverse proxies, model transfers, and QoS.",
     "summarySource": "extractive",
     "clusterId": "b2444db8cb00572f",
     "lang": "en",
@@ -319,7 +343,7 @@
     "fetchedAt": "2026-05-31T10:48:25+00:00",
     "topics": [],
     "tags": [],
-    "summary": "2026 network outage report and internet health check Network World",
+    "summary": "2026 network outage report and internet health check - Network World",
     "summarySource": "extractive",
     "clusterId": "b371ae0584668e9d",
     "lang": "en",
@@ -353,7 +377,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Solar PV for Internet resilience (Part 3): Installing and operating your system",
+    "summary": "Guest Post: Installation is only the beginning of a successful solar PV project. Careful commissioning, ongoing monitoring, and learning how your system behaves are essential to achieving long-term reliability and resilience.",
     "summarySource": "extractive",
     "clusterId": "667fc3472e291a81",
     "lang": "en",
@@ -597,7 +621,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "The supply chain risk beneath our network services: Maybe it’s us",
+    "summary": "A vulnerability does not have to exist in BGP, DNS, or another application to put those services at risk. Vulnerabilities in the underlying network stack remind operators that dependencies they rarely think about can become part of their attack surface.",
     "summarySource": "extractive",
     "clusterId": "eadfc0c446c85b24",
     "lang": "en",
@@ -685,7 +709,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "DXC Technology brings Cisco AgenticOps to enterprise IT orchestration platform - Telecompaper",
+    "summary": "DXC Technology brings Cisco AgenticOps to enterprise IT orchestration platform Telecompaper",
     "summarySource": "extractive",
     "clusterId": "ab6bca871e6d92d9",
     "lang": "en",
@@ -1291,7 +1315,6 @@
     "publishedAt": "2026-11-17T08:00:00+00:00",
     "fetchedAt": "2026-11-12T23:02:20+00:00",
     "topics": [
-      "cisco-data-fabric",
       "network-observability"
     ],
     "tags": [
@@ -1303,7 +1326,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Microsoft Outlook Outage Analysis: November 12–13, 2026 ThousandEyes",
+    "summary": "Microsoft Outlook Outage Analysis: November 12–13, 2026 - ThousandEyes",
     "summarySource": "extractive",
     "clusterId": "59405bbcefdbad93",
     "lang": "en",
@@ -1668,7 +1691,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Post-Quantum Authentication: Lessons from Prague",
+    "summary": "In October, the Internet Architecture Board (IAB) held a two-day workshop in Prague with people who are deploying post-quantum authentication. These are the first impressions from the co-chairs, ahead of the full workshop report.",
     "summarySource": "extractive",
     "clusterId": "1aef6accfcf4dfbd",
     "lang": "en",
@@ -1771,6 +1794,35 @@
     "lang": "en",
     "license": null,
     "attribution": "via OpenTelemetry Blog"
+  },
+  {
+    "id": "8b35539ca193ffe6",
+    "title": "What’s up with email at IETF 127",
+    "url": "http://www.ietf.org/blog/ietf127-email/",
+    "canonicalUrl": "https://www.ietf.org/blog/ietf127-email",
+    "source": {
+      "id": "ietf-blog",
+      "name": "IETF Blog",
+      "homepage": "https://www.ietf.org/blog"
+    },
+    "author": "John Levine",
+    "publishedAt": "2026-11-11T15:35:00+00:00",
+    "fetchedAt": "2026-12-01T08:21:15+00:00",
+    "topics": [],
+    "tags": [],
+    "categories": [
+      "product-release",
+      "standards"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "Email is the oldest widely used application on the Internet, but it continues to evolve. At IETF 127 four working groups will meet to improve the security and usability of mail, and two Birds-of-a-Feather sessions propose improvements in mail operations and the way users sign up for mail subscriptions.",
+    "summarySource": "extractive",
+    "clusterId": "8b35539ca193ffe6",
+    "lang": "en",
+    "license": null,
+    "attribution": "via IETF Blog"
   },
   {
     "id": "ff2baa5783a3aa29",
@@ -1886,7 +1938,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "SIDN publishes RSSAC002 traffic metrics for .nl",
+    "summary": "Guest Post: SIDN Labs shares insight into traffic to the authoritative .nl nameservers.",
     "summarySource": "extractive",
     "clusterId": "0372e4d6836a13e9",
     "lang": "en",
@@ -2544,7 +2596,9 @@
     "author": "Xavier Marjou",
     "publishedAt": "2026-11-06T00:04:21+00:00",
     "fetchedAt": "2026-11-06T04:32:12+00:00",
-    "topics": [],
+    "topics": [
+      "network-observability"
+    ],
     "tags": [],
     "categories": [
       "news"
@@ -2552,7 +2606,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "PCAP-LM: Helping AI assistants read network traffic",
+    "summary": "Guest Post: Packet captures are the ground truth of network operations, but analysing them is slow, requires specialist expertise, and does not scale. PCAP-LM rewrites captures into a form that AI assistants can read, helping address that mismatch.",
     "summarySource": "extractive",
     "clusterId": "3f9f09ab48b1c565",
     "lang": "en",
@@ -2849,9 +2903,7 @@
     "author": "Michelle Pathe",
     "publishedAt": "2026-11-02T23:09:12+00:00",
     "fetchedAt": "2026-11-03T00:15:36+00:00",
-    "topics": [
-      "network-observability"
-    ],
+    "topics": [],
     "tags": [],
     "categories": [
       "tutorial"
@@ -2859,7 +2911,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "When the security cameras on one network weren’t syncing properly, the ntp logs were where one practitioner went looking. It’s the only time they’ve opened those logs, and they didn’t find much that helped, though they’re sure something useful must be in there. Another practitioner skips the ntp logs entirely, while admitting there’s probably some […]",
+    "summary": "Zeek Data Beyond Threat Detection",
     "summarySource": "extractive",
     "clusterId": "3a7b5e90d08a0204",
     "lang": "en",
@@ -3059,9 +3111,7 @@
     "author": "Bas Westerbaan",
     "publishedAt": "2026-10-30T17:38:50+00:00",
     "fetchedAt": "2026-10-30T17:46:39+00:00",
-    "topics": [
-      "network-observability"
-    ],
+    "topics": [],
     "tags": [],
     "categories": [
       "tutorial"
@@ -3069,7 +3119,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Four, just four: that’s the key to break into any unpatched connection on the Internet that is using eMudhra certificates. Here’s how we quickly patched Cloudflare, what evidence we can see of attempted exploitation, and how much of the rest of the Internet remains exposed.",
+    "summary": "4 real? Tracking exploitation and patching of eMudhra’s weak keys",
     "summarySource": "extractive",
     "clusterId": "16ec2c40ac77b51d",
     "lang": "en",
@@ -3238,7 +3288,6 @@
     "publishedAt": "2026-10-29T07:00:00+00:00",
     "fetchedAt": "2026-10-29T22:15:38+00:00",
     "topics": [
-      "cisco-data-fabric",
       "network-observability"
     ],
     "tags": [
@@ -3250,7 +3299,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Cisco ThousandEyes brings improved BGP visibility to enterprise networks SDxCentral",
+    "summary": "Cisco ThousandEyes brings improved BGP visibility to enterprise networks - SDxCentral",
     "summarySource": "extractive",
     "clusterId": "8f3630ba95cbf174",
     "lang": "en",
@@ -3308,7 +3357,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "[Podcast] Quad9 — Measurement in the privacy-preserving public DNS service",
+    "summary": "Darren Kara discusses how the Quad9 Public DNS server balances privacy, measurement, and global threat intelligence to help protect users from malicious destinations.",
     "summarySource": "extractive",
     "clusterId": "ab31e938a36f1077",
     "lang": "en",
@@ -4234,7 +4283,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Splunk Fixes 24 Security Flaws, Including Four Critical Vulnerabilities in Enterprise and SOAR - CyberSecurityNews",
+    "summary": "Splunk Fixes 24 Security Flaws, Including Four Critical Vulnerabilities in Enterprise and SOAR CyberSecurityNews",
     "summarySource": "extractive",
     "clusterId": "10d0169b3318c542",
     "lang": "en",
@@ -4254,9 +4303,7 @@
     "author": "Tim Wojtulewicz",
     "publishedAt": "2026-10-22T19:09:22+00:00",
     "fetchedAt": "2026-10-22T21:03:04+00:00",
-    "topics": [
-      "network-observability"
-    ],
+    "topics": [],
     "tags": [],
     "categories": [
       "tutorial"
@@ -4264,7 +4311,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "In the brave new world of LLMs, open-source projects are facing a much larger in-flux of security findings. Zeek is no different, and while we have always prided ourselves on the amount of automated scanning we already do to find issues, we have had a large amount of new findings. We have been fortunate enough […]",
+    "summary": "Updates to the Zeek Security Patch Process",
     "summarySource": "extractive",
     "clusterId": "d55280cd8e1ce1bd",
     "lang": "en",
@@ -4935,12 +4982,12 @@
   },
   {
     "id": "7e4a3a46646c71e1",
-    "title": "Deploy and upgrade Splunk Enterprise Security - Splunk Help",
+    "title": "Deploy and upgrade Splunk Enterprise Security - Splunk",
     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NRDExaVgxeG5pN1lqeVQ1YTk2NjBMd2ZfbnhaeXl3Vk9sV1BRQ3V6V19qNW8tanBFeW9VeVc0VVdQT2F3WkFGa3NOUEs5N0FnT0NCRW05cEQ0azlpaU95eFZHNTNKWVB3NTlBVFd6YnU?oc=5",
     "canonicalUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NRDExaVgxeG5pN1lqeVQ1YTk2NjBMd2ZfbnhaeXl3Vk9sV1BRQ3V6V19qNW8tanBFeW9VeVc0VVdQT2F3WkFGa3NOUEs5N0FnT0NCRW05cEQ0azlpaU95eFZHNTNKWVB3NTlBVFd6YnU?oc=5",
     "source": {
       "id": "gnews-splunk-blog",
-      "name": "Splunk Help",
+      "name": "Splunk",
       "homepage": "https://www.splunk.com/en_us/blog"
     },
     "author": null,
@@ -4959,12 +5006,12 @@
     "audiences": [
       "global"
     ],
-    "summary": "Deploy and upgrade Splunk Enterprise Security Splunk Help",
+    "summary": "Deploy and upgrade Splunk Enterprise Security Splunk",
     "summarySource": "extractive",
     "clusterId": "7e4a3a46646c71e1",
     "lang": "en",
     "license": null,
-    "attribution": "via Splunk Help (Google News)"
+    "attribution": "via Splunk (Google News)"
   },
   {
     "id": "627fdae9bca0196f",
@@ -5074,9 +5121,9 @@
       "splunk"
     ],
     "tags": [
-      "splunk-enterprise",
       "10.4",
-      "release-notes"
+      "release-notes",
+      "splunk-enterprise"
     ],
     "categories": [
       "product-release",
@@ -5341,7 +5388,6 @@
     "publishedAt": "2026-10-20T07:00:00+00:00",
     "fetchedAt": "2026-10-21T21:05:15+00:00",
     "topics": [
-      "cisco-data-fabric",
       "network-observability"
     ],
     "tags": [
@@ -5353,7 +5399,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Google Cloud Outage Analysis: October 20, 2026 ThousandEyes",
+    "summary": "Google Cloud Outage Analysis: October 20, 2026 - ThousandEyes",
     "summarySource": "extractive",
     "clusterId": "1d095e2a1b55c366",
     "lang": "en",
@@ -5585,7 +5631,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Elevating Public Sector Data Security: Edge and Ingest Processors with SPL2 and Splunk AI Assistant Achieve FedRAMP High Splunk",
+    "summary": "Elevating Public Sector Data Security: Edge and Ingest Processors with SPL2 and Splunk AI Assistant Achieve FedRAMP High - Splunk",
     "summarySource": "extractive",
     "clusterId": "71936385c4a8ce8b",
     "lang": "en",
@@ -5617,7 +5663,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Troubleshooting MySQL with OpenTelemetry Metrics Oracle Blogs",
+    "summary": "Troubleshooting MySQL with OpenTelemetry Metrics - Oracle Blogs",
     "summarySource": "extractive",
     "clusterId": "33d9d9319238afe7",
     "lang": "en",
@@ -6079,9 +6125,7 @@
     "author": "Sujala Vasanthasena",
     "publishedAt": "2026-10-13T18:43:11+00:00",
     "fetchedAt": "2026-10-13T18:43:49+00:00",
-    "topics": [
-      "network-observability"
-    ],
+    "topics": [],
     "tags": [],
     "categories": [
       "tutorial"
@@ -6089,7 +6133,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "When I first started learning Zeek, I mainly thought of it as a network security monitoring framework: inspect traffic, extract useful information, generate logs, and detect suspicious activity. But while experimenting with Zeek scripting, I became interested in a different question: Can Zeek’s scripting and logging capabilities be used to monitor IoT-style telemetry, even when […]",
+    "summary": "Building a Biological Incubator Environmental Monitoring System with Zeek",
     "summarySource": "extractive",
     "clusterId": "be4755144ad0b608",
     "lang": "en",
@@ -6971,7 +7015,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "When the Observability Layer Becomes the Attack Surface — Splunk’s MCP Server and the Protocol Vulnerability Nobody Patched Forkast News",
+    "summary": "When the Observability Layer Becomes the Attack Surface — Splunk’s MCP Server and the Protocol Vulnerability Nobody Patched - Forkast News",
     "summarySource": "extractive",
     "clusterId": "884110a51418e95f",
     "lang": "en",
@@ -7459,9 +7503,7 @@
     "author": "Michelle Pathe",
     "publishedAt": "2026-10-05T21:53:58+00:00",
     "fetchedAt": "2026-10-05T23:32:51+00:00",
-    "topics": [
-      "network-observability"
-    ],
+    "topics": [],
     "tags": [],
     "categories": [
       "security",
@@ -7470,7 +7512,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "One team won’t start building an alert until someone has written down what it is, why it matters to the organization, what to do when it fires and how to confirm it’s resolved. Another curates and tests its Zeek alerts first, decides whether each one goes to the SIEM or triggers an automated block, and […]",
+    "summary": "Which Zeek Alerts Do You Trust? Practitioners Say It Depends.",
     "summarySource": "extractive",
     "clusterId": "9204a71a032e97f4",
     "lang": "en",
@@ -8231,12 +8273,13 @@
     "topics": [],
     "tags": [],
     "categories": [
-      "product-release"
+      "product-release",
+      "standards"
     ],
     "audiences": [
       "global"
     ],
-    "summary": "New features for RFC-Editor.org",
+    "summary": "New features implemented on RFC-Editor.org aim to make the site more useful and engaging for RFC consumers.",
     "summarySource": "extractive",
     "clusterId": "6f18b5af74c74b5a",
     "lang": "en",
@@ -8672,7 +8715,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Quick Reference for SPL2 | Splunk Enterprise, Splunk Cloud Platform (last updated 2026-09-30T17:04:29.904Z) Splunk",
+    "summary": "Quick Reference for SPL2 | Splunk Enterprise, Splunk Cloud Platform (last updated 2026-09-30T17:04:29.904Z) - Splunk",
     "summarySource": "extractive",
     "clusterId": "776f5ce51945a1b4",
     "lang": "en",
@@ -8903,7 +8946,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Quick Reference for SPL2 | Splunk Enterprise, Splunk Cloud Platform (last updated 2026-09-30T17:04:29.904Z) Splunk",
+    "summary": "Quick Reference for SPL2 | Splunk Enterprise, Splunk Cloud Platform (last updated 2026-09-30T17:04:29.904Z) - Splunk",
     "summarySource": "extractive",
     "clusterId": "776f5ce51945a1b4",
     "lang": "en",
@@ -9473,9 +9516,7 @@
     "author": "Johanna Amann",
     "publishedAt": "2026-09-28T17:29:59+00:00",
     "fetchedAt": "2026-09-28T22:49:45+00:00",
-    "topics": [
-      "network-observability"
-    ],
+    "topics": [],
     "tags": [],
     "categories": [
       "security"
@@ -9483,7 +9524,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Zeek’s JSON logs can get large quickly, especially if you’re ingesting them into a SIEM that charges by data volume. There are two ways to address this: filtering out uninteresting log lines, and renaming fields to reduce per-event size. Both take only a few lines of code.",
+    "summary": "Reducing Zeek JSON Log Size: Field Name Mapping and Log Filtering Hooks",
     "summarySource": "extractive",
     "clusterId": "86c494a4337d6326",
     "lang": "en",
@@ -9786,7 +9827,6 @@
     "publishedAt": "2026-09-28T07:00:00+00:00",
     "fetchedAt": "2026-10-05T13:13:07+00:00",
     "topics": [
-      "cisco-data-fabric",
       "network-observability"
     ],
     "tags": [
@@ -9798,7 +9838,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "ThousandEyes Kubernetes Agent ThousandEyes",
+    "summary": "ThousandEyes Kubernetes Agent - ThousandEyes",
     "summarySource": "extractive",
     "clusterId": "983fcafd693ba67d",
     "lang": "en",
@@ -10596,7 +10636,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "We ran a survey asking users of OpenTelemetry and Prometheus how they collect, process, and store metrics. The goal was to understand, with real usage data rather than assumptions, how far the ecosystem has moved and whether the interoperability still causes friction. Key takeaways Interoperability has measurably improved since our 2024 survey : the average ease-of-use rating rose from 3.1 to 3.6, the equivalent of one in two respondents rating a whole category higher, and the share of respondents finding the two hard to use together fell from 29% to 10%.",
+    "summary": "Prometheus and OpenTelemetry interoperability in 2026 - Survey results",
     "summarySource": "extractive",
     "clusterId": "6421a883222beb21",
     "lang": "en",
@@ -10701,9 +10741,7 @@
     "author": "Michelle Pathe",
     "publishedAt": "2026-09-18T17:09:07+00:00",
     "fetchedAt": "2026-09-18T20:14:16+00:00",
-    "topics": [
-      "network-observability"
-    ],
+    "topics": [],
     "tags": [],
     "categories": [
       "tutorial"
@@ -10711,7 +10749,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Last week, the Zeek community gathered at the David Brower Center in Berkeley, California for two days of talks, trainings, and conversations about all things Zeek. After an energetic workshop at CERN back in March, we were very excited to see people show up again to learn what others are doing with Zeek and to […]",
+    "summary": "Zeek Workshop Berkeley 2026 Recap",
     "summarySource": "extractive",
     "clusterId": "68d10aab6904ffdf",
     "lang": "en",
@@ -10817,9 +10855,7 @@
     "author": "Christian Kreibich",
     "publishedAt": "2026-09-17T21:14:14+00:00",
     "fetchedAt": "2026-09-18T02:33:36+00:00",
-    "topics": [
-      "network-observability"
-    ],
+    "topics": [],
     "tags": [],
     "categories": [
       "product-release"
@@ -10827,7 +10863,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "We’re proud to announce the release of Zeek 9.0! This long-term support release builds on our work in 8.1 and 8.2, and provides important new ways to communicate events in the cluster, consume encapsulated traffic, and orchestrate cluster processes. It also features a range of protocol analyzer improvements and additions, including a new version of […]",
+    "summary": "Introducing Zeek 9",
     "summarySource": "extractive",
     "clusterId": "8f5289f4236e4aa3",
     "lang": "en",
@@ -12419,7 +12455,6 @@
     "publishedAt": "2026-09-08T07:00:00+00:00",
     "fetchedAt": "2026-09-10T02:27:15+00:00",
     "topics": [
-      "cisco-data-fabric",
       "network-observability"
     ],
     "tags": [
@@ -12431,7 +12466,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "ThousandEyes Assurance and MCP in the Post-Mythos Era ThousandEyes",
+    "summary": "ThousandEyes Assurance and MCP in the Post-Mythos Era - ThousandEyes",
     "summarySource": "extractive",
     "clusterId": "414b571ab01b9985",
     "lang": "en",
@@ -12514,7 +12549,6 @@
     "publishedAt": "2026-09-07T07:00:00+00:00",
     "fetchedAt": "2026-09-07T16:58:50+00:00",
     "topics": [
-      "cisco-data-fabric",
       "network-observability"
     ],
     "tags": [
@@ -12526,7 +12560,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Troubleshooting Wi-Fi at Black Hat USA 2026 with ThousandEyes Cisco Blogs",
+    "summary": "Troubleshooting Wi-Fi at Black Hat USA 2026 with ThousandEyes - Cisco Blogs",
     "summarySource": "extractive",
     "clusterId": "7d388f203538355a",
     "lang": "en",
@@ -12554,7 +12588,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Distributed Latency Monitoring at Black Hat Cisco Blogs",
+    "summary": "Distributed Latency Monitoring at Black Hat - Cisco Blogs",
     "summarySource": "extractive",
     "clusterId": "6c00764fa4070407",
     "lang": "en",
@@ -12630,9 +12664,7 @@
     "author": "Michelle Pathe",
     "publishedAt": "2026-09-03T18:26:50+00:00",
     "fetchedAt": "2026-09-03T20:21:28+00:00",
-    "topics": [
-      "network-observability"
-    ],
+    "topics": [],
     "tags": [],
     "categories": [
       "tutorial"
@@ -12640,7 +12672,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Every month we ask the Zeek community a different question about how they work. This month’s question was about deployment: how do you decide on your architecture, and what would you reconsider? The answers made one thing clear: there isn’t a single right answer, even among practitioners who’ve been doing this for decades.",
+    "summary": "Why There’s No Single Right Zeek Deployment Architecture",
     "summarySource": "extractive",
     "clusterId": "c1dabc08c5d54383",
     "lang": "en",
@@ -12661,7 +12693,6 @@
     "publishedAt": "2026-09-03T07:00:00+00:00",
     "fetchedAt": "2026-09-08T10:22:52+00:00",
     "topics": [
-      "cisco-data-fabric",
       "network-observability"
     ],
     "tags": [
@@ -12673,7 +12704,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "From Insight to Action: Supercharging Workflows with Cisco ThousandEyes MCP ThousandEyes",
+    "summary": "From Insight to Action: Supercharging Workflows with Cisco ThousandEyes MCP - ThousandEyes",
     "summarySource": "extractive",
     "clusterId": "940ebe6fb4b4b8d9",
     "lang": "en",
@@ -12723,17 +12754,15 @@
     "author": "Aashish Sharma",
     "publishedAt": "2026-09-02T18:21:18+00:00",
     "fetchedAt": "2026-09-02T20:21:47+00:00",
-    "topics": [
-      "network-observability"
-    ],
+    "topics": [],
     "tags": [],
     "categories": [
-      "security"
+      "tutorial"
     ],
     "audiences": [
       "global"
     ],
-    "summary": "Almost no attack begins with an exploit. It begins with a question: What’s out there? Before anyone tries a default password on your VPN gateway or throws an exploit at an unpatched service, they have to find the gateway and the service.",
+    "summary": "How Attackers Learn Your Network Before They Attack It",
     "summarySource": "extractive",
     "clusterId": "f597bd8f7d2ecb3c",
     "lang": "en",
@@ -12769,122 +12798,6 @@
     "lang": "en",
     "license": null,
     "attribution": "via Cisco Data Center Blog"
-  },
-  {
-    "id": "f1e4e1d5c93deca2",
-    "title": "What's new in AI tier - Splunk",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd0lOTWVISUJ3Y29pWklvRFZJTXFEeEJpTWNKQXZ4cmdNQW44YkV6d2trSnl3OC1CR1JBeDRDWG5pc0piTzAzWTdLSnRJYkV5OW9KZkprVnNtclN2Sl9acWtWcGpWbHllZUdjamwwOTJTV1lIVm5iN1l5dXVYakpVcVVQZXIyZkk4Z1BESUdmRWtXSGNvZjU3NE9LU3VXWnI5eG1BeUpR?oc=5",
-    "canonicalUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd0lOTWVISUJ3Y29pWklvRFZJTXFEeEJpTWNKQXZ4cmdNQW44YkV6d2trSnl3OC1CR1JBeDRDWG5pc0piTzAzWTdLSnRJYkV5OW9KZkprVnNtclN2Sl9acWtWcGpWbHllZUdjamwwOTJTV1lIVm5iN1l5dXVYakpVcVVQZXIyZkk4Z1BESUdmRWtXSGNvZjU3NE9LU3VXWnI5eG1BeUpR?oc=5",
-    "source": {
-      "id": "gnews-splunk-features",
-      "name": "Splunk",
-      "homepage": "https://www.splunk.com/en_us/blog"
-    },
-    "author": null,
-    "publishedAt": "2026-09-02T07:00:00+00:00",
-    "fetchedAt": "2026-10-18T02:26:44+00:00",
-    "topics": [
-      "splunk"
-    ],
-    "tags": [],
-    "categories": [
-      "product-release"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "What's new in AI tier - Splunk",
-    "summarySource": "extractive",
-    "clusterId": "f1e4e1d5c93deca2",
-    "lang": "en",
-    "license": null,
-    "attribution": "via Splunk (Google News)"
-  },
-  {
-    "id": "8682113ea3a0e8da",
-    "title": "Join Google Cloud at .conf26: What's New for Splunk Customers - Splunk",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdkVJMXhVd29rLWwxbjc2UFN2dHlXRVJmYzVqdG81MHZfaEtXYS1FYzFONE5RTElJYzhxYUNZTlJ5R1FEQUl6Q0k4eFJ0bmwtbDg1VlpZdnBLd2NTUW4wQVhPeDFZVVBMX3VOTlFvZG1GRXZYVG1TalY4dmVXTFlsUQ?oc=5",
-    "canonicalUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdkVJMXhVd29rLWwxbjc2UFN2dHlXRVJmYzVqdG81MHZfaEtXYS1FYzFONE5RTElJYzhxYUNZTlJ5R1FEQUl6Q0k4eFJ0bmwtbDg1VlpZdnBLd2NTUW4wQVhPeDFZVVBMX3VOTlFvZG1GRXZYVG1TalY4dmVXTFlsUQ?oc=5",
-    "source": {
-      "id": "gnews-splunk-features",
-      "name": "Splunk",
-      "homepage": "https://www.splunk.com/en_us/blog"
-    },
-    "author": null,
-    "publishedAt": "2026-09-02T07:00:00+00:00",
-    "fetchedAt": "2026-09-03T10:29:15+00:00",
-    "topics": [
-      "splunk"
-    ],
-    "tags": [],
-    "categories": [
-      "product-release"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "Join Google Cloud at .conf26: What's New for Splunk Customers - Splunk",
-    "summarySource": "extractive",
-    "clusterId": "8682113ea3a0e8da",
-    "lang": "en",
-    "license": null,
-    "attribution": "via Splunk (Google News)"
-  },
-  {
-    "id": "79c2bec584c8a692",
-    "title": "Post-Quantum Key Exchange on Cisco Routers – IPsec Series, Part 9",
-    "url": "https://blogs.cisco.com/developer/post-quantum-key-exchange-on-cisco-routers-ipsec-series-part-9/",
-    "canonicalUrl": "https://blogs.cisco.com/developer/post-quantum-key-exchange-on-cisco-routers-ipsec-series-part-9",
-    "source": {
-      "id": "cisco-developer-blog",
-      "name": "Cisco Developer Blog",
-      "homepage": "https://blogs.cisco.com/developer"
-    },
-    "author": "Julio Gomez",
-    "publishedAt": "2026-09-01T20:49:30+00:00",
-    "fetchedAt": "2026-09-02T02:16:33+00:00",
-    "topics": [],
-    "tags": [],
-    "categories": [
-      "tutorial"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "Post-Quantum Key Exchange on Cisco Routers – IPsec Series, Part 9",
-    "summarySource": "extractive",
-    "clusterId": "78d4cfff290bbcb1",
-    "lang": "en",
-    "license": null,
-    "attribution": "via Cisco Developer Blog"
-  },
-  {
-    "id": "78d4cfff290bbcb1",
-    "title": "Post-Quantum Key Exchange on Cisco Routers – IPsec Series, Part 9",
-    "url": "https://blogs.cisco.com/cisco-devnet/post-quantum-key-exchange-on-cisco-routers-ipsec-series-part-9/",
-    "canonicalUrl": "https://blogs.cisco.com/cisco-devnet/post-quantum-key-exchange-on-cisco-routers-ipsec-series-part-9",
-    "source": {
-      "id": "cisco-developer-blog",
-      "name": "Cisco Developer Blog",
-      "homepage": "https://blogs.cisco.com/developer"
-    },
-    "author": "Julio Gomez",
-    "publishedAt": "2026-09-01T20:49:30+00:00",
-    "fetchedAt": "2026-10-20T21:05:16+00:00",
-    "topics": [],
-    "tags": [],
-    "categories": [
-      "tutorial"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "Post-Quantum Key Exchange on Cisco Routers – IPsec Series, Part 9",
-    "summarySource": "extractive",
-    "clusterId": "78d4cfff290bbcb1",
-    "lang": "en",
-    "license": null,
-    "attribution": "via Cisco Developer Blog"
   },
   {
     "id": "6ae37150f8034b95",
