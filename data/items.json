@@ -1,5 +1,68 @@
 [
   {
+    "id": "87fd8368951cf47f",
+    "title": "Free Catalyst Switches. Real Ones.",
+    "url": "https://blogs.cisco.com/cisco-devnet/devnet-sandbox-catalyst-9300-9200cx/",
+    "canonicalUrl": "https://blogs.cisco.com/cisco-devnet/devnet-sandbox-catalyst-9300-9200cx",
+    "source": {
+      "id": "cisco-developer-blog",
+      "name": "Cisco Developer Blog",
+      "homepage": "https://blogs.cisco.com/developer"
+    },
+    "author": "Adrian Iliesiu",
+    "publishedAt": "2026-12-04T18:00:31+00:00",
+    "fetchedAt": "2026-12-04T20:10:13+00:00",
+    "topics": [
+      "cisco-data-fabric",
+      "network-observability"
+    ],
+    "tags": [],
+    "categories": [
+      "tutorial"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "Reserve a physical Catalyst 9300 or a 9200CX stack in DevNet Sandbox at no cost. Test real ASIC limits, PoE and stacking, and run a Docker container on the switch.",
+    "summarySource": "extractive",
+    "clusterId": "87fd8368951cf47f",
+    "lang": "en",
+    "license": null,
+    "attribution": "via Cisco Developer Blog"
+  },
+  {
+    "id": "e8c0e0e29e0ca277",
+    "title": "OpenTelemetry-powered distributed tracing and Kubernetes events in OpenChoreo",
+    "url": "https://opentelemetry.io/blog/2026/openchoreo-tracing-and-k8s-events/",
+    "canonicalUrl": "https://opentelemetry.io/blog/2026/openchoreo-tracing-and-k8s-events",
+    "source": {
+      "id": "opentelemetry-blog",
+      "name": "OpenTelemetry Blog",
+      "homepage": "https://opentelemetry.io/blog"
+    },
+    "author": null,
+    "publishedAt": "2026-12-04T13:14:46+00:00",
+    "fetchedAt": "2026-12-04T20:10:13+00:00",
+    "topics": [
+      "network-observability"
+    ],
+    "tags": [
+      "opentelemetry"
+    ],
+    "categories": [
+      "tutorial"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "Getting code from a developer’s editor into production means building it, testing it, deploying it, and then understanding how it behaves once it’s running. Internal Developer Platforms (IDPs) promise a “golden path” through all of that, so developers can focus on business logic instead of wiring up tooling. Observability is one important step in that path as it helps to understand what your workloads are doing.",
+    "summarySource": "extractive",
+    "clusterId": "e8c0e0e29e0ca277",
+    "lang": "en",
+    "license": null,
+    "attribution": "via OpenTelemetry Blog"
+  },
+  {
     "id": "fc43b0be7681aed6",
     "title": "Why SPF or DKIM can pass while DMARC fails",
     "url": "https://blog.apnic.net/2026/12/04/why-spf-or-dkim-can-pass-while-dmarc-fails/",
@@ -20,7 +83,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Guest Post: SPF and DKIM can both pass while DMARC fails because authentication alone is not enough. Here's how to troubleshoot the failure.",
+    "summary": "Why SPF or DKIM can pass while DMARC fails",
     "summarySource": "extractive",
     "clusterId": "fc43b0be7681aed6",
     "lang": "en",
@@ -58,34 +121,6 @@
     "attribution": "via Cloudflare Blog"
   },
   {
-    "id": "15ea3bbd8bc61469",
-    "title": "What the RETN Order Exposes",
-    "url": "https://labs.ripe.net/author/remco-van-mook/what-the-retn-order-exposes/",
-    "canonicalUrl": "https://labs.ripe.net/author/remco-van-mook/what-the-retn-order-exposes",
-    "source": {
-      "id": "ripe-labs",
-      "name": "RIPE Labs",
-      "homepage": "https://labs.ripe.net"
-    },
-    "author": "Remco van Mook",
-    "publishedAt": "2026-12-03T09:38:12+00:00",
-    "fetchedAt": "2026-12-03T14:16:17+00:00",
-    "topics": [],
-    "tags": [],
-    "categories": [
-      "standards"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "What the RETN Order Exposes",
-    "summarySource": "extractive",
-    "clusterId": "15ea3bbd8bc61469",
-    "lang": "en",
-    "license": null,
-    "attribution": "via RIPE Labs"
-  },
-  {
     "id": "ed60b37eccb7e79f",
     "title": "Troubleshooting common errors - Splunk",
     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNYURKbGU1bHNRMWxEYU11Sll5MkRVWU9xV0hnU1cyTlB3aEE1eTlqbE52SkFVbVN0VXl4Mks1SGY1WXpYRnpjOHF4NENWMXRVMDJMY2g4SWp5NWp6bmZHWTBOSGRZVXpsZmZEaHFOUlhDX01qa0xqRFZvMXNESmd1N2Itd0JNaGozY1MwajRHVUVIcEkyNFhyM3IwWE9VVFpBdTVqNG5Uc21Oc3Z0cVhpT3dScGNfSXhsREpVRnlKYndjTHMxVUx5a0Rfcmx2ZkdZakJoLXJ2QkxCa2QyajR6ZnlTMTFTUWVjY2FvZDBXeXY4cDhHZTFsRzhZYVhydVdlYkpfMGU4VEI?oc=5",
@@ -108,7 +143,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Troubleshooting common errors Splunk",
+    "summary": "Troubleshooting common errors - Splunk",
     "summarySource": "extractive",
     "clusterId": "ed60b37eccb7e79f",
     "lang": "en",
@@ -138,7 +173,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "ESCU components Splunk",
+    "summary": "ESCU components - Splunk",
     "summarySource": "extractive",
     "clusterId": "ecc6d2545ef9f4b1",
     "lang": "en",
@@ -168,7 +203,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "ESCU user interface Splunk",
+    "summary": "ESCU user interface - Splunk",
     "summarySource": "extractive",
     "clusterId": "ebf0405daaa0f12f",
     "lang": "en",
@@ -201,7 +236,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Exploring security content with Splunk Enterprise Security Splunk",
+    "summary": "Exploring security content with Splunk Enterprise Security - Splunk",
     "summarySource": "extractive",
     "clusterId": "db831efd020f9553",
     "lang": "en",
@@ -234,7 +269,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Implement security use cases using the Use Case Library in Splunk Enterprise Security Splunk",
+    "summary": "Implement security use cases using the Use Case Library in Splunk Enterprise Security - Splunk",
     "summarySource": "extractive",
     "clusterId": "b058399c9003ee3e",
     "lang": "en",
@@ -266,7 +301,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Get started with the Risk Notable Playbook Pack for Splunk SOAR Splunk",
+    "summary": "Get started with the Risk Notable Playbook Pack for Splunk SOAR - Splunk",
     "summarySource": "extractive",
     "clusterId": "a57e11e3971828b2",
     "lang": "en",
@@ -300,7 +335,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Configure Splunk Enterprise Security to use the Machine Learning Toolkit Splunk",
+    "summary": "Configure Splunk Enterprise Security to use the Machine Learning Toolkit - Splunk",
     "summarySource": "extractive",
     "clusterId": "83dd86d87433583c",
     "lang": "en",
@@ -332,7 +367,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Use the tagging system with the playbook pack for Splunk SOAR Splunk",
+    "summary": "Use the tagging system with the playbook pack for Splunk SOAR - Splunk",
     "summarySource": "extractive",
     "clusterId": "6848d8a3f2d1d965",
     "lang": "en",
@@ -365,7 +400,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "What is Splunk Enterprise Security Content Update? Splunk",
+    "summary": "What is Splunk Enterprise Security Content Update? - Splunk",
     "summarySource": "extractive",
     "clusterId": "4ce1ff3ae0ca0d25",
     "lang": "en",
@@ -398,7 +433,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Security content in the Use Case Library in Splunk Enterprise Security Splunk",
+    "summary": "Security content in the Use Case Library in Splunk Enterprise Security - Splunk",
     "summarySource": "extractive",
     "clusterId": "3ad5752c6baa6410",
     "lang": "en",
@@ -428,7 +463,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "View analytics stories on the Splunk Security Content website Splunk",
+    "summary": "View analytics stories on the Splunk Security Content website - Splunk",
     "summarySource": "extractive",
     "clusterId": "7e739df743966649",
     "lang": "en",
@@ -461,7 +496,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Install the Splunk Enterprise Security Content Update Subscription Service Splunk",
+    "summary": "Install the Splunk Enterprise Security Content Update Subscription Service - Splunk",
     "summarySource": "extractive",
     "clusterId": "9c1c8e0ca8fb56c4",
     "lang": "en",
@@ -583,7 +618,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "What's new Splunk",
+    "summary": "What's new - Splunk",
     "summarySource": "extractive",
     "clusterId": "51f2a5fa7f1e57dd",
     "lang": "en",
@@ -613,7 +648,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Cloud Connect 2.0 Brings Agentic Workflows to Splunk Enterprise - Splunk",
+    "summary": "Cloud Connect 2.0 Brings Agentic Workflows to Splunk Enterprise Splunk",
     "summarySource": "extractive",
     "clusterId": "efb4dd7bb6e76207",
     "lang": "en",
@@ -916,7 +951,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "The 2027 APNIC Activity Plan is now available.",
+    "summary": "2027 Activity Plan published",
     "summarySource": "extractive",
     "clusterId": "e4e54bb494f75e94",
     "lang": "en",
@@ -1037,7 +1072,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Small AI inference deployments do not necessarily need the expensive network architecture of a large training cluster. When a model fits within each GPU server, existing data centre networks can often handle the workload with careful attention to uplinks, reverse proxies, model transfers, and QoS.",
+    "summary": "The model inside the server: Network design for inference on a few GPU nodes",
     "summarySource": "extractive",
     "clusterId": "b2444db8cb00572f",
     "lang": "en",
@@ -1152,7 +1187,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Guest Post: Installation is only the beginning of a successful solar PV project. Careful commissioning, ongoing monitoring, and learning how your system behaves are essential to achieving long-term reliability and resilience.",
+    "summary": "Solar PV for Internet resilience (Part 3): Installing and operating your system",
     "summarySource": "extractive",
     "clusterId": "667fc3472e291a81",
     "lang": "en",
@@ -1396,7 +1431,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "A vulnerability does not have to exist in BGP, DNS, or another application to put those services at risk. Vulnerabilities in the underlying network stack remind operators that dependencies they rarely think about can become part of their attack surface.",
+    "summary": "The supply chain risk beneath our network services: Maybe it’s us",
     "summarySource": "extractive",
     "clusterId": "eadfc0c446c85b24",
     "lang": "en",
@@ -1553,34 +1588,6 @@
     "attribution": "via Cloudflare Blog"
   },
   {
-    "id": "05676ae8b52f819a",
-    "title": "Is It the Network or the Website?",
-    "url": "https://labs.ripe.net/author/ciprian-lucanu/is-it-the-network-or-the-website/",
-    "canonicalUrl": "https://labs.ripe.net/author/ciprian-lucanu/is-it-the-network-or-the-website",
-    "source": {
-      "id": "ripe-labs",
-      "name": "RIPE Labs",
-      "homepage": "https://labs.ripe.net"
-    },
-    "author": "Ciprian Lucanu",
-    "publishedAt": "2026-11-19T09:57:50+00:00",
-    "fetchedAt": "2026-12-02T09:53:49+00:00",
-    "topics": [],
-    "tags": [],
-    "categories": [
-      "standards"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "Is It the Network or the Website?",
-    "summarySource": "extractive",
-    "clusterId": "05676ae8b52f819a",
-    "lang": "en",
-    "license": null,
-    "attribution": "via RIPE Labs"
-  },
-  {
     "id": "56ac863aeb02d60f",
     "title": "Monitor Valkey clusters with OpenTelemetry metrics in Amazon ElastiCache - Amazon Web Services",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT19Oc0lIb1Vma2JHVDNLTXVyZUx4eE9JMC1PTElSMzlyTjBhN3VTeWZHNnl4NE85c0ZhR2ZuT01wYWk3TFZ0LXM3dW82UmpCNUd2SlhYbHFpNTE5TkdWNl9yX0hKcGxDamFBN1RXUm9jemZhNjhzR2hfSC1RTFB0aThfR1JHbjFTdHF3a1cyS1V6WFhIbS0zV29aVV9hU3JKS3Q1WFEycW9wdGF2RzBLSA?oc=5",
@@ -1618,15 +1625,16 @@
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80UHpSZzRFN3E2UFQwX3RYaVZfbXAyTzlpRldWcldHNHRQemY0SXhlQlN6QWcxZHN2MGxuRVU4a2NEOXlzTDU2NXUtYlVSQ2dSWG1LZ3p5ck1MWklEdEF5NDhxUXBqRnMwNGN4VVpB0gFzQVVfeXFMUGVsdUhuSFUtODB5RDRlREZqS0d5VDEwaXpkajk2bXF6VF9XWjNWRVcwZ01nMTNYVFZmRm1lb1VralJfb0ZvczRfZGtmYXFIS05qeUI1c0E4WkxBcFQ3T2xrZWNtR1lSS2szd3RsalhSeTN5TQ?oc=5",
     "canonicalUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80UHpSZzRFN3E2UFQwX3RYaVZfbXAyTzlpRldWcldHNHRQemY0SXhlQlN6QWcxZHN2MGxuRVU4a2NEOXlzTDU2NXUtYlVSQ2dSWG1LZ3p5ck1MWklEdEF5NDhxUXBqRnMwNGN4VVpB0gFzQVVfeXFMUGVsdUhuSFUtODB5RDRlREZqS0d5VDEwaXpkajk2bXF6VF9XWjNWRVcwZ01nMTNYVFZmRm1lb1VralJfb0ZvczRfZGtmYXFIS05qeUI1c0E4WkxBcFQ3T2xrZWNtR1lSS2szd3RsalhSeTN5TQ?oc=5",
     "source": {
-      "id": "gnews-splunk-es-soar",
+      "id": "gnews-splunk-platform",
       "name": "CyberSecurityNews",
-      "homepage": "https://news.google.com/search?q=Splunk%20Enterprise%20Security"
+      "homepage": "https://www.splunk.com/en_us/blog/platform"
     },
     "author": null,
     "publishedAt": "2026-11-19T08:00:00+00:00",
     "fetchedAt": "2026-11-22T23:03:01+00:00",
     "topics": [
-      "splunk"
+      "splunk",
+      "cisco-data-fabric"
     ],
     "tags": [],
     "categories": [
@@ -1668,39 +1676,6 @@
     "summary": "SPL2 release notes - Splunk",
     "summarySource": "extractive",
     "clusterId": "31c1af491332501a",
-    "lang": "en",
-    "license": null,
-    "attribution": "via Splunk (Google News)"
-  },
-  {
-    "id": "560026a78789dca4",
-    "title": "Security Vulnerabilities in Splunk Enterprise Security - November 2026 - Splunk",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zSnpJMW42eHlYV2hnR1BRMHVYZ091RDFwX3UtX2VWakotYXlDTEwtSlFYMzQza1VWX0UtMk9IWUNNRlJHWjYyV3VGMHhwVmJlNUp3WkR3c1NQeDdjY1RqOWdR?oc=5",
-    "canonicalUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zSnpJMW42eHlYV2hnR1BRMHVYZ091RDFwX3UtX2VWakotYXlDTEwtSlFYMzQza1VWX0UtMk9IWUNNRlJHWjYyV3VGMHhwVmJlNUp3WkR3c1NQeDdjY1RqOWdR?oc=5",
-    "source": {
-      "id": "gnews-splunk-features",
-      "name": "Splunk",
-      "homepage": "https://www.splunk.com/en_us/blog"
-    },
-    "author": null,
-    "publishedAt": "2026-11-19T01:10:56+00:00",
-    "fetchedAt": "2026-11-20T00:05:58+00:00",
-    "topics": [
-      "splunk"
-    ],
-    "tags": [
-      "enterprise-security"
-    ],
-    "categories": [
-      "product-release",
-      "security"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "Security Vulnerabilities in Splunk Enterprise Security - November 2026 - Splunk",
-    "summarySource": "extractive",
-    "clusterId": "560026a78789dca4",
     "lang": "en",
     "license": null,
     "attribution": "via Splunk (Google News)"
@@ -1766,34 +1741,6 @@
     "attribution": "via Cloudflare Blog"
   },
   {
-    "id": "3749ee056c29fa76",
-    "title": "Who’s Delivering GTA 6? A RIPE Atlas Measurement Story",
-    "url": "https://labs.ripe.net/author/emileaben/whos-delivering-gta-6-a-ripe-atlas-measurement-story/",
-    "canonicalUrl": "https://labs.ripe.net/author/emileaben/whos-delivering-gta-6-a-ripe-atlas-measurement-story",
-    "source": {
-      "id": "ripe-labs",
-      "name": "RIPE Labs",
-      "homepage": "https://labs.ripe.net"
-    },
-    "author": "Emile Aben",
-    "publishedAt": "2026-11-18T13:48:32+00:00",
-    "fetchedAt": "2026-12-02T09:53:49+00:00",
-    "topics": [],
-    "tags": [],
-    "categories": [
-      "standards"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "Who’s Delivering GTA 6? A RIPE Atlas Measurement Story",
-    "summarySource": "extractive",
-    "clusterId": "3749ee056c29fa76",
-    "lang": "en",
-    "license": null,
-    "attribution": "via RIPE Labs"
-  },
-  {
     "id": "c4c862ea405b1a77",
     "title": "Security Vulnerabilities in Splunk Enterprise - November 2026 - Splunk Vulnerability Disclosure",
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10MFBtNUdReWdaNHRDUHRBNVZSY1R4RHdkNHVLU0VHTjRUWWlyeEJITE5xcGNsTV8wTUtIcmpYOEtnTHBtNElNS2RWb1NzMTdXdjNlUXdsbU5UdVpoNFJMVUlB?oc=5",
@@ -1841,14 +1788,13 @@
       "splunk"
     ],
     "tags": [
+      "splunk-enterprise",
       "10.4",
-      "enterprise-security",
-      "release-notes",
-      "splunk-enterprise"
+      "release-notes"
     ],
     "categories": [
       "product-release",
-      "security"
+      "tutorial"
     ],
     "audiences": [
       "global"
@@ -1859,6 +1805,39 @@
     "lang": "en",
     "license": null,
     "attribution": "via Splunk (canonical)"
+  },
+  {
+    "id": "560026a78789dca4",
+    "title": "Security Vulnerabilities in Splunk Enterprise Security - November 2026 - Splunk Vulnerability Disclosure",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zSnpJMW42eHlYV2hnR1BRMHVYZ091RDFwX3UtX2VWakotYXlDTEwtSlFYMzQza1VWX0UtMk9IWUNNRlJHWjYyV3VGMHhwVmJlNUp3WkR3c1NQeDdjY1RqOWdR?oc=5",
+    "canonicalUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zSnpJMW42eHlYV2hnR1BRMHVYZ091RDFwX3UtX2VWakotYXlDTEwtSlFYMzQza1VWX0UtMk9IWUNNRlJHWjYyV3VGMHhwVmJlNUp3WkR3c1NQeDdjY1RqOWdR?oc=5",
+    "source": {
+      "id": "gnews-splunk-blog",
+      "name": "Splunk Vulnerability Disclosure",
+      "homepage": "https://www.splunk.com/en_us/blog"
+    },
+    "author": null,
+    "publishedAt": "2026-11-18T08:00:00+00:00",
+    "fetchedAt": "2026-11-20T00:05:58+00:00",
+    "topics": [
+      "splunk"
+    ],
+    "tags": [
+      "enterprise-security"
+    ],
+    "categories": [
+      "product-release",
+      "security"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "Security Vulnerabilities in Splunk Enterprise Security - November 2026 Splunk Vulnerability Disclosure",
+    "summarySource": "extractive",
+    "clusterId": "560026a78789dca4",
+    "lang": "en",
+    "license": null,
+    "attribution": "via Splunk Vulnerability Disclosure (Google News)"
   },
   {
     "id": "4db0e09ee4f56051",
@@ -2126,7 +2105,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Splunk MCP Server 2.1: Enhanced Token Management and OAuth Integration for AI Agent - Splunk",
+    "summary": "Splunk MCP Server 2.1: Enhanced Token Management and OAuth Integration for AI Agent Splunk",
     "summarySource": "extractive",
     "clusterId": "e93ae8faefa29f43",
     "lang": "en",
@@ -2189,7 +2168,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Choosing the right Splunk AI capability for your use case - Splunk Lantern",
+    "summary": "Choosing the right Splunk AI capability for your use case Splunk Lantern",
     "summarySource": "extractive",
     "clusterId": "fbdb81f0c3f515a9",
     "lang": "en",
@@ -2222,7 +2201,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Enterprise Security Watch Party: What’s New in 8.8 - Recap - Splunk Community",
+    "summary": "Enterprise Security Watch Party: What’s New in 8.8 - Recap Splunk Community",
     "summarySource": "extractive",
     "clusterId": "2d77f9190c6da5a0",
     "lang": "en",
@@ -2524,7 +2503,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Post-Quantum Authentication: Lessons from Prague",
+    "summary": "In October, the Internet Architecture Board (IAB) held a two-day workshop in Prague with people who are deploying post-quantum authentication. These are the first impressions from the co-chairs, ahead of the full workshop report.",
     "summarySource": "extractive",
     "clusterId": "1aef6accfcf4dfbd",
     "lang": "en",
@@ -2589,7 +2568,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Splunk Enterprise Security Watch Party: What’s New in Enterprise Security 8.8 - Splunk",
+    "summary": "Splunk Enterprise Security Watch Party: What’s New in Enterprise Security 8.8 Splunk",
     "summarySource": "extractive",
     "clusterId": "cba87e14e841715b",
     "lang": "en",
@@ -2627,6 +2606,35 @@
     "lang": "en",
     "license": null,
     "attribution": "via OpenTelemetry Blog"
+  },
+  {
+    "id": "8b35539ca193ffe6",
+    "title": "What’s up with email at IETF 127",
+    "url": "http://www.ietf.org/blog/ietf127-email/",
+    "canonicalUrl": "https://www.ietf.org/blog/ietf127-email",
+    "source": {
+      "id": "ietf-blog",
+      "name": "IETF Blog",
+      "homepage": "https://www.ietf.org/blog"
+    },
+    "author": "John Levine",
+    "publishedAt": "2026-11-11T15:35:00+00:00",
+    "fetchedAt": "2026-12-04T20:10:13+00:00",
+    "topics": [],
+    "tags": [],
+    "categories": [
+      "product-release",
+      "standards"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "Email is the oldest widely used application on the Internet, but it continues to evolve. At IETF 127 four working groups will meet to improve the security and usability of mail, and two Birds-of-a-Feather sessions propose improvements in mail operations and the way users sign up for mail subscriptions.",
+    "summarySource": "extractive",
+    "clusterId": "8b35539ca193ffe6",
+    "lang": "en",
+    "license": null,
+    "attribution": "via IETF Blog"
   },
   {
     "id": "ff2baa5783a3aa29",
@@ -2742,7 +2750,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Guest Post: SIDN Labs shares insight into traffic to the authoritative .nl nameservers.",
+    "summary": "SIDN publishes RSSAC002 traffic metrics for .nl",
     "summarySource": "extractive",
     "clusterId": "0372e4d6836a13e9",
     "lang": "en",
@@ -2775,7 +2783,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Capability reference for Splunk Enterprise Security - Splunk",
+    "summary": "Capability reference for Splunk Enterprise Security Splunk",
     "summarySource": "extractive",
     "clusterId": "5af0dd1f40c46a25",
     "lang": "en",
@@ -2977,10 +2985,7 @@
     "author": "Julio Gomez",
     "publishedAt": "2026-11-09T17:00:16+00:00",
     "fetchedAt": "2026-11-10T01:01:48+00:00",
-    "topics": [
-      "cisco-data-fabric",
-      "network-observability"
-    ],
+    "topics": [],
     "tags": [],
     "categories": [
       "tutorial"
@@ -2988,7 +2993,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Your AI coding assistant has never read your security reports, so it will write the bug you paid to find. One command turns a real finding into a rule in every IDE.",
+    "summary": "CodeGuard: Teaching your AI coding assistant to never write that bug again – Security Loop Series, Part 3",
     "summarySource": "extractive",
     "clusterId": "69f1d35479bb56bb",
     "lang": "en",
@@ -3380,7 +3385,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Set up and use HTTP Event Collector in Splunk Web | Splunk Cloud Platform (last updated 2026-11-06T23:24:16.390Z) Splunk",
+    "summary": "Set up and use HTTP Event Collector in Splunk Web | Splunk Cloud Platform (last updated 2026-11-06T23:24:16.390Z) - Splunk",
     "summarySource": "extractive",
     "clusterId": "335c8197b35960c9",
     "lang": "en",
@@ -3400,9 +3405,7 @@
     "author": "Xavier Marjou",
     "publishedAt": "2026-11-06T00:04:21+00:00",
     "fetchedAt": "2026-11-06T04:32:12+00:00",
-    "topics": [
-      "network-observability"
-    ],
+    "topics": [],
     "tags": [],
     "categories": [
       "news"
@@ -3410,7 +3413,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Guest Post: Packet captures are the ground truth of network operations, but analysing them is slow, requires specialist expertise, and does not scale. PCAP-LM rewrites captures into a form that AI assistants can read, helping address that mismatch.",
+    "summary": "PCAP-LM: Helping AI assistants read network traffic",
     "summarySource": "extractive",
     "clusterId": "3f9f09ab48b1c565",
     "lang": "en",
@@ -3712,7 +3715,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "AI Assistant overview | Splunk Cloud Platform, Splunk Enterprise (last updated 2026-11-03T23:50:12.275Z) - Splunk",
+    "summary": "AI Assistant overview | Splunk Cloud Platform, Splunk Enterprise (last updated 2026-11-03T23:50:12.275Z) Splunk",
     "summarySource": "extractive",
     "clusterId": "37edaffca30791a1",
     "lang": "en",
@@ -3917,7 +3920,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Cisco SD-WAN zero-day: defenses against Volt Typhoon - NeoTeo",
+    "summary": "Cisco SD-WAN zero-day: defenses against Volt Typhoon NeoTeo",
     "summarySource": "extractive",
     "clusterId": "4ab420ebc8841b26",
     "lang": "en",
@@ -5925,7 +5928,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Overview of threat intelligence in Splunk Enterprise Security - Splunk",
+    "summary": "Overview of threat intelligence in Splunk Enterprise Security Splunk",
     "summarySource": "extractive",
     "clusterId": "09f22d91dcb2e4d7",
     "lang": "en",
@@ -5949,9 +5952,9 @@
       "splunk"
     ],
     "tags": [
-      "splunk-enterprise",
       "10.4",
-      "release-notes"
+      "release-notes",
+      "splunk-enterprise"
     ],
     "categories": [
       "product-release",
@@ -6492,7 +6495,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Troubleshooting MySQL with OpenTelemetry Metrics - Oracle Blogs",
+    "summary": "Troubleshooting MySQL with OpenTelemetry Metrics Oracle Blogs",
     "summarySource": "extractive",
     "clusterId": "33d9d9319238afe7",
     "lang": "en",
@@ -6922,9 +6925,7 @@
     "author": null,
     "publishedAt": "2026-10-13T23:35:21+00:00",
     "fetchedAt": "2026-10-14T02:59:01+00:00",
-    "topics": [
-      "network-observability"
-    ],
+    "topics": [],
     "tags": [
       "opentelemetry"
     ],
@@ -6934,7 +6935,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "OpenTelemetry Collector Contrib v0.160.0 adds the ability to emit release candidate (RC) process semantic conventions metrics to the hostmetrics receiver’s process scraper, the last stage before a stable v1. The System SIG has worked on this for the better part of a year, and we think that the process metrics are in a good shape – but RC exists so the community can prove that. If you collect process metrics, we’d like you to try the new versioned output and tell us what breaks.",
+    "summary": "Versioned metrics: Shipping the first Release Candidate metrics in hostmetrics",
     "summarySource": "extractive",
     "clusterId": "b9b4539c6e6552c5",
     "lang": "en",
@@ -7845,7 +7846,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "When the Observability Layer Becomes the Attack Surface — Splunk’s MCP Server and the Protocol Vulnerability Nobody Patched Forkast News",
+    "summary": "When the Observability Layer Becomes the Attack Surface — Splunk’s MCP Server and the Protocol Vulnerability Nobody Patched - Forkast News",
     "summarySource": "extractive",
     "clusterId": "884110a51418e95f",
     "lang": "en",
@@ -9102,12 +9103,13 @@
     "topics": [],
     "tags": [],
     "categories": [
-      "product-release"
+      "product-release",
+      "standards"
     ],
     "audiences": [
       "global"
     ],
-    "summary": "New features for RFC-Editor.org",
+    "summary": "New features implemented on RFC-Editor.org aim to make the site more useful and engaging for RFC consumers.",
     "summarySource": "extractive",
     "clusterId": "6f18b5af74c74b5a",
     "lang": "en",
@@ -9509,7 +9511,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Quick Reference for SPL2 | Splunk Enterprise, Splunk Cloud Platform (last updated 2026-09-30T17:04:29.904Z) Splunk",
+    "summary": "Quick Reference for SPL2 | Splunk Enterprise, Splunk Cloud Platform (last updated 2026-09-30T17:04:29.904Z) - Splunk",
     "summarySource": "extractive",
     "clusterId": "776f5ce51945a1b4",
     "lang": "en",
@@ -11669,7 +11671,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Kubernetes Network Policy: 12 Steps to Zero Trust [2026] shattered.io",
+    "summary": "Kubernetes Network Policy: 12 Steps to Zero Trust [2026] - shattered.io",
     "summarySource": "extractive",
     "clusterId": "cfdad6a70f3514f6",
     "lang": "en",
@@ -12267,7 +12269,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Top 10 Best Kubernetes Security Tools in 2026 CyberSecurityNews",
+    "summary": "Top 10 Best Kubernetes Security Tools in 2026 - CyberSecurityNews",
     "summarySource": "extractive",
     "clusterId": "3a02f800a8aa60bf",
     "lang": "en",
@@ -14044,12 +14046,13 @@
       "splunk"
     ],
     "tags": [
+      "splunk-enterprise",
       "10.4",
-      "release-notes",
-      "splunk-enterprise"
+      "release-notes"
     ],
     "categories": [
-      "product-release"
+      "product-release",
+      "tutorial"
     ],
     "audiences": [
       "global"
