@@ -1,5 +1,33 @@
 [
   {
+    "id": "fc43b0be7681aed6",
+    "title": "Why SPF or DKIM can pass while DMARC fails",
+    "url": "https://blog.apnic.net/2026/12/04/why-spf-or-dkim-can-pass-while-dmarc-fails/",
+    "canonicalUrl": "https://blog.apnic.net/2026/12/04/why-spf-or-dkim-can-pass-while-dmarc-fails",
+    "source": {
+      "id": "apnic-blog",
+      "name": "APNIC Blog",
+      "homepage": "https://blog.apnic.net"
+    },
+    "author": "Ramesh Choudhary",
+    "publishedAt": "2026-12-03T23:41:22+00:00",
+    "fetchedAt": "2026-12-04T09:26:22+00:00",
+    "topics": [],
+    "tags": [],
+    "categories": [
+      "tutorial"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "Guest Post: SPF and DKIM can both pass while DMARC fails because authentication alone is not enough. Here's how to troubleshoot the failure.",
+    "summarySource": "extractive",
+    "clusterId": "fc43b0be7681aed6",
+    "lang": "en",
+    "license": null,
+    "attribution": "via APNIC Blog"
+  },
+  {
     "id": "81b772761ea6f931",
     "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
     "url": "https://blog.cloudflare.com/project-quantum-leap/",
@@ -50,12 +78,395 @@
     "audiences": [
       "global"
     ],
-    "summary": "On 27 November the US Department of Commerce filed an order that bars RETN (AS9002) from providing transit, peering, exchange access and BGP routing in the US or to US persons from 1 January 2027. I want to look at what follows from it and what it shows about how exposed the rest of us are.",
+    "summary": "What the RETN Order Exposes",
     "summarySource": "extractive",
     "clusterId": "15ea3bbd8bc61469",
     "lang": "en",
     "license": null,
     "attribution": "via RIPE Labs"
+  },
+  {
+    "id": "ed60b37eccb7e79f",
+    "title": "Troubleshooting common errors - Splunk",
+    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNYURKbGU1bHNRMWxEYU11Sll5MkRVWU9xV0hnU1cyTlB3aEE1eTlqbE52SkFVbVN0VXl4Mks1SGY1WXpYRnpjOHF4NENWMXRVMDJMY2g4SWp5NWp6bmZHWTBOSGRZVXpsZmZEaHFOUlhDX01qa0xqRFZvMXNESmd1N2Itd0JNaGozY1MwajRHVUVIcEkyNFhyM3IwWE9VVFpBdTVqNG5Uc21Oc3Z0cVhpT3dScGNfSXhsREpVRnlKYndjTHMxVUx5a0Rfcmx2ZkdZakJoLXJ2QkxCa2QyajR6ZnlTMTFTUWVjY2FvZDBXeXY4cDhHZTFsRzhZYVhydVdlYkpfMGU4VEI?oc=5",
+    "canonicalUrl": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNYURKbGU1bHNRMWxEYU11Sll5MkRVWU9xV0hnU1cyTlB3aEE1eTlqbE52SkFVbVN0VXl4Mks1SGY1WXpYRnpjOHF4NENWMXRVMDJMY2g4SWp5NWp6bmZHWTBOSGRZVXpsZmZEaHFOUlhDX01qa0xqRFZvMXNESmd1N2Itd0JNaGozY1MwajRHVUVIcEkyNFhyM3IwWE9VVFpBdTVqNG5Uc21Oc3Z0cVhpT3dScGNfSXhsREpVRnlKYndjTHMxVUx5a0Rfcmx2ZkdZakJoLXJ2QkxCa2QyajR6ZnlTMTFTUWVjY2FvZDBXeXY4cDhHZTFsRzhZYVhydVdlYkpfMGU4VEI?oc=5",
+    "source": {
+      "id": "gnews-splunk-blog",
+      "name": "Splunk",
+      "homepage": "https://www.splunk.com/en_us/blog"
+    },
+    "author": null,
+    "publishedAt": "2026-12-02T22:24:29+00:00",
+    "fetchedAt": "2026-12-04T09:26:22+00:00",
+    "topics": [
+      "splunk"
+    ],
+    "tags": [],
+    "categories": [
+      "news"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "Troubleshooting common errors Splunk",
+    "summarySource": "extractive",
+    "clusterId": "ed60b37eccb7e79f",
+    "lang": "en",
+    "license": null,
+    "attribution": "via Splunk (Google News)"
+  },
+  {
+    "id": "ecc6d2545ef9f4b1",
+    "title": "ESCU components - Splunk",
+    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOcTZ6SGdaTnJkeVFuVjFVUDVreXZLV2J6aU9hNUxGWWY4eEMwVk9ldzlVOGRHZHBuRmI2UEI5Mkh0dWY1SDhpOVdiVG5HaVg5dmhGRzVVdDRpalMyOHp4MnVNaGFJNGw5OExQYXFLWjBXWFl0QzN2YXhGTHVSTnFMakY4SkZxcDVVQ3hhUXloamJrTzlPVklVb2Z3YXpTd2dVeXVUVGoydW14T1JrNEMxRDBPMGJZd2k1eERZVlYxNzdGejhycGZMOHoyMGYwMUJDbmhqejN5Z2JQbXRuUHJUTWEyLUY1TVlZMC1hRlpJNS1GMlhBdVE?oc=5",
+    "canonicalUrl": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOcTZ6SGdaTnJkeVFuVjFVUDVreXZLV2J6aU9hNUxGWWY4eEMwVk9ldzlVOGRHZHBuRmI2UEI5Mkh0dWY1SDhpOVdiVG5HaVg5dmhGRzVVdDRpalMyOHp4MnVNaGFJNGw5OExQYXFLWjBXWFl0QzN2YXhGTHVSTnFMakY4SkZxcDVVQ3hhUXloamJrTzlPVklVb2Z3YXpTd2dVeXVUVGoydW14T1JrNEMxRDBPMGJZd2k1eERZVlYxNzdGejhycGZMOHoyMGYwMUJDbmhqejN5Z2JQbXRuUHJUTWEyLUY1TVlZMC1hRlpJNS1GMlhBdVE?oc=5",
+    "source": {
+      "id": "gnews-splunk-blog",
+      "name": "Splunk",
+      "homepage": "https://www.splunk.com/en_us/blog"
+    },
+    "author": null,
+    "publishedAt": "2026-12-02T22:24:29+00:00",
+    "fetchedAt": "2026-12-04T09:26:22+00:00",
+    "topics": [
+      "splunk"
+    ],
+    "tags": [],
+    "categories": [
+      "security"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "ESCU components Splunk",
+    "summarySource": "extractive",
+    "clusterId": "ecc6d2545ef9f4b1",
+    "lang": "en",
+    "license": null,
+    "attribution": "via Splunk (Google News)"
+  },
+  {
+    "id": "ebf0405daaa0f12f",
+    "title": "ESCU user interface - Splunk",
+    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPaVNSSDF3cjZuellxOGE5aXIweHNuM0hMQzR0enNPTmlqSUJMMVV2UUdYOFM4N2xvX1FBeUV5dnVLVVpSSEZudEQ3aEpoUlBCN0pDRWdaOGt6VnB3YXd3dlVibThqSkZFT1lpUkg5bFIyYjNOUlg2VEc3OGtlZ2hscVlQejZVN2swSHNHdnpfNHhNZDMxWnA2bHEydEpFSEJ5MVlPaWFHMmNZdW9QeGJrNjkzRlVFWkdLQTV2RzJHTXh0ZHNZNnlCc0c2WV9zSW0wQU9TSm5SRjc5Y3JBN2c1YlZ2RVM1Z3JXa2lzMUlvS21vZWdGN0pDTC1Kaw?oc=5",
+    "canonicalUrl": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPaVNSSDF3cjZuellxOGE5aXIweHNuM0hMQzR0enNPTmlqSUJMMVV2UUdYOFM4N2xvX1FBeUV5dnVLVVpSSEZudEQ3aEpoUlBCN0pDRWdaOGt6VnB3YXd3dlVibThqSkZFT1lpUkg5bFIyYjNOUlg2VEc3OGtlZ2hscVlQejZVN2swSHNHdnpfNHhNZDMxWnA2bHEydEpFSEJ5MVlPaWFHMmNZdW9QeGJrNjkzRlVFWkdLQTV2RzJHTXh0ZHNZNnlCc0c2WV9zSW0wQU9TSm5SRjc5Y3JBN2c1YlZ2RVM1Z3JXa2lzMUlvS21vZWdGN0pDTC1Kaw?oc=5",
+    "source": {
+      "id": "gnews-splunk-blog",
+      "name": "Splunk",
+      "homepage": "https://www.splunk.com/en_us/blog"
+    },
+    "author": null,
+    "publishedAt": "2026-12-02T22:24:29+00:00",
+    "fetchedAt": "2026-12-04T09:26:22+00:00",
+    "topics": [
+      "splunk"
+    ],
+    "tags": [],
+    "categories": [
+      "security"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "ESCU user interface Splunk",
+    "summarySource": "extractive",
+    "clusterId": "ebf0405daaa0f12f",
+    "lang": "en",
+    "license": null,
+    "attribution": "via Splunk (Google News)"
+  },
+  {
+    "id": "db831efd020f9553",
+    "title": "Exploring security content with Splunk Enterprise Security - Splunk",
+    "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPN1paX2tjUWNSQmthQ2tJUFJFak9xT2lXYmYzMlQ3WHlrNVJ3eTlxQnBZa09jbDQ2LU5aeVplUmUtOEh1aTNjZUlSUkJqTmRhTDRDeGtSdGp1RFl3NFlKczZkc2dlOU1INnZ3UktiZXZRc2V4RUJqODBMM1NtcVlhbEFvRXF4amVCeHotbkFvZ1cxZmt4R1FuNlpGQkgxTW96SmVQN2wxYVZ3cU1ROFhhaFV3a1g4Y1l3T1BZMUNJX2lJSW8za2tVRFlyNG5lNTM3NUs2bjloNlU2WllPTVZWUmt4WlZCUWk2RE12WU5aUnFoZTJXTGZoREczN3Y1N2tLanN2YlZ4QnR6clJSeE1XV1FNNzh2ZVFNRTVydlk0ZDNoaV9pVlM4UXdIZ0kzWWs?oc=5",
+    "canonicalUrl": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPN1paX2tjUWNSQmthQ2tJUFJFak9xT2lXYmYzMlQ3WHlrNVJ3eTlxQnBZa09jbDQ2LU5aeVplUmUtOEh1aTNjZUlSUkJqTmRhTDRDeGtSdGp1RFl3NFlKczZkc2dlOU1INnZ3UktiZXZRc2V4RUJqODBMM1NtcVlhbEFvRXF4amVCeHotbkFvZ1cxZmt4R1FuNlpGQkgxTW96SmVQN2wxYVZ3cU1ROFhhaFV3a1g4Y1l3T1BZMUNJX2lJSW8za2tVRFlyNG5lNTM3NUs2bjloNlU2WllPTVZWUmt4WlZCUWk2RE12WU5aUnFoZTJXTGZoREczN3Y1N2tLanN2YlZ4QnR6clJSeE1XV1FNNzh2ZVFNRTVydlk0ZDNoaV9pVlM4UXdIZ0kzWWs?oc=5",
+    "source": {
+      "id": "gnews-splunk-blog",
+      "name": "Splunk",
+      "homepage": "https://www.splunk.com/en_us/blog"
+    },
+    "author": null,
+    "publishedAt": "2026-12-02T22:24:29+00:00",
+    "fetchedAt": "2026-12-04T09:26:22+00:00",
+    "topics": [
+      "splunk"
+    ],
+    "tags": [
+      "enterprise-security"
+    ],
+    "categories": [
+      "product-release",
+      "security"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "Exploring security content with Splunk Enterprise Security Splunk",
+    "summarySource": "extractive",
+    "clusterId": "db831efd020f9553",
+    "lang": "en",
+    "license": null,
+    "attribution": "via Splunk (Google News)"
+  },
+  {
+    "id": "b058399c9003ee3e",
+    "title": "Implement security use cases using the Use Case Library in Splunk Enterprise Security - Splunk",
+    "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQbVBsMzRpdU5fb01DOHBtdm5CZ1F0VHZLaXRXVGlSblItdWVYam5pRERiSVF3WHAyMjNFcjFmT2NCbGJOQ3EzNXBFa3ZZM2NCYUFxRk5jYUpuQUVjOF91ckFhYVlJajA5VUJXS2piMzRpZVAycF9PYmJ0N1RoRkpRVWN2MkxVdGx6S0F5WlNCaE9TQ016aGM3Z3hTOVBjdFFFNmhiSWdPQ1pyR0JLai1tQ1BGWkJLZTV3emJvNFJRM2d6Rll3b25FclQ1QVYxSDJ0MG5XeDc5YjQ3SGVvbEZlT3RSb3BMNzczTDdqci1RM2NrMElJSjlLbndBbk5UOHZ2NWtCWkNqZVRNR0paaXduSEk2OFMxdjJOdl9DYUJEZ1dLemlTVnNDN25xVWx4TUkybXRoM19vcXVNNGhNb0diZko2RFdQcE56WGlJQkdhN2tYNlU?oc=5",
+    "canonicalUrl": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQbVBsMzRpdU5fb01DOHBtdm5CZ1F0VHZLaXRXVGlSblItdWVYam5pRERiSVF3WHAyMjNFcjFmT2NCbGJOQ3EzNXBFa3ZZM2NCYUFxRk5jYUpuQUVjOF91ckFhYVlJajA5VUJXS2piMzRpZVAycF9PYmJ0N1RoRkpRVWN2MkxVdGx6S0F5WlNCaE9TQ016aGM3Z3hTOVBjdFFFNmhiSWdPQ1pyR0JLai1tQ1BGWkJLZTV3emJvNFJRM2d6Rll3b25FclQ1QVYxSDJ0MG5XeDc5YjQ3SGVvbEZlT3RSb3BMNzczTDdqci1RM2NrMElJSjlLbndBbk5UOHZ2NWtCWkNqZVRNR0paaXduSEk2OFMxdjJOdl9DYUJEZ1dLemlTVnNDN25xVWx4TUkybXRoM19vcXVNNGhNb0diZko2RFdQcE56WGlJQkdhN2tYNlU?oc=5",
+    "source": {
+      "id": "gnews-splunk-blog",
+      "name": "Splunk",
+      "homepage": "https://www.splunk.com/en_us/blog"
+    },
+    "author": null,
+    "publishedAt": "2026-12-02T22:24:29+00:00",
+    "fetchedAt": "2026-12-04T09:26:22+00:00",
+    "topics": [
+      "splunk"
+    ],
+    "tags": [
+      "enterprise-security"
+    ],
+    "categories": [
+      "product-release",
+      "security"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "Implement security use cases using the Use Case Library in Splunk Enterprise Security Splunk",
+    "summarySource": "extractive",
+    "clusterId": "b058399c9003ee3e",
+    "lang": "en",
+    "license": null,
+    "attribution": "via Splunk (Google News)"
+  },
+  {
+    "id": "a57e11e3971828b2",
+    "title": "Get started with the Risk Notable Playbook Pack for Splunk SOAR - Splunk",
+    "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxPM1FHdlVDbVB2UUtYazA3TGp0LXJ3T1YtSk5iXzM0YnJSYUljbEdxbTN0Q3dxTTdQNVBCSFdNdUYwQzVkd3lkRzdPZzY0aVFQMGllNHotQmZJQ09uSW83ZUdwX1Q5Tk5VSWptSGFLdXJ4Sm5jRUQ3MFJxdW1MR2dxSExiRzlFdkM3MUhSaHRmWUFGdXM1dVFVNDhIRzJZQXJxeWZ6TG1FMnVWTC0tbUx4NXZ6TlNtQlh6aXF5NlRkT3lNVVlRRE9FbDFqRjhFUlRlZGtzazEyTkxGa19JS3E0LXNMRThuclVMd29tblNzbGlsVVRWU2h3XzFyMlZIZ1h0U3lyNkxrY1h4SkhwLVlpVll4S3pfZUtsUDFKcng3SV9JeXJFdDdZRE93MGxaTkNUNkVVaDJoNzZ1Tmh4eDVOSkVKa2VhcjBvNDNRV0M4NXQ3X1hpRnkxN0prVHZvaWRFdjFObW96aXFJME5XeFFrVmhkN0laUQ?oc=5",
+    "canonicalUrl": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxPM1FHdlVDbVB2UUtYazA3TGp0LXJ3T1YtSk5iXzM0YnJSYUljbEdxbTN0Q3dxTTdQNVBCSFdNdUYwQzVkd3lkRzdPZzY0aVFQMGllNHotQmZJQ09uSW83ZUdwX1Q5Tk5VSWptSGFLdXJ4Sm5jRUQ3MFJxdW1MR2dxSExiRzlFdkM3MUhSaHRmWUFGdXM1dVFVNDhIRzJZQXJxeWZ6TG1FMnVWTC0tbUx4NXZ6TlNtQlh6aXF5NlRkT3lNVVlRRE9FbDFqRjhFUlRlZGtzazEyTkxGa19JS3E0LXNMRThuclVMd29tblNzbGlsVVRWU2h3XzFyMlZIZ1h0U3lyNkxrY1h4SkhwLVlpVll4S3pfZUtsUDFKcng3SV9JeXJFdDdZRE93MGxaTkNUNkVVaDJoNzZ1Tmh4eDVOSkVKa2VhcjBvNDNRV0M4NXQ3X1hpRnkxN0prVHZvaWRFdjFObW96aXFJME5XeFFrVmhkN0laUQ?oc=5",
+    "source": {
+      "id": "gnews-splunk-blog",
+      "name": "Splunk",
+      "homepage": "https://www.splunk.com/en_us/blog"
+    },
+    "author": null,
+    "publishedAt": "2026-12-02T22:24:29+00:00",
+    "fetchedAt": "2026-12-04T09:26:22+00:00",
+    "topics": [
+      "splunk"
+    ],
+    "tags": [
+      "splunk-soar"
+    ],
+    "categories": [
+      "security"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "Get started with the Risk Notable Playbook Pack for Splunk SOAR Splunk",
+    "summarySource": "extractive",
+    "clusterId": "a57e11e3971828b2",
+    "lang": "en",
+    "license": null,
+    "attribution": "via Splunk (Google News)"
+  },
+  {
+    "id": "83dd86d87433583c",
+    "title": "Configure Splunk Enterprise Security to use the Machine Learning Toolkit - Splunk",
+    "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxNMjIzQ2pDV1RZV2wtZ25ULWxvRmdhM2lOV3NDNUp4X21za1U2M0QzTlUtLTJVeXF4QXBlNjZJbTlrY1lKcncxTEw5OXhSYXo0OTdTNlp5eEtqT0Y1U1BteHo4ZU1wMWdPcnZBQnBGZEx2VWRrRlFKTFNxZTAwSXJpcnpId0NsNUpTTlkwdWt3ZWhQdXJ5dEhXcWxpZmpGLTV5Y2F2TWlvUWtkRk5QcF9Xa2twOTFSMmdKd2piMzlRTUdNSElFazhTX2loWXVkVkoyM1pjTG5lcy1fcURFTG5PVElrazBudmR3N1dmUHBwaWFXOGlRUTZiWWxYX0pVdVpLUkNfMmpfOFRPWk5mdl9fQ0s2QnBQaEtraXZIM25BM05vQnpOQzFWRGxCRVdFVXBhZVBiOFVrMVVfNDFseDZhRVFGVXE1aEtPVndtX0V4bzhPaWNPVXBNMGVqQWlTN1hnSUFEb2pReS02SWU1YTRndmt4YkRhQktUdmxhSnBpOA?oc=5",
+    "canonicalUrl": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxNMjIzQ2pDV1RZV2wtZ25ULWxvRmdhM2lOV3NDNUp4X21za1U2M0QzTlUtLTJVeXF4QXBlNjZJbTlrY1lKcncxTEw5OXhSYXo0OTdTNlp5eEtqT0Y1U1BteHo4ZU1wMWdPcnZBQnBGZEx2VWRrRlFKTFNxZTAwSXJpcnpId0NsNUpTTlkwdWt3ZWhQdXJ5dEhXcWxpZmpGLTV5Y2F2TWlvUWtkRk5QcF9Xa2twOTFSMmdKd2piMzlRTUdNSElFazhTX2loWXVkVkoyM1pjTG5lcy1fcURFTG5PVElrazBudmR3N1dmUHBwaWFXOGlRUTZiWWxYX0pVdVpLUkNfMmpfOFRPWk5mdl9fQ0s2QnBQaEtraXZIM25BM05vQnpOQzFWRGxCRVdFVXBhZVBiOFVrMVVfNDFseDZhRVFGVXE1aEtPVndtX0V4bzhPaWNPVXBNMGVqQWlTN1hnSUFEb2pReS02SWU1YTRndmt4YkRhQktUdmxhSnBpOA?oc=5",
+    "source": {
+      "id": "gnews-splunk-blog",
+      "name": "Splunk",
+      "homepage": "https://www.splunk.com/en_us/blog"
+    },
+    "author": null,
+    "publishedAt": "2026-12-02T22:24:29+00:00",
+    "fetchedAt": "2026-12-04T09:26:22+00:00",
+    "topics": [
+      "splunk"
+    ],
+    "tags": [
+      "enterprise-security"
+    ],
+    "categories": [
+      "product-release",
+      "security",
+      "tutorial"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "Configure Splunk Enterprise Security to use the Machine Learning Toolkit Splunk",
+    "summarySource": "extractive",
+    "clusterId": "83dd86d87433583c",
+    "lang": "en",
+    "license": null,
+    "attribution": "via Splunk (Google News)"
+  },
+  {
+    "id": "6848d8a3f2d1d965",
+    "title": "Use the tagging system with the playbook pack for Splunk SOAR - Splunk",
+    "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxNU2RvWkV6OG53bFFkSE81ZlBMZ2taQVBtMG05UTNad202SU9RZnhOWl9FSHB3NVp5UW83WmFkRzRmTmZEbk13ZGlSa1ZRalA4VVRoY3dQaTZiS2xGeXFDQ1VSSmVETzJfNFJpcWJ4M2lmREwzXzdjMk5zSENDMnltLTByUUw5bUJTUGxnZFZpVzJPNW9PYUpGaG9RbGNDUTI1QlZ1c2J5Z2k5SXJPQzNVaDVfRGxaQTBacmdWVjVwR1pEMGpsMDlINm4wcEJBcVYwX18tWXhQMExpeG4ySkJHZlRCMkkyQnpaS0VnbmJrOFp6S0dqclBCZFpwQ3gxcXZZano5c0xoa20xZ2N1Rl92N1h6SkQzQTNVSkJHTURzbWhzVUJ6czBRamF1eEFudmFHaDNVbUJVckdqUGRNajVVLTd0ODE0ME9jczkweG91Y0d4M2MtT2F1ejFheWV1dzRFWWlyNnlJb0RTc2dHOXQzaE5Pdw?oc=5",
+    "canonicalUrl": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxNU2RvWkV6OG53bFFkSE81ZlBMZ2taQVBtMG05UTNad202SU9RZnhOWl9FSHB3NVp5UW83WmFkRzRmTmZEbk13ZGlSa1ZRalA4VVRoY3dQaTZiS2xGeXFDQ1VSSmVETzJfNFJpcWJ4M2lmREwzXzdjMk5zSENDMnltLTByUUw5bUJTUGxnZFZpVzJPNW9PYUpGaG9RbGNDUTI1QlZ1c2J5Z2k5SXJPQzNVaDVfRGxaQTBacmdWVjVwR1pEMGpsMDlINm4wcEJBcVYwX18tWXhQMExpeG4ySkJHZlRCMkkyQnpaS0VnbmJrOFp6S0dqclBCZFpwQ3gxcXZZano5c0xoa20xZ2N1Rl92N1h6SkQzQTNVSkJHTURzbWhzVUJ6czBRamF1eEFudmFHaDNVbUJVckdqUGRNajVVLTd0ODE0ME9jczkweG91Y0d4M2MtT2F1ejFheWV1dzRFWWlyNnlJb0RTc2dHOXQzaE5Pdw?oc=5",
+    "source": {
+      "id": "gnews-splunk-blog",
+      "name": "Splunk",
+      "homepage": "https://www.splunk.com/en_us/blog"
+    },
+    "author": null,
+    "publishedAt": "2026-12-02T22:24:29+00:00",
+    "fetchedAt": "2026-12-04T09:26:22+00:00",
+    "topics": [
+      "splunk"
+    ],
+    "tags": [
+      "splunk-soar"
+    ],
+    "categories": [
+      "security"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "Use the tagging system with the playbook pack for Splunk SOAR Splunk",
+    "summarySource": "extractive",
+    "clusterId": "6848d8a3f2d1d965",
+    "lang": "en",
+    "license": null,
+    "attribution": "via Splunk (Google News)"
+  },
+  {
+    "id": "4ce1ff3ae0ca0d25",
+    "title": "What is Splunk Enterprise Security Content Update? - Splunk",
+    "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPV3pJVU5PRDdIU1VwaTE4cDA2OEpGRmhsVU1Uc2VPRnRVc3hwNUQ3dEc5SFB2TmZFUTM5Ylk5bmxBV1d2QXdNZzVaSmpCUXpuMGJ4d2hjQWVOVnZoeE9wYjhvenVyWTlLQk9RdFltd290Q3cyYlE3Z0xld0FlTnV0YmJ2MTdSS241NWJSUzBEYXI1MzJER2w5aGtuTmV0WVJuRlUyY0hyN0FhOXlVcUhJXzF2TGpPWjZlVVZodnh2LThJNFFmUWF2SVpxYU1EeGo4cE5FaHptT21neW45UFdmajVfOF9rMkRoeU1CRl9SN1BfcVQ3VkpmV3pFVjJ2RDdVd09DS282b2lEaG9ZdE03OXVxZG1sc1ZxQzg0eEdkNEk3V1U?oc=5",
+    "canonicalUrl": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPV3pJVU5PRDdIU1VwaTE4cDA2OEpGRmhsVU1Uc2VPRnRVc3hwNUQ3dEc5SFB2TmZFUTM5Ylk5bmxBV1d2QXdNZzVaSmpCUXpuMGJ4d2hjQWVOVnZoeE9wYjhvenVyWTlLQk9RdFltd290Q3cyYlE3Z0xld0FlTnV0YmJ2MTdSS241NWJSUzBEYXI1MzJER2w5aGtuTmV0WVJuRlUyY0hyN0FhOXlVcUhJXzF2TGpPWjZlVVZodnh2LThJNFFmUWF2SVpxYU1EeGo4cE5FaHptT21neW45UFdmajVfOF9rMkRoeU1CRl9SN1BfcVQ3VkpmV3pFVjJ2RDdVd09DS282b2lEaG9ZdE03OXVxZG1sc1ZxQzg0eEdkNEk3V1U?oc=5",
+    "source": {
+      "id": "gnews-splunk-blog",
+      "name": "Splunk",
+      "homepage": "https://www.splunk.com/en_us/blog"
+    },
+    "author": null,
+    "publishedAt": "2026-12-02T22:24:29+00:00",
+    "fetchedAt": "2026-12-04T09:26:22+00:00",
+    "topics": [
+      "splunk"
+    ],
+    "tags": [
+      "enterprise-security"
+    ],
+    "categories": [
+      "product-release",
+      "security"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "What is Splunk Enterprise Security Content Update? Splunk",
+    "summarySource": "extractive",
+    "clusterId": "4ce1ff3ae0ca0d25",
+    "lang": "en",
+    "license": null,
+    "attribution": "via Splunk (Google News)"
+  },
+  {
+    "id": "3ad5752c6baa6410",
+    "title": "Security content in the Use Case Library in Splunk Enterprise Security - Splunk",
+    "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNYlVnSlhlaHF5cGdiYXhqb2VaVTljQUk5STNMNXFOa0tENzEzWElRWTk0VUpjSWczc3AxeVFxUUI5Tl9pLVE4SUpPMk9XYjZoNWVrcjRxei1pT3c2TUl2cE0tX3ppc1N2X2lZeno1all5bVZ2Vkltc25NSE81RWVkaURDcTFWbThnUWhwSEpobFpTYnl3dldqeWRUQll2QnVMTUxBYW9QNS14ZklVU2ZPeFNZRlQxd0YxaTBVWXhiTDNodGxHOG9NeXB0cV9YbXUycTZfZnNqMHlweDNna0hNdkVFUjJiaHB6cmx5dGhkQkJmWEV1MnU5UE5NMVlEd3daV2ZJdkpiaFBqb0JuWWJld0xYTE03eklnRnYyc1dZdG4xTUUwYXpoRnM2Vl9YRGo0QUtFampZOGRZSFlnSkNn?oc=5",
+    "canonicalUrl": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNYlVnSlhlaHF5cGdiYXhqb2VaVTljQUk5STNMNXFOa0tENzEzWElRWTk0VUpjSWczc3AxeVFxUUI5Tl9pLVE4SUpPMk9XYjZoNWVrcjRxei1pT3c2TUl2cE0tX3ppc1N2X2lZeno1all5bVZ2Vkltc25NSE81RWVkaURDcTFWbThnUWhwSEpobFpTYnl3dldqeWRUQll2QnVMTUxBYW9QNS14ZklVU2ZPeFNZRlQxd0YxaTBVWXhiTDNodGxHOG9NeXB0cV9YbXUycTZfZnNqMHlweDNna0hNdkVFUjJiaHB6cmx5dGhkQkJmWEV1MnU5UE5NMVlEd3daV2ZJdkpiaFBqb0JuWWJld0xYTE03eklnRnYyc1dZdG4xTUUwYXpoRnM2Vl9YRGo0QUtFampZOGRZSFlnSkNn?oc=5",
+    "source": {
+      "id": "gnews-splunk-blog",
+      "name": "Splunk",
+      "homepage": "https://www.splunk.com/en_us/blog"
+    },
+    "author": null,
+    "publishedAt": "2026-12-02T22:24:29+00:00",
+    "fetchedAt": "2026-12-04T09:26:22+00:00",
+    "topics": [
+      "splunk"
+    ],
+    "tags": [
+      "enterprise-security"
+    ],
+    "categories": [
+      "product-release",
+      "security"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "Security content in the Use Case Library in Splunk Enterprise Security Splunk",
+    "summarySource": "extractive",
+    "clusterId": "3ad5752c6baa6410",
+    "lang": "en",
+    "license": null,
+    "attribution": "via Splunk (Google News)"
+  },
+  {
+    "id": "7e739df743966649",
+    "title": "View analytics stories on the Splunk Security Content website - Splunk",
+    "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxNeWQyWDJ3YVhiSU5aSkhwSVhLdmQyUkpsZFlWUmh1c25LcmpBem81MDVFVmNZR3NYSDJCLWp6ZzhpVkppWlRaRWtPMFdFXzFhYXY2Q0NxTDd2OE5aZlZkZTdqMzYyTEwzSGhESi0tX2NtUmJGMjROTDVTbjJodVA3eTV3ZnVtQTZGYXRkYnpHcURHcWM0S0EtSHNkU2JHMWphNzhpMDU3RUxOcVViTHVNQkNCY01ISFYyZkRCcVlXWGlmU2htMDE0VHpaT1lKSmRqSlhtV2JCcnRRV2s2LTkxY3Q3S0ctYlAyYVZnZjFFS1JIdGdpa1p5RjlPYzdkOHJDMDNWYk96QVh2WDZxSFJ4QUc0SnMwOXhLeTQwRVR6WFU0dDJKS2NxYjdKS3BLNWNGaVY1QzYxOHRJX0pzSFJ0YnRxVmVYNlo1RlNyUFZBaFAySDNPU1JlMTNJemRvdktGSHQ3bW1yblptalpE?oc=5",
+    "canonicalUrl": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxNeWQyWDJ3YVhiSU5aSkhwSVhLdmQyUkpsZFlWUmh1c25LcmpBem81MDVFVmNZR3NYSDJCLWp6ZzhpVkppWlRaRWtPMFdFXzFhYXY2Q0NxTDd2OE5aZlZkZTdqMzYyTEwzSGhESi0tX2NtUmJGMjROTDVTbjJodVA3eTV3ZnVtQTZGYXRkYnpHcURHcWM0S0EtSHNkU2JHMWphNzhpMDU3RUxOcVViTHVNQkNCY01ISFYyZkRCcVlXWGlmU2htMDE0VHpaT1lKSmRqSlhtV2JCcnRRV2s2LTkxY3Q3S0ctYlAyYVZnZjFFS1JIdGdpa1p5RjlPYzdkOHJDMDNWYk96QVh2WDZxSFJ4QUc0SnMwOXhLeTQwRVR6WFU0dDJKS2NxYjdKS3BLNWNGaVY1QzYxOHRJX0pzSFJ0YnRxVmVYNlo1RlNyUFZBaFAySDNPU1JlMTNJemRvdktGSHQ3bW1yblptalpE?oc=5",
+    "source": {
+      "id": "gnews-splunk-blog",
+      "name": "Splunk",
+      "homepage": "https://www.splunk.com/en_us/blog"
+    },
+    "author": null,
+    "publishedAt": "2026-12-02T22:24:05+00:00",
+    "fetchedAt": "2026-12-04T09:26:22+00:00",
+    "topics": [
+      "splunk"
+    ],
+    "tags": [],
+    "categories": [
+      "news"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "View analytics stories on the Splunk Security Content website Splunk",
+    "summarySource": "extractive",
+    "clusterId": "7e739df743966649",
+    "lang": "en",
+    "license": null,
+    "attribution": "via Splunk (Google News)"
+  },
+  {
+    "id": "9c1c8e0ca8fb56c4",
+    "title": "Install the Splunk Enterprise Security Content Update Subscription Service - Splunk",
+    "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOR3BsN3NzSkFtdWFuU1g2RS1OWGtObEpxM01lM3dTTHc5WGpPaFFfa25OM0pIR21tLUVHaXVmb01aSnpaZUo5NC01TUZqQXZYdDd3SkdJTy1XNkNtbm4waG1zdjJsQzNhN1prTHlEYzdCN1FUeEktc3Q0dENOLTlCT2ljRDNFZ3NYUkNrdldoSzhVQUFtZzFFX01kU2pOVEtXSzhrQXU3ckRqYzVVWm9KTl9iazFWSXlib1RYTlNZdW9ReHg4ZVpsZzc2OVE4aWhNY1JJQjVuX1UzbzZsNDdOclRNQndsU1Y4ck8yTnNOdlVzOXM2eFFUUjVCemVwY3F2VHM1T3NlVXFKRllXTU9haVlxZGlDZXpmT01J?oc=5",
+    "canonicalUrl": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOR3BsN3NzSkFtdWFuU1g2RS1OWGtObEpxM01lM3dTTHc5WGpPaFFfa25OM0pIR21tLUVHaXVmb01aSnpaZUo5NC01TUZqQXZYdDd3SkdJTy1XNkNtbm4waG1zdjJsQzNhN1prTHlEYzdCN1FUeEktc3Q0dENOLTlCT2ljRDNFZ3NYUkNrdldoSzhVQUFtZzFFX01kU2pOVEtXSzhrQXU3ckRqYzVVWm9KTl9iazFWSXlib1RYTlNZdW9ReHg4ZVpsZzc2OVE4aWhNY1JJQjVuX1UzbzZsNDdOclRNQndsU1Y4ck8yTnNOdlVzOXM2eFFUUjVCemVwY3F2VHM1T3NlVXFKRllXTU9haVlxZGlDZXpmT01J?oc=5",
+    "source": {
+      "id": "gnews-splunk-blog",
+      "name": "Splunk",
+      "homepage": "https://www.splunk.com/en_us/blog"
+    },
+    "author": null,
+    "publishedAt": "2026-12-02T22:23:18+00:00",
+    "fetchedAt": "2026-12-04T09:26:22+00:00",
+    "topics": [
+      "splunk"
+    ],
+    "tags": [
+      "enterprise-security"
+    ],
+    "categories": [
+      "product-release",
+      "security"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "Install the Splunk Enterprise Security Content Update Subscription Service Splunk",
+    "summarySource": "extractive",
+    "clusterId": "9c1c8e0ca8fb56c4",
+    "lang": "en",
+    "license": null,
+    "attribution": "via Splunk (Google News)"
   },
   {
     "id": "cd1d7627cff6f5e6",
@@ -150,6 +561,36 @@
     "attribution": "via Cloudflare Blog"
   },
   {
+    "id": "51f2a5fa7f1e57dd",
+    "title": "What's new - Splunk",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUkJZQUR6alR6TmVMbG5tZk96UDRVUUI1dTR2dXhsXzNwNTZsWTh5eU9KWFVISEFuVDF3ZEpIRVo1bExMRFVEQ2JBd0E5Uklqd042X2YwRnlWRjZOdlRhRi1QZU9CSUlER05HT1hBNGFHeHA5ZWR0V1NKYW11ZndtcmdEV0xEM1JoT1pfZDVUM1QxMWJKTVUwT3VJczZGSTFuZnRFa1dBU0ZERGxDdkExMzdhSnVPX1hJMGZITWlBOWFNSmhCSUZXTnN6WVJDcjktYl9pRjdyTXpfUUNydFlV?oc=5",
+    "canonicalUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUkJZQUR6alR6TmVMbG5tZk96UDRVUUI1dTR2dXhsXzNwNTZsWTh5eU9KWFVISEFuVDF3ZEpIRVo1bExMRFVEQ2JBd0E5Uklqd042X2YwRnlWRjZOdlRhRi1QZU9CSUlER05HT1hBNGFHeHA5ZWR0V1NKYW11ZndtcmdEV0xEM1JoT1pfZDVUM1QxMWJKTVUwT3VJczZGSTFuZnRFa1dBU0ZERGxDdkExMzdhSnVPX1hJMGZITWlBOWFNSmhCSUZXTnN6WVJDcjktYl9pRjdyTXpfUUNydFlV?oc=5",
+    "source": {
+      "id": "gnews-splunk-features",
+      "name": "Splunk",
+      "homepage": "https://www.splunk.com/en_us/blog"
+    },
+    "author": null,
+    "publishedAt": "2026-12-02T08:00:00+00:00",
+    "fetchedAt": "2026-12-04T09:26:22+00:00",
+    "topics": [
+      "splunk"
+    ],
+    "tags": [],
+    "categories": [
+      "product-release"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "What's new Splunk",
+    "summarySource": "extractive",
+    "clusterId": "51f2a5fa7f1e57dd",
+    "lang": "en",
+    "license": null,
+    "attribution": "via Splunk (Google News)"
+  },
+  {
     "id": "efb4dd7bb6e76207",
     "title": "Cloud Connect 2.0 Brings Agentic Workflows to Splunk Enterprise - Splunk",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTzdLc05fOVZIYWR2cWQ4RVpEWEV2azdWNHRwSEQ0Y0NrTFVWM013ZU5INlpVejc2aHU2M0Q1ZldDRjN2SGZLSHF6U1piR1N4eUpjVXg4X3F5TTRlcy1zbWtFVF9OazI5VEVsQU5KRE9WSjVhXzVxNmNhdXRHMzkxdDNoZzhaZmZTM3dVN2RLTHBzdFdNTHJMSGUyMmlaNnM3Q0dPSDh6Rk5BMmRBNjllcg?oc=5",
@@ -172,7 +613,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Cloud Connect 2.0 Brings Agentic Workflows to Splunk Enterprise Splunk",
+    "summary": "Cloud Connect 2.0 Brings Agentic Workflows to Splunk Enterprise - Splunk",
     "summarySource": "extractive",
     "clusterId": "efb4dd7bb6e76207",
     "lang": "en",
@@ -895,7 +1336,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "We built a BGP anomaly detector on public RIPE RIS data and tested it on the 2025 Iberian blackout and in a blind test with a network's operations team. It holds up within one network, but not across networks of different shapes. We describe the results and ask for operator input.",
+    "summary": "Would You Have Noticed? A Blind Test of BGP Anomaly Detection",
     "summarySource": "extractive",
     "clusterId": "cae25aa55d97cfed",
     "lang": "en",
@@ -1043,7 +1484,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "DXC Technology brings Cisco AgenticOps to enterprise IT orchestration platform - Telecompaper",
+    "summary": "DXC Technology brings Cisco AgenticOps to enterprise IT orchestration platform Telecompaper",
     "summarySource": "extractive",
     "clusterId": "ab6bca871e6d92d9",
     "lang": "en",
@@ -1124,9 +1565,7 @@
     "author": "Ciprian Lucanu",
     "publishedAt": "2026-11-19T09:57:50+00:00",
     "fetchedAt": "2026-12-02T09:53:49+00:00",
-    "topics": [
-      "network-observability"
-    ],
+    "topics": [],
     "tags": [],
     "categories": [
       "standards"
@@ -1134,7 +1573,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Some visitors couldn't open a US school's website. Packet captures showed a mobile carrier forging TLS replies and a VPN refusing DNS lookups, both because the domain was on a reputation blocklist. With a credit grant from RIPE Atlas, we checked DNS and TLS from 45 probes inside 21 US ISPs.",
+    "summary": "Is It the Network or the Website?",
     "summarySource": "extractive",
     "clusterId": "05676ae8b52f819a",
     "lang": "en",
@@ -1179,9 +1618,9 @@
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80UHpSZzRFN3E2UFQwX3RYaVZfbXAyTzlpRldWcldHNHRQemY0SXhlQlN6QWcxZHN2MGxuRVU4a2NEOXlzTDU2NXUtYlVSQ2dSWG1LZ3p5ck1MWklEdEF5NDhxUXBqRnMwNGN4VVpB0gFzQVVfeXFMUGVsdUhuSFUtODB5RDRlREZqS0d5VDEwaXpkajk2bXF6VF9XWjNWRVcwZ01nMTNYVFZmRm1lb1VralJfb0ZvczRfZGtmYXFIS05qeUI1c0E4WkxBcFQ3T2xrZWNtR1lSS2szd3RsalhSeTN5TQ?oc=5",
     "canonicalUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80UHpSZzRFN3E2UFQwX3RYaVZfbXAyTzlpRldWcldHNHRQemY0SXhlQlN6QWcxZHN2MGxuRVU4a2NEOXlzTDU2NXUtYlVSQ2dSWG1LZ3p5ck1MWklEdEF5NDhxUXBqRnMwNGN4VVpB0gFzQVVfeXFMUGVsdUhuSFUtODB5RDRlREZqS0d5VDEwaXpkajk2bXF6VF9XWjNWRVcwZ01nMTNYVFZmRm1lb1VralJfb0ZvczRfZGtmYXFIS05qeUI1c0E4WkxBcFQ3T2xrZWNtR1lSS2szd3RsalhSeTN5TQ?oc=5",
     "source": {
-      "id": "gnews-splunk-platform",
+      "id": "gnews-splunk-es-soar",
       "name": "CyberSecurityNews",
-      "homepage": "https://www.splunk.com/en_us/blog/platform"
+      "homepage": "https://news.google.com/search?q=Splunk%20Enterprise%20Security"
     },
     "author": null,
     "publishedAt": "2026-11-19T08:00:00+00:00",
@@ -1196,7 +1635,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Splunk Patches Critical 9.9 RCE and Authentication Bypass Vulnerabilities in SOAR and Enterprise - CyberSecurityNews",
+    "summary": "Splunk Patches Critical 9.9 RCE and Authentication Bypass Vulnerabilities in SOAR and Enterprise CyberSecurityNews",
     "summarySource": "extractive",
     "clusterId": "48bd66b1d449d182",
     "lang": "en",
@@ -1347,12 +1786,43 @@
     "audiences": [
       "global"
     ],
-    "summary": "How do you deliver a 200 GB game to millions of players? As GTA 6 pre-loads got underway last week, we turned to RIPE Atlas to examine how DNS and content delivery networks help PlayStation and Xbox share the load.",
+    "summary": "Who’s Delivering GTA 6? A RIPE Atlas Measurement Story",
     "summarySource": "extractive",
     "clusterId": "3749ee056c29fa76",
     "lang": "en",
     "license": null,
     "attribution": "via RIPE Labs"
+  },
+  {
+    "id": "c4c862ea405b1a77",
+    "title": "Security Vulnerabilities in Splunk Enterprise - November 2026 - Splunk Vulnerability Disclosure",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10MFBtNUdReWdaNHRDUHRBNVZSY1R4RHdkNHVLU0VHTjRUWWlyeEJITE5xcGNsTV8wTUtIcmpYOEtnTHBtNElNS2RWb1NzMTdXdjNlUXdsbU5UdVpoNFJMVUlB?oc=5",
+    "canonicalUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10MFBtNUdReWdaNHRDUHRBNVZSY1R4RHdkNHVLU0VHTjRUWWlyeEJITE5xcGNsTV8wTUtIcmpYOEtnTHBtNElNS2RWb1NzMTdXdjNlUXdsbU5UdVpoNFJMVUlB?oc=5",
+    "source": {
+      "id": "gnews-splunk-blog",
+      "name": "Splunk Vulnerability Disclosure",
+      "homepage": "https://www.splunk.com/en_us/blog"
+    },
+    "author": null,
+    "publishedAt": "2026-11-18T08:00:00+00:00",
+    "fetchedAt": "2026-12-04T09:26:22+00:00",
+    "topics": [
+      "splunk"
+    ],
+    "tags": [],
+    "categories": [
+      "product-release",
+      "security"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "Security Vulnerabilities in Splunk Enterprise - November 2026 Splunk Vulnerability Disclosure",
+    "summarySource": "extractive",
+    "clusterId": "560026a78789dca4",
+    "lang": "en",
+    "license": null,
+    "attribution": "via Splunk Vulnerability Disclosure (Google News)"
   },
   {
     "id": "89c6dea78d99b6ae",
@@ -1371,13 +1841,14 @@
       "splunk"
     ],
     "tags": [
-      "splunk-enterprise",
       "10.4",
-      "release-notes"
+      "enterprise-security",
+      "release-notes",
+      "splunk-enterprise"
     ],
     "categories": [
       "product-release",
-      "tutorial"
+      "security"
     ],
     "audiences": [
       "global"
@@ -1655,7 +2126,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Splunk MCP Server 2.1: Enhanced Token Management and OAuth Integration for AI Agent Splunk",
+    "summary": "Splunk MCP Server 2.1: Enhanced Token Management and OAuth Integration for AI Agent - Splunk",
     "summarySource": "extractive",
     "clusterId": "e93ae8faefa29f43",
     "lang": "en",
@@ -1718,7 +2189,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Choosing the right Splunk AI capability for your use case Splunk Lantern",
+    "summary": "Choosing the right Splunk AI capability for your use case - Splunk Lantern",
     "summarySource": "extractive",
     "clusterId": "fbdb81f0c3f515a9",
     "lang": "en",
@@ -1751,7 +2222,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Enterprise Security Watch Party: What’s New in 8.8 - Recap Splunk Community",
+    "summary": "Enterprise Security Watch Party: What’s New in 8.8 - Recap - Splunk Community",
     "summarySource": "extractive",
     "clusterId": "2d77f9190c6da5a0",
     "lang": "en",
@@ -2118,7 +2589,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Splunk Enterprise Security Watch Party: What’s New in Enterprise Security 8.8 Splunk",
+    "summary": "Splunk Enterprise Security Watch Party: What’s New in Enterprise Security 8.8 - Splunk",
     "summarySource": "extractive",
     "clusterId": "cba87e14e841715b",
     "lang": "en",
@@ -2304,7 +2775,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Capability reference for Splunk Enterprise Security Splunk",
+    "summary": "Capability reference for Splunk Enterprise Security - Splunk",
     "summarySource": "extractive",
     "clusterId": "5af0dd1f40c46a25",
     "lang": "en",
@@ -2606,7 +3077,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "ROV turned your validator into a forwarding policy source. The registries have strengthened their side of the RPKI, but the chain from repository to router runs on your infrastructure. When that chain breaks, it often breaks silently.",
+    "summary": "Your Router Trusts Its Validator. But Who's Watching the Validator?",
     "summarySource": "extractive",
     "clusterId": "fe6b3d050e721656",
     "lang": "en",
@@ -2909,7 +3380,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Set up and use HTTP Event Collector in Splunk Web | Splunk Cloud Platform (last updated 2026-11-06T23:24:16.390Z) - Splunk",
+    "summary": "Set up and use HTTP Event Collector in Splunk Web | Splunk Cloud Platform (last updated 2026-11-06T23:24:16.390Z) Splunk",
     "summarySource": "extractive",
     "clusterId": "335c8197b35960c9",
     "lang": "en",
@@ -3007,34 +3478,6 @@
     "lang": "en",
     "license": null,
     "attribution": "via OpenTelemetry Blog"
-  },
-  {
-    "id": "7d8e5af66c547bfc",
-    "title": "Do Registrars Use DNSSEC on Their Own Domains?",
-    "url": "https://labs.ripe.net/author/tobiassattler/do-registrars-use-dnssec-on-their-own-domains/",
-    "canonicalUrl": "https://labs.ripe.net/author/tobiassattler/do-registrars-use-dnssec-on-their-own-domains",
-    "source": {
-      "id": "ripe-labs",
-      "name": "RIPE Labs",
-      "homepage": "https://labs.ripe.net"
-    },
-    "author": "Tobias Sattler",
-    "publishedAt": "2026-11-05T07:09:04+00:00",
-    "fetchedAt": "2026-12-02T09:53:49+00:00",
-    "topics": [],
-    "tags": [],
-    "categories": [
-      "news"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "Registrars must support DNSSEC for customers, but how many use it themselves? A study of 698 registrar domains finds fewer than one in ten has a DS record, with European registrars ahead of the rest. Tobias Sattler explores the gap and its possible explanations.",
-    "summarySource": "extractive",
-    "clusterId": "7d8e5af66c547bfc",
-    "lang": "en",
-    "license": null,
-    "attribution": "via RIPE Labs"
   },
   {
     "id": "7d51b51f4d9ae2c5",
@@ -3147,7 +3590,7 @@
       "nordics",
       "nordics-no"
     ],
-    "summary": "Omnissa expands sovereign service to France, Norway and Poland Techzine Global",
+    "summary": "Omnissa expands sovereign service to France, Norway and Poland - Techzine Global",
     "summarySource": "extractive",
     "clusterId": "556bd87a1a821f68",
     "lang": "en",
@@ -4161,7 +4604,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "SIDN Labs has released open DNS traffic data for .nl in the same format used by root server operators. In this guest post, they explain what they’re sharing and how it opens up new comparisons across the DNS.",
+    "summary": "SIDN Publishes RSSAC002 Traffic Metrics for .nl",
     "summarySource": "extractive",
     "clusterId": "0372e4d6836a13e9",
     "lang": "en",
@@ -4666,7 +5109,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Splunk Fixes 24 Security Flaws, Including Four Critical Vulnerabilities in Enterprise and SOAR - CyberSecurityNews",
+    "summary": "Splunk Fixes 24 Security Flaws, Including Four Critical Vulnerabilities in Enterprise and SOAR CyberSecurityNews",
     "summarySource": "extractive",
     "clusterId": "10d0169b3318c542",
     "lang": "en",
@@ -5482,7 +5925,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Overview of threat intelligence in Splunk Enterprise Security Splunk",
+    "summary": "Overview of threat intelligence in Splunk Enterprise Security - Splunk",
     "summarySource": "extractive",
     "clusterId": "09f22d91dcb2e4d7",
     "lang": "en",
@@ -5506,9 +5949,9 @@
       "splunk"
     ],
     "tags": [
+      "splunk-enterprise",
       "10.4",
-      "release-notes",
-      "splunk-enterprise"
+      "release-notes"
     ],
     "categories": [
       "product-release",
@@ -6049,7 +6492,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Troubleshooting MySQL with OpenTelemetry Metrics Oracle Blogs",
+    "summary": "Troubleshooting MySQL with OpenTelemetry Metrics - Oracle Blogs",
     "summarySource": "extractive",
     "clusterId": "33d9d9319238afe7",
     "lang": "en",
@@ -6598,7 +7041,8 @@
     "publishedAt": "2026-10-13T07:00:00+00:00",
     "fetchedAt": "2026-10-14T10:57:42+00:00",
     "topics": [
-      "splunk"
+      "splunk",
+      "cisco-data-fabric"
     ],
     "tags": [],
     "categories": [
@@ -6607,7 +7051,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Warning: Multiple Vulnerabilities in Splunk Enterprise including critical RCE, Patch Immediately! - CCB Belgium",
+    "summary": "Warning: Multiple Vulnerabilities in Splunk Enterprise including critical RCE, Patch Immediately! CCB Belgium",
     "summarySource": "extractive",
     "clusterId": "b82b48ea6c29de92",
     "lang": "en",
@@ -6951,7 +7395,8 @@
     "publishedAt": "2026-10-09T07:00:00+00:00",
     "fetchedAt": "2026-11-26T01:23:42+00:00",
     "topics": [
-      "splunk"
+      "splunk",
+      "cisco-data-fabric"
     ],
     "tags": [],
     "categories": [
@@ -6960,7 +7405,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "22 Splunk Enterprise Flaws Now Fixed with Updates - The Cyber Express",
+    "summary": "22 Splunk Enterprise Flaws Now Fixed with Updates The Cyber Express",
     "summarySource": "extractive",
     "clusterId": "1a80c1b67f5c3ce6",
     "lang": "en",
@@ -6981,7 +7426,8 @@
     "publishedAt": "2026-10-09T07:00:00+00:00",
     "fetchedAt": "2026-10-10T03:42:13+00:00",
     "topics": [
-      "splunk"
+      "splunk",
+      "cisco-data-fabric"
     ],
     "tags": [],
     "categories": [
@@ -6990,7 +7436,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Splunk Enterprise Patroni REST API Has Unauthenticated OS Command Execution That Ships Without Authentication - Forkast News",
+    "summary": "Splunk Enterprise Patroni REST API Has Unauthenticated OS Command Execution That Ships Without Authentication Forkast News",
     "summarySource": "extractive",
     "clusterId": "2641d461cd550b48",
     "lang": "en",
@@ -7399,7 +7845,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "When the Observability Layer Becomes the Attack Surface — Splunk’s MCP Server and the Protocol Vulnerability Nobody Patched - Forkast News",
+    "summary": "When the Observability Layer Becomes the Attack Surface — Splunk’s MCP Server and the Protocol Vulnerability Nobody Patched Forkast News",
     "summarySource": "extractive",
     "clusterId": "884110a51418e95f",
     "lang": "en",
@@ -7451,7 +7897,8 @@
     "publishedAt": "2026-10-08T07:00:00+00:00",
     "fetchedAt": "2026-10-08T12:35:13+00:00",
     "topics": [
-      "splunk"
+      "splunk",
+      "cisco-data-fabric"
     ],
     "tags": [],
     "categories": [
@@ -7461,7 +7908,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Critical Splunk Enterprise Vulnerability Lets Unauthenticated Attackers Execute OS Commands - GBHackers News",
+    "summary": "Critical Splunk Enterprise Vulnerability Lets Unauthenticated Attackers Execute OS Commands GBHackers News",
     "summarySource": "extractive",
     "clusterId": "4b59429c4548e3e9",
     "lang": "en",
@@ -7800,7 +8247,7 @@
       "nexus-dashboard"
     ],
     "categories": [
-      "product-release"
+      "tutorial"
     ],
     "audiences": [
       "global"
@@ -8010,7 +8457,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "IBM SevOne - Enterprise network performance monitoring yespress.io",
+    "summary": "IBM SevOne - Enterprise network performance monitoring - yespress.io",
     "summarySource": "extractive",
     "clusterId": "c33fe6b60659d2d6",
     "lang": "en",
@@ -9062,7 +9509,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Quick Reference for SPL2 | Splunk Enterprise, Splunk Cloud Platform (last updated 2026-09-30T17:04:29.904Z) - Splunk",
+    "summary": "Quick Reference for SPL2 | Splunk Enterprise, Splunk Cloud Platform (last updated 2026-09-30T17:04:29.904Z) Splunk",
     "summarySource": "extractive",
     "clusterId": "776f5ce51945a1b4",
     "lang": "en",
@@ -11222,7 +11669,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Kubernetes Network Policy: 12 Steps to Zero Trust [2026] - shattered.io",
+    "summary": "Kubernetes Network Policy: 12 Steps to Zero Trust [2026] shattered.io",
     "summarySource": "extractive",
     "clusterId": "cfdad6a70f3514f6",
     "lang": "en",
@@ -11755,8 +12202,7 @@
     "publishedAt": "2026-09-15T07:00:00+00:00",
     "fetchedAt": "2026-10-22T02:45:28+00:00",
     "topics": [
-      "splunk",
-      "network-observability"
+      "splunk"
     ],
     "tags": [],
     "categories": [
@@ -11765,7 +12211,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Cisco brings Splunk AI on premises, expands agent observability, monitors token costs Network World",
+    "summary": "Cisco brings Splunk AI on premises, expands agent observability, monitors token costs - Network World",
     "summarySource": "extractive",
     "clusterId": "696cf3e533059832",
     "lang": "en",
@@ -13598,13 +14044,12 @@
       "splunk"
     ],
     "tags": [
-      "splunk-enterprise",
       "10.4",
-      "release-notes"
+      "release-notes",
+      "splunk-enterprise"
     ],
     "categories": [
-      "product-release",
-      "tutorial"
+      "product-release"
     ],
     "audiences": [
       "global"
