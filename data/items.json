@@ -146,6 +146,34 @@
     "attribution": "via OpenTelemetry Blog"
   },
   {
+    "id": "fc43b0be7681aed6",
+    "title": "Why SPF or DKIM can pass while DMARC fails",
+    "url": "https://blog.apnic.net/2026/12/04/why-spf-or-dkim-can-pass-while-dmarc-fails/",
+    "canonicalUrl": "https://blog.apnic.net/2026/12/04/why-spf-or-dkim-can-pass-while-dmarc-fails",
+    "source": {
+      "id": "apnic-blog",
+      "name": "APNIC Blog",
+      "homepage": "https://blog.apnic.net"
+    },
+    "author": "Ramesh Choudhary",
+    "publishedAt": "2026-12-03T23:41:22+00:00",
+    "fetchedAt": "2026-12-07T05:34:19+00:00",
+    "topics": [],
+    "tags": [],
+    "categories": [
+      "tutorial"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "Guest Post: SPF and DKIM can both pass while DMARC fails because authentication alone is not enough. Here's how to troubleshoot the failure.",
+    "summarySource": "extractive",
+    "clusterId": "fc43b0be7681aed6",
+    "lang": "en",
+    "license": null,
+    "attribution": "via APNIC Blog"
+  },
+  {
     "id": "81b772761ea6f931",
     "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
     "url": "https://blog.cloudflare.com/project-quantum-leap/",
@@ -1024,6 +1052,35 @@
     "attribution": "via CRN (Google News)"
   },
   {
+    "id": "e4e54bb494f75e94",
+    "title": "2027 Activity Plan published",
+    "url": "https://blog.apnic.net/2026/11/26/2027-activity-plan-published/",
+    "canonicalUrl": "https://blog.apnic.net/2026/11/26/2027-activity-plan-published",
+    "source": {
+      "id": "apnic-blog",
+      "name": "APNIC Blog",
+      "homepage": "https://blog.apnic.net"
+    },
+    "author": "Jia Rong Low",
+    "publishedAt": "2026-11-26T06:38:59+00:00",
+    "fetchedAt": "2026-12-07T05:34:19+00:00",
+    "topics": [],
+    "tags": [],
+    "categories": [
+      "product-release",
+      "standards"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "The 2027 APNIC Activity Plan is now available.",
+    "summarySource": "extractive",
+    "clusterId": "e4e54bb494f75e94",
+    "lang": "en",
+    "license": null,
+    "attribution": "via APNIC Blog"
+  },
+  {
     "id": "ed118398e6d6a3f3",
     "title": "Exploring Distributed Prometheus.rs: Horizontally Scalable Metrics in Rust",
     "url": "https://prometheus.io/blog/2026/11/26/exploring-horizontally-scalable-prometheus-in-rust/",
@@ -1117,6 +1174,34 @@
     "attribution": "via Splunk (Google News)"
   },
   {
+    "id": "b2444db8cb00572f",
+    "title": "The model inside the server: Network design for inference on a few GPU nodes",
+    "url": "https://blog.apnic.net/2026/11/25/the-model-inside-the-server-network-design-for-inference-on-a-few-gpu-nodes/",
+    "canonicalUrl": "https://blog.apnic.net/2026/11/25/the-model-inside-the-server-network-design-for-inference-on-a-few-gpu-nodes",
+    "source": {
+      "id": "apnic-blog",
+      "name": "APNIC Blog",
+      "homepage": "https://blog.apnic.net"
+    },
+    "author": "Sabina Anja",
+    "publishedAt": "2026-11-25T06:11:44+00:00",
+    "fetchedAt": "2026-12-07T05:34:19+00:00",
+    "topics": [],
+    "tags": [],
+    "categories": [
+      "news"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "Small AI inference deployments do not necessarily need the expensive network architecture of a large training cluster. When a model fits within each GPU server, existing data centre networks can often handle the workload with careful attention to uplinks, reverse proxies, model transfers, and QoS.",
+    "summarySource": "extractive",
+    "clusterId": "b2444db8cb00572f",
+    "lang": "en",
+    "license": null,
+    "attribution": "via APNIC Blog"
+  },
+  {
     "id": "93ccc28030e9e756",
     "title": "The intelligent workplace is taking shape. We’re building it ourselves.",
     "url": "https://blogs.cisco.com/networking/the-intelligent-workplace-is-taking-shape-were-building-it-ourselves/",
@@ -1171,6 +1256,34 @@
     "audiences": [
       "global"
     ]
+  },
+  {
+    "id": "667fc3472e291a81",
+    "title": "Solar PV for Internet resilience (Part 3): Installing and operating your system",
+    "url": "https://blog.apnic.net/2026/11/24/solar-pv-for-internet-resilience-part-3-installing-and-operating-your-system/",
+    "canonicalUrl": "https://blog.apnic.net/2026/11/24/solar-pv-for-internet-resilience-part-3-installing-and-operating-your-system",
+    "source": {
+      "id": "apnic-blog",
+      "name": "APNIC Blog",
+      "homepage": "https://blog.apnic.net"
+    },
+    "author": "Ulrich Speidel",
+    "publishedAt": "2026-11-23T22:51:47+00:00",
+    "fetchedAt": "2026-12-07T05:34:19+00:00",
+    "topics": [],
+    "tags": [],
+    "categories": [
+      "news"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "Guest Post: Installation is only the beginning of a successful solar PV project. Careful commissioning, ongoing monitoring, and learning how your system behaves are essential to achieving long-term reliability and resilience.",
+    "summarySource": "extractive",
+    "clusterId": "667fc3472e291a81",
+    "lang": "en",
+    "license": null,
+    "attribution": "via APNIC Blog"
   },
   {
     "id": "64195d5006c97664",
@@ -1381,6 +1494,34 @@
     "lang": "en",
     "license": null,
     "attribution": "via AiThority (Google News)"
+  },
+  {
+    "id": "eadfc0c446c85b24",
+    "title": "The supply chain risk beneath our network services: Maybe it’s us",
+    "url": "https://blog.apnic.net/2026/11/23/the-supply-chain-risk-beneath-our-network-services-maybe-its-us/",
+    "canonicalUrl": "https://blog.apnic.net/2026/11/23/the-supply-chain-risk-beneath-our-network-services-maybe-its-us",
+    "source": {
+      "id": "apnic-blog",
+      "name": "APNIC Blog",
+      "homepage": "https://blog.apnic.net"
+    },
+    "author": "George Michaelson",
+    "publishedAt": "2026-11-23T05:39:14+00:00",
+    "fetchedAt": "2026-12-07T05:34:19+00:00",
+    "topics": [],
+    "tags": [],
+    "categories": [
+      "security"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "A vulnerability does not have to exist in BGP, DNS, or another application to put those services at risk. Vulnerabilities in the underlying network stack remind operators that dependencies they rarely think about can become part of their attack surface.",
+    "summarySource": "extractive",
+    "clusterId": "eadfc0c446c85b24",
+    "lang": "en",
+    "license": null,
+    "attribution": "via APNIC Blog"
   },
   {
     "id": "f93ea93941f60201",
@@ -2119,7 +2260,7 @@
       "homepage": "https://www.splunk.com/en_us/blog"
     },
     "author": null,
-    "publishedAt": "2026-11-16T19:34:58+00:00",
+    "publishedAt": "2026-11-16T21:34:58+00:00",
     "fetchedAt": "2026-11-24T03:40:51+00:00",
     "topics": [
       "splunk"
@@ -2643,7 +2784,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "SIDN publishes RSSAC002 traffic metrics for .nl",
+    "summary": "Guest Post: SIDN Labs shares insight into traffic to the authoritative .nl nameservers.",
     "summarySource": "extractive",
     "clusterId": "0372e4d6836a13e9",
     "lang": "en",
@@ -3280,7 +3421,9 @@
     "author": "Xavier Marjou",
     "publishedAt": "2026-11-06T00:04:21+00:00",
     "fetchedAt": "2026-11-06T04:32:12+00:00",
-    "topics": [],
+    "topics": [
+      "network-observability"
+    ],
     "tags": [],
     "categories": [
       "news"
@@ -3288,7 +3431,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "PCAP-LM: Helping AI assistants read network traffic",
+    "summary": "Guest Post: Packet captures are the ground truth of network operations, but analysing them is slow, requires specialist expertise, and does not scale. PCAP-LM rewrites captures into a form that AI assistants can read, helping address that mismatch.",
     "summarySource": "extractive",
     "clusterId": "3f9f09ab48b1c565",
     "lang": "en",
