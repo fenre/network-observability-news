@@ -1,5 +1,101 @@
 [
   {
+    "id": "171f35d145fd6cbc",
+    "title": "Agents Prepared, Humans Decided: Inside the Cisco Live APJC 2026 Agentic SOC",
+    "url": "https://blogs.cisco.com/security/clapjc-agentic-soc",
+    "canonicalUrl": "https://blogs.cisco.com/security/clapjc-agentic-soc",
+    "source": {
+      "id": "cisco-tag-splunk",
+      "name": "Cisco Blogs — Splunk",
+      "homepage": "https://blogs.cisco.com/tag/splunk"
+    },
+    "author": "Jessica (Bair) Oppenheimer",
+    "publishedAt": "2026-12-07T16:00:44+00:00",
+    "fetchedAt": "2026-12-07T18:01:49+00:00",
+    "topics": [
+      "splunk",
+      "cisco-data-fabric"
+    ],
+    "tags": [
+      "enterprise-security"
+    ],
+    "categories": [
+      "product-release",
+      "security"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "Read how Cisco Cloud Control and Splunk Enterprise Security powered the live Agentic SOC at Cisco Live APJC, to deliver unified TDIR across live event traffic.",
+    "summarySource": "extractive",
+    "clusterId": "171f35d145fd6cbc",
+    "lang": "en",
+    "license": null,
+    "attribution": "via Cisco Blogs — Splunk"
+  },
+  {
+    "id": "3f9af8043d42e0d5",
+    "title": "When Encrypted Traffic Speaks: Cisco + Corelight at Cisco Live",
+    "url": "https://blogs.cisco.com/security/clapjc-agentic-soc-eve-corelight",
+    "canonicalUrl": "https://blogs.cisco.com/security/clapjc-agentic-soc-eve-corelight",
+    "source": {
+      "id": "cisco-tag-splunk",
+      "name": "Cisco Blogs — Splunk",
+      "homepage": "https://blogs.cisco.com/tag/splunk"
+    },
+    "author": "Adam Kilgore",
+    "publishedAt": "2026-12-07T16:00:26+00:00",
+    "fetchedAt": "2026-12-07T18:01:49+00:00",
+    "topics": [
+      "splunk",
+      "cisco-data-fabric"
+    ],
+    "tags": [
+      "enterprise-security"
+    ],
+    "categories": [
+      "tutorial"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "Read how pairing the Cisco Secure Firewall Encrypted Visibility Engine with Corelight Zeek decoded cleartext IoT telemetry at Cisco Live Melbourne.",
+    "summarySource": "extractive",
+    "clusterId": "3f9af8043d42e0d5",
+    "lang": "en",
+    "license": null,
+    "attribution": "via Cisco Blogs — Splunk"
+  },
+  {
+    "id": "371b29bf25f1d255",
+    "title": "Introducing Registry Check: A Simpler Way to Keep Registry Information Accurate",
+    "url": "https://labs.ripe.net/author/smahena-amakran/introducing-registry-check-a-simpler-way-to-keep-registry-information-accurate/",
+    "canonicalUrl": "https://labs.ripe.net/author/smahena-amakran/introducing-registry-check-a-simpler-way-to-keep-registry-information-accurate",
+    "source": {
+      "id": "ripe-labs",
+      "name": "RIPE Labs",
+      "homepage": "https://labs.ripe.net"
+    },
+    "author": "Smahena Amakran",
+    "publishedAt": "2026-12-07T13:49:10+00:00",
+    "fetchedAt": "2026-12-07T18:01:49+00:00",
+    "topics": [],
+    "tags": [],
+    "categories": [
+      "product-release",
+      "standards"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "Registry Check, now available in the LIR Portal, lets invited RIPE NCC members review and confirm their details in their own time. The goal: less time arranging checks, an easier process for members, and a RIPE Registry that stays accurate and up to date.",
+    "summarySource": "extractive",
+    "clusterId": "371b29bf25f1d255",
+    "lang": "en",
+    "license": null,
+    "attribution": "via RIPE Labs"
+  },
+  {
     "id": "c9ef42a9f95ee3ee",
     "title": "Map the cryptography in your Cisco network: A PQC field guide",
     "url": "https://blogs.cisco.com/networking/map-the-cryptography-in-your-cisco-network-a-pqc-field-guide/",
@@ -12,7 +108,10 @@
     "author": "Nick Edwards",
     "publishedAt": "2026-12-05T00:59:43+00:00",
     "fetchedAt": "2026-12-05T05:30:49+00:00",
-    "topics": [],
+    "topics": [
+      "cisco-data-fabric",
+      "network-observability"
+    ],
     "tags": [],
     "categories": [
       "tutorial"
@@ -20,7 +119,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Map the cryptography in your Cisco network: A PQC field guide",
+    "summary": "To effectively assess quantum exposure, network teams need to identify how each connection establishes keys, authenticates devices, and protects software.",
     "summarySource": "extractive",
     "clusterId": "c9ef42a9f95ee3ee",
     "lang": "en",
@@ -40,7 +139,10 @@
     "author": "Peter Lane",
     "publishedAt": "2026-12-04T23:49:44+00:00",
     "fetchedAt": "2026-12-05T05:30:49+00:00",
-    "topics": [],
+    "topics": [
+      "cisco-data-fabric",
+      "network-observability"
+    ],
     "tags": [],
     "categories": [
       "tutorial"
@@ -48,7 +150,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Hit fast-forward on Wi Fi security for the quantum era",
+    "summary": "Accelerate the transition to post-quantum cryptography for wireless infrastructure to counter emerging quantum threats. See how integrated quantum-resilient secure boot, PQC over the air, and Auto MACsec help secure the entire wireless environment.",
     "summarySource": "extractive",
     "clusterId": "5933c8facb5ae13b",
     "lang": "en",
@@ -98,7 +200,10 @@
     "author": "Adrian Iliesiu",
     "publishedAt": "2026-12-04T18:00:31+00:00",
     "fetchedAt": "2026-12-04T20:10:13+00:00",
-    "topics": [],
+    "topics": [
+      "cisco-data-fabric",
+      "network-observability"
+    ],
     "tags": [],
     "categories": [
       "tutorial"
@@ -106,7 +211,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Free Catalyst Switches. Real Ones.",
+    "summary": "Reserve a physical Catalyst 9300 or a 9200CX stack in DevNet Sandbox at no cost. Test real ASIC limits, PoE and stacking, and run a Docker container on the switch.",
     "summarySource": "extractive",
     "clusterId": "87fd8368951cf47f",
     "lang": "en",
@@ -166,7 +271,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Guest Post: SPF and DKIM can both pass while DMARC fails because authentication alone is not enough. Here's how to troubleshoot the failure.",
+    "summary": "Why SPF or DKIM can pass while DMARC fails",
     "summarySource": "extractive",
     "clusterId": "fc43b0be7681aed6",
     "lang": "en",
@@ -202,6 +307,34 @@
     "lang": "en",
     "license": null,
     "attribution": "via Cloudflare Blog"
+  },
+  {
+    "id": "15ea3bbd8bc61469",
+    "title": "What the RETN Order Exposes",
+    "url": "https://labs.ripe.net/author/remco-van-mook/what-the-retn-order-exposes/",
+    "canonicalUrl": "https://labs.ripe.net/author/remco-van-mook/what-the-retn-order-exposes",
+    "source": {
+      "id": "ripe-labs",
+      "name": "RIPE Labs",
+      "homepage": "https://labs.ripe.net"
+    },
+    "author": "Remco van Mook",
+    "publishedAt": "2026-12-03T09:38:12+00:00",
+    "fetchedAt": "2026-12-07T18:01:49+00:00",
+    "topics": [],
+    "tags": [],
+    "categories": [
+      "standards"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "On 27 November the US Department of Commerce filed an order that bars RETN (AS9002) from providing transit, peering, exchange access and BGP routing in the US or to US persons from 1 January 2027. I want to look at what follows from it and what it shows about how exposed the rest of us are.",
+    "summarySource": "extractive",
+    "clusterId": "15ea3bbd8bc61469",
+    "lang": "en",
+    "license": null,
+    "attribution": "via RIPE Labs"
   },
   {
     "id": "ed60b37eccb7e79f",
@@ -599,7 +732,9 @@
     "author": "Jeremy Foster",
     "publishedAt": "2026-12-02T16:00:38+00:00",
     "fetchedAt": "2026-12-03T14:16:17+00:00",
-    "topics": [],
+    "topics": [
+      "cisco-data-fabric"
+    ],
     "tags": [],
     "categories": [
       "tutorial"
@@ -607,7 +742,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "The changing economics of agentic AI",
+    "summary": "As AI agents move from pilots to production, enterprises must rethink where workloads run and how infrastructure decisions impact the economics of AI at scale.",
     "summarySource": "extractive",
     "clusterId": "cd1d7627cff6f5e6",
     "lang": "en",
@@ -627,15 +762,19 @@
     "author": "William Nellis",
     "publishedAt": "2026-12-02T14:00:43+00:00",
     "fetchedAt": "2026-12-03T14:16:17+00:00",
-    "topics": [],
+    "topics": [
+      "cisco-data-fabric",
+      "network-observability"
+    ],
     "tags": [],
     "categories": [
-      "security"
+      "security",
+      "outage"
     ],
     "audiences": [
       "global"
     ],
-    "summary": "Vulnerability Management for the AI Era: How Cisco Live Protect Helps FSI Keep Critical Infrastructure Secure",
+    "summary": "As AI accelerates vulnerability exploitation, financial institutions cannot wait for the next change window. Discover how Cisco Live Protect shields critical infrastructure in minutes with zero downtime or reboots.",
     "summarySource": "extractive",
     "clusterId": "aef905e75ac7dc37",
     "lang": "en",
@@ -725,7 +864,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Cloud Connect 2.0 Brings Agentic Workflows to Splunk Enterprise Splunk",
+    "summary": "Cloud Connect 2.0 Brings Agentic Workflows to Splunk Enterprise - Splunk",
     "summarySource": "extractive",
     "clusterId": "efb4dd7bb6e76207",
     "lang": "en",
@@ -745,7 +884,10 @@
     "author": "Adrian Iliesiu",
     "publishedAt": "2026-12-01T21:48:14+00:00",
     "fetchedAt": "2026-12-02T09:53:49+00:00",
-    "topics": [],
+    "topics": [
+      "cisco-data-fabric",
+      "network-observability"
+    ],
     "tags": [],
     "categories": [
       "tutorial"
@@ -753,7 +895,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Cisco Validated Design for AI PODs",
+    "summary": "CVDs are no longer static PDFs. See how the AI PODs design now comes with the manual steps and automation code in one Git repository, from sales order to OpenShift.",
     "summarySource": "extractive",
     "clusterId": "44c87b709122144e",
     "lang": "en",
@@ -773,7 +915,9 @@
     "author": "Vijay Tapaskar",
     "publishedAt": "2026-12-01T16:01:34+00:00",
     "fetchedAt": "2026-12-02T09:53:49+00:00",
-    "topics": [],
+    "topics": [
+      "cisco-data-fabric"
+    ],
     "tags": [],
     "categories": [
       "tutorial"
@@ -781,7 +925,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "From racked to ready: Engineering AI factories that prove their performance",
+    "summary": "See how Cisco Validated Infrastructure Services checks AI factory deployments against qualified designs and documents performance for production readiness.",
     "summarySource": "extractive",
     "clusterId": "9a1b837f1f8f5ce7",
     "lang": "en",
@@ -801,7 +945,9 @@
     "author": "Taylor Donner",
     "publishedAt": "2026-12-01T16:00:55+00:00",
     "fetchedAt": "2026-12-02T09:53:49+00:00",
-    "topics": [],
+    "topics": [
+      "cisco-data-fabric"
+    ],
     "tags": [],
     "categories": [
       "tutorial"
@@ -809,7 +955,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Bringing enterprise AI to private data with Cisco and H2O.ai",
+    "summary": "Cisco and H2O.ai are partnering to help organizations build AI applications around enterprise data with Cisco Secure AI Factory with NVIDIA, simplifying deployments and accelerating time to value.",
     "summarySource": "extractive",
     "clusterId": "47c0bb7e9f0949e9",
     "lang": "en",
@@ -829,7 +975,10 @@
     "author": "Chris Tomazic",
     "publishedAt": "2026-12-01T14:00:38+00:00",
     "fetchedAt": "2026-12-02T09:53:49+00:00",
-    "topics": [],
+    "topics": [
+      "splunk",
+      "cisco-data-fabric"
+    ],
     "tags": [],
     "categories": [
       "tutorial"
@@ -837,7 +986,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Fast Forward: How Cisco Uses AI RRM to Take Wi-Fi 7 Global",
+    "summary": "Cisco IT used AI Radio Resource Management to achieve an 89% reduction in site surveys, enabling faster Wi-Fi 7 rollouts for Cisco offices worldwide.",
     "summarySource": "extractive",
     "clusterId": "ad11695c00e40f60",
     "lang": "en",
@@ -867,7 +1016,7 @@
       "nordics",
       "nordics-no"
     ],
-    "summary": "(+) Cisco og AWS med agenter for mindre selskaper Computerworld",
+    "summary": "(+) Cisco og AWS med agenter for mindre selskaper - Computerworld",
     "summarySource": "extractive",
     "clusterId": "99d6b1cd1e5524a9",
     "lang": "en",
@@ -947,7 +1096,10 @@
     "author": "Grant Shirk",
     "publishedAt": "2026-11-30T17:00:07+00:00",
     "fetchedAt": "2026-11-30T17:57:57+00:00",
-    "topics": [],
+    "topics": [
+      "cisco-data-fabric",
+      "network-observability"
+    ],
     "tags": [],
     "categories": [
       "tutorial"
@@ -955,7 +1107,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Secure innovation in financial services: Building lasting trust in the AI era",
+    "summary": "AI improves efficiency and relationships in finance but carries security and compliance risks. Learn how network visibility and built-in guardrails help mitigate these risks and preserve customer trust.",
     "summarySource": "extractive",
     "clusterId": "0d8b18cc99f2eb11",
     "lang": "en",
@@ -1003,7 +1155,10 @@
     "author": "James Parnham",
     "publishedAt": "2026-11-30T17:00:00+00:00",
     "fetchedAt": "2026-11-30T17:57:57+00:00",
-    "topics": [],
+    "topics": [
+      "cisco-data-fabric",
+      "network-observability"
+    ],
     "tags": [],
     "categories": [
       "tutorial"
@@ -1011,7 +1166,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "AI Answers Are Easy. Trusted Action Is Hard.",
+    "summary": "An answer is only the beginning. Trusted operations require sensing, diagnosing, remediating, validating, and deploying. AI answers are easy.",
     "summarySource": "extractive",
     "clusterId": "7541481c19c6ccde",
     "lang": "en",
@@ -1044,7 +1199,7 @@
       "global",
       "nordics"
     ],
-    "summary": "Cisco, AWS Aim To ‘Democratize’ Enterprise Security With New Agentic Splunk Offering - CRN",
+    "summary": "Cisco, AWS Aim To ‘Democratize’ Enterprise Security With New Agentic Splunk Offering CRN",
     "summarySource": "extractive",
     "clusterId": "b46c7a30e353f9e7",
     "lang": "en",
@@ -1073,7 +1228,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "The 2027 APNIC Activity Plan is now available.",
+    "summary": "2027 Activity Plan published",
     "summarySource": "extractive",
     "clusterId": "e4e54bb494f75e94",
     "lang": "en",
@@ -1194,7 +1349,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Small AI inference deployments do not necessarily need the expensive network architecture of a large training cluster. When a model fits within each GPU server, existing data centre networks can often handle the workload with careful attention to uplinks, reverse proxies, model transfers, and QoS.",
+    "summary": "The model inside the server: Network design for inference on a few GPU nodes",
     "summarySource": "extractive",
     "clusterId": "b2444db8cb00572f",
     "lang": "en",
@@ -1214,7 +1369,10 @@
     "author": "Bob Cicero",
     "publishedAt": "2026-11-24T17:47:35+00:00",
     "fetchedAt": "2026-11-25T01:47:51+00:00",
-    "topics": [],
+    "topics": [
+      "cisco-data-fabric",
+      "network-observability"
+    ],
     "tags": [],
     "categories": [
       "tutorial"
@@ -1222,7 +1380,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "The intelligent workplace is taking shape. We’re building it ourselves.",
+    "summary": "Cisco’s Intelligent Workplace Experience: bringing collaboration, secure connectivity, and workplace intelligence together to help organizations create more connected, adaptable workplaces.",
     "summarySource": "extractive",
     "clusterId": "93ccc28030e9e756",
     "lang": "en",
@@ -1278,7 +1436,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Guest Post: Installation is only the beginning of a successful solar PV project. Careful commissioning, ongoing monitoring, and learning how your system behaves are essential to achieving long-term reliability and resilience.",
+    "summary": "Solar PV for Internet resilience (Part 3): Installing and operating your system",
     "summarySource": "extractive",
     "clusterId": "667fc3472e291a81",
     "lang": "en",
@@ -1330,7 +1488,10 @@
     "author": "Oleksii Borysenko",
     "publishedAt": "2026-11-23T16:13:37+00:00",
     "fetchedAt": "2026-11-23T16:59:36+00:00",
-    "topics": [],
+    "topics": [
+      "cisco-data-fabric",
+      "network-observability"
+    ],
     "tags": [],
     "categories": [
       "tutorial"
@@ -1338,7 +1499,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Cybersecurity Awareness Month: Video Recap",
+    "summary": "Three security incidents hit in one week as AI sped up both attack and defense. Catch the four October DevNet videos and try the free AI Agent DevNet Lab.",
     "summarySource": "extractive",
     "clusterId": "775696fe1966ac05",
     "lang": "en",
@@ -1359,7 +1520,8 @@
     "publishedAt": "2026-11-23T16:04:52+00:00",
     "fetchedAt": "2026-11-23T16:59:36+00:00",
     "topics": [
-      "cisco-data-fabric"
+      "cisco-data-fabric",
+      "network-observability"
     ],
     "tags": [],
     "categories": [
@@ -1368,7 +1530,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Beyond the Ceiling: How Customer Challenges Are Redefining EVPN for the Campus",
+    "summary": "How Customer Challenges Are Redefining EVPN for the Campus",
     "summarySource": "extractive",
     "clusterId": "4b3cfb9a77c67bcd",
     "lang": "en",
@@ -1388,7 +1550,9 @@
     "author": "Jeremy Foster",
     "publishedAt": "2026-11-23T16:00:31+00:00",
     "fetchedAt": "2026-11-23T16:59:36+00:00",
-    "topics": [],
+    "topics": [
+      "cisco-data-fabric"
+    ],
     "tags": [],
     "categories": [
       "tutorial"
@@ -1396,7 +1560,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Expanding the Reach of Scientific Discovery Through Shared AI Infrastructure",
+    "summary": "The National Research Platform is expanding access to advanced computing, helping researchers tackle challenges from Alzheimer's disease to astrophysics.",
     "summarySource": "extractive",
     "clusterId": "d61a50d59d5fd268",
     "lang": "en",
@@ -1456,7 +1620,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Would You Have Noticed? A Blind Test of BGP Anomaly Detection",
+    "summary": "We built a BGP anomaly detector on public RIPE RIS data and tested it on the 2025 Iberian blackout and in a blind test with a network's operations team. It holds up within one network, but not across networks of different shapes. We describe the results and ask for operator input.",
     "summarySource": "extractive",
     "clusterId": "cae25aa55d97cfed",
     "lang": "en",
@@ -1516,7 +1680,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "A vulnerability does not have to exist in BGP, DNS, or another application to put those services at risk. Vulnerabilities in the underlying network stack remind operators that dependencies they rarely think about can become part of their attack surface.",
+    "summary": "The supply chain risk beneath our network services: Maybe it’s us",
     "summarySource": "extractive",
     "clusterId": "eadfc0c446c85b24",
     "lang": "en",
@@ -1584,34 +1748,6 @@
     "attribution": "via Cloudflare Blog"
   },
   {
-    "id": "ab6bca871e6d92d9",
-    "title": "DXC Technology brings Cisco AgenticOps to enterprise IT orchestration platform - Telecompaper",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUExvbmloWFBLUWFkeE1RTGU1ZmFaX2NYSWFJb3ZKeHhiQmFpRXRhOGhrSEZ0UERUZmVQX2stbEhlcTFkdnE0OHJvVXdJcTBITm9JNDRnQ2ZiTmJTQjBjUjh3ZVlQQjRxTXVoX2N2bTc0VVR3NmJZTldLaWxETi1wN01wd0h2RFlnZ3d2UEZTUVpBdE1ZNC1ZNmFCQ2NiODFDUFdPa0NBQzJZU1ZVN3NtcVFNdjh4RTJEcnJXT0NB?oc=5",
-    "canonicalUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUExvbmloWFBLUWFkeE1RTGU1ZmFaX2NYSWFJb3ZKeHhiQmFpRXRhOGhrSEZ0UERUZmVQX2stbEhlcTFkdnE0OHJvVXdJcTBITm9JNDRnQ2ZiTmJTQjBjUjh3ZVlQQjRxTXVoX2N2bTc0VVR3NmJZTldLaWxETi1wN01wd0h2RFlnZ3d2UEZTUVpBdE1ZNC1ZNmFCQ2NiODFDUFdPa0NBQzJZU1ZVN3NtcVFNdjh4RTJEcnJXT0NB?oc=5",
-    "source": {
-      "id": "gnews-cisco-agenticops",
-      "name": "Telecompaper",
-      "homepage": "https://news.google.com/search?q=Cisco%20AgenticOps"
-    },
-    "author": null,
-    "publishedAt": "2026-11-20T09:20:23+00:00",
-    "fetchedAt": "2026-11-24T16:47:49+00:00",
-    "topics": [],
-    "tags": [],
-    "categories": [
-      "product-release"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "DXC Technology brings Cisco AgenticOps to enterprise IT orchestration platform Telecompaper",
-    "summarySource": "extractive",
-    "clusterId": "ab6bca871e6d92d9",
-    "lang": "en",
-    "license": null,
-    "attribution": "via Telecompaper (Google News)"
-  },
-  {
     "id": "9f797e8e798d1927",
     "title": "Splunk Enterprise Auth Bypass (CVE-2026-76536) and SOAR RCE: Patch Now - Rescana",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNd0F3WVAyUzB1dklMVVNtY0lFMDJXV2oyd0hPTkM2UTBWelA0VXk5OW9WNjdmRVllYUxfcXhQaWpnNlRVUnp3TVJSb3BSQjhrSFBwa0FuOUVJNmpZZ2FJTjRZbjRRWjVUYVFQZVN3d3ZWaGtGcVFGVVJhbzFfYjRNTE55VDVfM1d5M2xoUFpKT1MtWWstM0t4cjNMQm4?oc=5",
@@ -1643,6 +1779,34 @@
     "attribution": "via Rescana (Google News)"
   },
   {
+    "id": "ab6bca871e6d92d9",
+    "title": "DXC Technology brings Cisco AgenticOps to enterprise IT orchestration platform - Telecompaper",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUExvbmloWFBLUWFkeE1RTGU1ZmFaX2NYSWFJb3ZKeHhiQmFpRXRhOGhrSEZ0UERUZmVQX2stbEhlcTFkdnE0OHJvVXdJcTBITm9JNDRnQ2ZiTmJTQjBjUjh3ZVlQQjRxTXVoX2N2bTc0VVR3NmJZTldLaWxETi1wN01wd0h2RFlnZ3d2UEZTUVpBdE1ZNC1ZNmFCQ2NiODFDUFdPa0NBQzJZU1ZVN3NtcVFNdjh4RTJEcnJXT0NB?oc=5",
+    "canonicalUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUExvbmloWFBLUWFkeE1RTGU1ZmFaX2NYSWFJb3ZKeHhiQmFpRXRhOGhrSEZ0UERUZmVQX2stbEhlcTFkdnE0OHJvVXdJcTBITm9JNDRnQ2ZiTmJTQjBjUjh3ZVlQQjRxTXVoX2N2bTc0VVR3NmJZTldLaWxETi1wN01wd0h2RFlnZ3d2UEZTUVpBdE1ZNC1ZNmFCQ2NiODFDUFdPa0NBQzJZU1ZVN3NtcVFNdjh4RTJEcnJXT0NB?oc=5",
+    "source": {
+      "id": "gnews-cisco-agenticops",
+      "name": "Telecompaper",
+      "homepage": "https://news.google.com/search?q=Cisco%20AgenticOps"
+    },
+    "author": null,
+    "publishedAt": "2026-11-20T08:00:00+00:00",
+    "fetchedAt": "2026-11-24T16:47:49+00:00",
+    "topics": [],
+    "tags": [],
+    "categories": [
+      "product-release"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "DXC Technology brings Cisco AgenticOps to enterprise IT orchestration platform Telecompaper",
+    "summarySource": "extractive",
+    "clusterId": "ab6bca871e6d92d9",
+    "lang": "en",
+    "license": null,
+    "attribution": "via Telecompaper (Google News)"
+  },
+  {
     "id": "ff4da9032d2d0257",
     "title": "nginx2root: Five new nginx vulnerabilities, and how Cloudflare protects origins from the worst of them",
     "url": "https://blog.cloudflare.com/nginx2root/",
@@ -1671,6 +1835,36 @@
     "lang": "en",
     "license": null,
     "attribution": "via Cloudflare Blog"
+  },
+  {
+    "id": "05676ae8b52f819a",
+    "title": "Is It the Network or the Website?",
+    "url": "https://labs.ripe.net/author/ciprian-lucanu/is-it-the-network-or-the-website/",
+    "canonicalUrl": "https://labs.ripe.net/author/ciprian-lucanu/is-it-the-network-or-the-website",
+    "source": {
+      "id": "ripe-labs",
+      "name": "RIPE Labs",
+      "homepage": "https://labs.ripe.net"
+    },
+    "author": "Ciprian Lucanu",
+    "publishedAt": "2026-11-19T09:57:50+00:00",
+    "fetchedAt": "2026-12-07T18:01:49+00:00",
+    "topics": [
+      "network-observability"
+    ],
+    "tags": [],
+    "categories": [
+      "standards"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "Some visitors couldn't open a US school's website. Packet captures showed a mobile carrier forging TLS replies and a VPN refusing DNS lookups, both because the domain was on a reputation blocklist. With a credit grant from RIPE Atlas, we checked DNS and TLS from 45 probes inside 21 US ISPs.",
+    "summarySource": "extractive",
+    "clusterId": "05676ae8b52f819a",
+    "lang": "en",
+    "license": null,
+    "attribution": "via RIPE Labs"
   },
   {
     "id": "776f5ce51945a1b4",
@@ -1704,12 +1898,12 @@
   },
   {
     "id": "56ac863aeb02d60f",
-    "title": "Monitor Valkey clusters with OpenTelemetry metrics in Amazon ElastiCache - Amazon Web Services",
+    "title": "Monitor Valkey clusters with OpenTelemetry metrics in Amazon ElastiCache - Amazon Web Services (AWS)",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT19Oc0lIb1Vma2JHVDNLTXVyZUx4eE9JMC1PTElSMzlyTjBhN3VTeWZHNnl4NE85c0ZhR2ZuT01wYWk3TFZ0LXM3dW82UmpCNUd2SlhYbHFpNTE5TkdWNl9yX0hKcGxDamFBN1RXUm9jemZhNjhzR2hfSC1RTFB0aThfR1JHbjFTdHF3a1cyS1V6WFhIbS0zV29aVV9hU3JKS3Q1WFEycW9wdGF2RzBLSA?oc=5",
     "canonicalUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT19Oc0lIb1Vma2JHVDNLTXVyZUx4eE9JMC1PTElSMzlyTjBhN3VTeWZHNnl4NE85c0ZhR2ZuT01wYWk3TFZ0LXM3dW82UmpCNUd2SlhYbHFpNTE5TkdWNl9yX0hKcGxDamFBN1RXUm9jemZhNjhzR2hfSC1RTFB0aThfR1JHbjFTdHF3a1cyS1V6WFhIbS0zV29aVV9hU3JKS3Q1WFEycW9wdGF2RzBLSA?oc=5",
     "source": {
       "id": "gnews-opentelemetry-network",
-      "name": "Amazon Web Services",
+      "name": "Amazon Web Services (AWS)",
       "homepage": "https://news.google.com/search?q=OpenTelemetry%20network"
     },
     "author": null,
@@ -1727,12 +1921,12 @@
     "audiences": [
       "global"
     ],
-    "summary": "Monitor Valkey clusters with OpenTelemetry metrics in Amazon ElastiCache Amazon Web Services",
+    "summary": "Monitor Valkey clusters with OpenTelemetry metrics in Amazon ElastiCache Amazon Web Services (AWS)",
     "summarySource": "extractive",
     "clusterId": "56ac863aeb02d60f",
     "lang": "en",
     "license": null,
-    "attribution": "via Amazon Web Services (Google News)"
+    "attribution": "via Amazon Web Services (AWS) (Google News)"
   },
   {
     "id": "48bd66b1d449d182",
@@ -1854,6 +2048,34 @@
     "lang": "en",
     "license": null,
     "attribution": "via Cloudflare Blog"
+  },
+  {
+    "id": "3749ee056c29fa76",
+    "title": "Who’s Delivering GTA 6? A RIPE Atlas Measurement Story",
+    "url": "https://labs.ripe.net/author/emileaben/whos-delivering-gta-6-a-ripe-atlas-measurement-story/",
+    "canonicalUrl": "https://labs.ripe.net/author/emileaben/whos-delivering-gta-6-a-ripe-atlas-measurement-story",
+    "source": {
+      "id": "ripe-labs",
+      "name": "RIPE Labs",
+      "homepage": "https://labs.ripe.net"
+    },
+    "author": "Emile Aben",
+    "publishedAt": "2026-11-18T13:48:32+00:00",
+    "fetchedAt": "2026-12-07T18:01:49+00:00",
+    "topics": [],
+    "tags": [],
+    "categories": [
+      "standards"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "How do you deliver a 200 GB game to millions of players? As GTA 6 pre-loads got underway last week, we turned to RIPE Atlas to examine how DNS and content delivery networks help PlayStation and Xbox share the load.",
+    "summarySource": "extractive",
+    "clusterId": "3749ee056c29fa76",
+    "lang": "en",
+    "license": null,
+    "attribution": "via RIPE Labs"
   },
   {
     "id": "c4c862ea405b1a77",
@@ -2087,7 +2309,10 @@
     "author": "Mirko Grabel",
     "publishedAt": "2026-11-17T16:00:51+00:00",
     "fetchedAt": "2026-11-18T00:19:23+00:00",
-    "topics": [],
+    "topics": [
+      "cisco-data-fabric",
+      "network-observability"
+    ],
     "tags": [],
     "categories": [
       "tutorial"
@@ -2095,7 +2320,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Cisco Multicloud Fabric Enters Controlled Availability",
+    "summary": "Cisco Multicloud Fabric simplifies site-to-cloud and cloud-to-cloud networking through a secure, on-demand network-as-a-service offering in Cisco Cloud Control.",
     "summarySource": "extractive",
     "clusterId": "8dd809b335b40caf",
     "lang": "en",
@@ -2115,7 +2340,10 @@
     "author": "Pete DeNitto",
     "publishedAt": "2026-11-17T14:00:35+00:00",
     "fetchedAt": "2026-11-17T15:18:29+00:00",
-    "topics": [],
+    "topics": [
+      "splunk",
+      "cisco-data-fabric"
+    ],
     "tags": [],
     "categories": [
       "tutorial"
@@ -2123,7 +2351,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "The infrastructure behind a technology first, AI-ready venue",
+    "summary": "Monumental Sports & Entertainment unified networking, compute, and observability on one Cisco platform. Discover how this AI-ready foundation simplifies IT operations and elevates the fan experience at Capital One Arena.",
     "summarySource": "extractive",
     "clusterId": "cb33a27b0a301d7e",
     "lang": "en",
@@ -2143,7 +2371,10 @@
     "author": "Poncho Sandoval",
     "publishedAt": "2026-11-17T12:00:39+00:00",
     "fetchedAt": "2026-11-17T15:18:29+00:00",
-    "topics": [],
+    "topics": [
+      "cisco-data-fabric",
+      "network-observability"
+    ],
     "tags": [],
     "categories": [
       "tutorial"
@@ -2151,7 +2382,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Rain, Agents and Open Source: My Week at Web Summit Lisbon",
+    "summary": "Storm Charles canceled a day of Web Summit Lisbon, but the masterclass on open-source AI platform engineering with CAIPE still filled the room. Plus one lesson on live demos.",
     "summarySource": "extractive",
     "clusterId": "a65210422eb89f30",
     "lang": "en",
@@ -2171,7 +2402,9 @@
     "author": "Daniel McGinniss",
     "publishedAt": "2026-11-17T09:50:51+00:00",
     "fetchedAt": "2026-11-18T00:19:23+00:00",
-    "topics": [],
+    "topics": [
+      "cisco-data-fabric"
+    ],
     "tags": [],
     "categories": [
       "tutorial"
@@ -2179,7 +2412,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "From purchase to production: Automate full-stack deployment with Cisco",
+    "summary": "A validated design proves the architecture works, but deploying it can still take weeks. See how Stack Automation by Quali turns validated designs into automated, repeatable full-stack deployments.",
     "summarySource": "extractive",
     "clusterId": "818c733bc8e69ffb",
     "lang": "en",
@@ -2355,7 +2588,10 @@
     "author": "Adrian Iliesiu",
     "publishedAt": "2026-11-16T17:12:32+00:00",
     "fetchedAt": "2026-11-17T01:23:03+00:00",
-    "topics": [],
+    "topics": [
+      "cisco-data-fabric",
+      "network-observability"
+    ],
     "tags": [],
     "categories": [
       "tutorial"
@@ -2363,7 +2599,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Accelerating innovation: How Cisco CVDs and Red Hat Ansible are transforming data center automation",
+    "summary": "CVDs now ship with Ansible automation, and the Cisco Intersight collection has grown from about a dozen modules to 137. Watch episode 2 for the full conversation.",
     "summarySource": "extractive",
     "clusterId": "a10ccb63481c9f48",
     "lang": "en",
@@ -2383,7 +2619,9 @@
     "author": "Carlos Rojas",
     "publishedAt": "2026-11-16T16:00:20+00:00",
     "fetchedAt": "2026-11-17T01:23:03+00:00",
-    "topics": [],
+    "topics": [
+      "cisco-data-fabric"
+    ],
     "tags": [],
     "categories": [
       "tutorial"
@@ -2391,7 +2629,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "From connected factories to software-defined manufacturing: Building what’s next",
+    "summary": "Cisco and Rockwell Automation have worked together to help manufacturers modernize factory infrastructure. Now, that collaboration is evolving beyond industrial connectivity to address how applications are deployed, managed, and scaled at the edge.",
     "summarySource": "extractive",
     "clusterId": "33fdb48ef8d8b920",
     "lang": "en",
@@ -2411,7 +2649,10 @@
     "author": "Julio Gomez",
     "publishedAt": "2026-11-16T15:00:30+00:00",
     "fetchedAt": "2026-11-17T01:23:03+00:00",
-    "topics": [],
+    "topics": [
+      "cisco-data-fabric",
+      "network-observability"
+    ],
     "tags": [],
     "categories": [
       "tutorial"
@@ -2419,7 +2660,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Prove It: Does a Learned Rule Actually Change What Your AI Assistant Writes? – Security Loop Series, Part 4",
+    "summary": "Same requests, identical workspaces, a blind judge. Without learned security rules the agent wrote an insecure trust check 8 of 8 times. With them, 0 or 1 of 4.",
     "summarySource": "extractive",
     "clusterId": "574e33b4890af938",
     "lang": "en",
@@ -2686,7 +2927,10 @@
     "author": "Adrienne Moherek",
     "publishedAt": "2026-11-11T15:00:52+00:00",
     "fetchedAt": "2026-11-11T23:54:40+00:00",
-    "topics": [],
+    "topics": [
+      "cisco-data-fabric",
+      "network-observability"
+    ],
     "tags": [],
     "categories": [
       "tutorial"
@@ -2694,7 +2938,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Rebuilding PubHub: A Cautionary Tale of AI-Driven Requirements, Part 4",
+    "summary": "AI wrote my requirements instantly, then handed me a mountain to review. Here is the cost of 12 dense epics, and the lean fix that put people back in charge.",
     "summarySource": "extractive",
     "clusterId": "ff2baa5783a3aa29",
     "lang": "en",
@@ -2784,7 +3028,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Guest Post: SIDN Labs shares insight into traffic to the authoritative .nl nameservers.",
+    "summary": "SIDN publishes RSSAC002 traffic metrics for .nl",
     "summarySource": "extractive",
     "clusterId": "0372e4d6836a13e9",
     "lang": "en",
@@ -2865,7 +3109,10 @@
     "author": "Sumant Mali",
     "publishedAt": "2026-11-10T16:00:19+00:00",
     "fetchedAt": "2026-11-10T22:42:45+00:00",
-    "topics": [],
+    "topics": [
+      "cisco-data-fabric",
+      "network-observability"
+    ],
     "tags": [],
     "categories": [
       "tutorial"
@@ -2873,7 +3120,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Safeguard Your WAN from Quantum Threats, Part 2: The CNSA 2.0 Blueprint",
+    "summary": "The quantum threat is here. Discover how Cisco 8000 Series Secure Routers deliver the industry's first end-to-end CNSA 2.0 blueprint, securing your WAN with zero disruption to existing operations.",
     "summarySource": "extractive",
     "clusterId": "b891d98e72bec376",
     "lang": "en",
@@ -2923,7 +3170,10 @@
     "author": "Murtaza Doctor",
     "publishedAt": "2026-11-09T20:00:59+00:00",
     "fetchedAt": "2026-11-10T01:01:48+00:00",
-    "topics": [],
+    "topics": [
+      "cisco-data-fabric",
+      "network-observability"
+    ],
     "tags": [],
     "categories": [
       "tutorial"
@@ -2931,7 +3181,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Dynamic model routing: The new SD-WAN for the AI era",
+    "summary": "Stop overspending on monolithic LLMs. Learn how dynamic model routing can intelligently steer queries based on performance, cost, and security requirements to help maximize your AI ROI and optimize token efficiency.",
     "summarySource": "extractive",
     "clusterId": "90651a51ecee2e8f",
     "lang": "en",
@@ -2979,7 +3229,10 @@
     "author": "Adrian Iliesiu",
     "publishedAt": "2026-11-09T18:00:34+00:00",
     "fetchedAt": "2026-11-10T01:01:48+00:00",
-    "topics": [],
+    "topics": [
+      "cisco-data-fabric",
+      "network-observability"
+    ],
     "tags": [],
     "categories": [
       "tutorial"
@@ -2987,7 +3240,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Welcome to the DevNet Month of Cisco Validated Designs",
+    "summary": "Cisco Validated Designs give you tested, supported blueprints, and AI design review catches problems before anyone pulls a cable. Watch episode 1 and join us every Thursday.",
     "summarySource": "extractive",
     "clusterId": "b1bf9209a1109aaf",
     "lang": "en",
@@ -3101,7 +3354,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Your Router Trusts Its Validator. But Who's Watching the Validator?",
+    "summary": "ROV turned your validator into a forwarding policy source. The registries have strengthened their side of the RPKI, but the chain from repository to router runs on your infrastructure. When that chain breaks, it often breaks silently.",
     "summarySource": "extractive",
     "clusterId": "fe6b3d050e721656",
     "lang": "en",
@@ -3273,7 +3526,10 @@
     "author": "Jon Woolwine",
     "publishedAt": "2026-11-06T19:35:41+00:00",
     "fetchedAt": "2026-11-06T22:36:33+00:00",
-    "topics": [],
+    "topics": [
+      "splunk",
+      "cisco-data-fabric"
+    ],
     "tags": [],
     "categories": [
       "tutorial"
@@ -3281,7 +3537,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "How Cisco Built an Enterprise AI Factory: Scaling Economics, Performance, and Security",
+    "summary": "Discover how Cisco IT modernized its infrastructure to create a secure, scalable, and cost-efficient enterprise AI factory to support mission-critical AI.",
     "summarySource": "extractive",
     "clusterId": "5faac42e6a16b255",
     "lang": "en",
@@ -3421,9 +3677,7 @@
     "author": "Xavier Marjou",
     "publishedAt": "2026-11-06T00:04:21+00:00",
     "fetchedAt": "2026-11-06T04:32:12+00:00",
-    "topics": [
-      "network-observability"
-    ],
+    "topics": [],
     "tags": [],
     "categories": [
       "news"
@@ -3431,7 +3685,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Guest Post: Packet captures are the ground truth of network operations, but analysing them is slow, requires specialist expertise, and does not scale. PCAP-LM rewrites captures into a form that AI assistants can read, helping address that mismatch.",
+    "summary": "PCAP-LM: Helping AI assistants read network traffic",
     "summarySource": "extractive",
     "clusterId": "3f9f09ab48b1c565",
     "lang": "en",
@@ -3501,6 +3755,34 @@
     "attribution": "via OpenTelemetry Blog"
   },
   {
+    "id": "7d8e5af66c547bfc",
+    "title": "Do Registrars Use DNSSEC on Their Own Domains?",
+    "url": "https://labs.ripe.net/author/tobiassattler/do-registrars-use-dnssec-on-their-own-domains/",
+    "canonicalUrl": "https://labs.ripe.net/author/tobiassattler/do-registrars-use-dnssec-on-their-own-domains",
+    "source": {
+      "id": "ripe-labs",
+      "name": "RIPE Labs",
+      "homepage": "https://labs.ripe.net"
+    },
+    "author": "Tobias Sattler",
+    "publishedAt": "2026-11-05T07:09:04+00:00",
+    "fetchedAt": "2026-12-07T18:01:49+00:00",
+    "topics": [],
+    "tags": [],
+    "categories": [
+      "news"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "Registrars must support DNSSEC for customers, but how many use it themselves? A study of 698 registrar domains finds fewer than one in ten has a DS record, with European registrars ahead of the rest. Tobias Sattler explores the gap and its possible explanations.",
+    "summarySource": "extractive",
+    "clusterId": "7d8e5af66c547bfc",
+    "lang": "en",
+    "license": null,
+    "attribution": "via RIPE Labs"
+  },
+  {
     "id": "7d51b51f4d9ae2c5",
     "title": "Mastering stateful stream reordering at 200,000 messages per second",
     "url": "https://blogs.cisco.com/cisco-devnet/flink-ab-development-stateful-stream-processing/",
@@ -3541,7 +3823,9 @@
     "author": "Adhiraj Lahiri",
     "publishedAt": "2026-11-04T16:00:25+00:00",
     "fetchedAt": "2026-11-04T23:03:00+00:00",
-    "topics": [],
+    "topics": [
+      "cisco-data-fabric"
+    ],
     "tags": [],
     "categories": [
       "tutorial"
@@ -3549,7 +3833,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "More 100G in every rack: Meet the Cisco N9348C8D-H2",
+    "summary": "See how the Cisco N9348C8D-H2 combines dense 100G ports, 400G uplinks, and software choice in a compact 1RU leaf switch.",
     "summarySource": "extractive",
     "clusterId": "f86994dd1e1d74dd",
     "lang": "en",
@@ -3779,7 +4063,10 @@
     "author": "Rick Miles",
     "publishedAt": "2026-11-02T18:24:13+00:00",
     "fetchedAt": "2026-11-03T00:15:36+00:00",
-    "topics": [],
+    "topics": [
+      "splunk",
+      "cisco-data-fabric"
+    ],
     "tags": [],
     "categories": [
       "tutorial"
@@ -3787,7 +4074,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "PHP2Shell: How Cisco Helps Customers Respond to AI-Accelerated Threats",
+    "summary": "The following resources address the coverage available for PHP2Shell today, as well as ways Cisco customers can begin to increase resilience for whatever AI-driven threat comes next.",
     "summarySource": "extractive",
     "clusterId": "278f5d3fb1b61460",
     "lang": "en",
@@ -3931,7 +4218,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Cisco SD-WAN zero-day: defenses against Volt Typhoon NeoTeo",
+    "summary": "Cisco SD-WAN zero-day: defenses against Volt Typhoon - NeoTeo",
     "summarySource": "extractive",
     "clusterId": "4ab420ebc8841b26",
     "lang": "en",
@@ -4315,7 +4602,8 @@
     "publishedAt": "2026-10-28T16:59:15+00:00",
     "fetchedAt": "2026-10-28T17:44:29+00:00",
     "topics": [
-      "splunk"
+      "splunk",
+      "cisco-data-fabric"
     ],
     "tags": [
       "splunk-observability"
@@ -4326,7 +4614,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Cisco IT’s Endpoint Observability Strategy: Right-Sized Telemetry for Splunk Observability Cloud",
+    "summary": "Learn how Cisco IT reduced endpoint telemetry volume by 75% using Splunk Observability Cloud. Discover a right-sized strategy to improve digital resilience and troubleshooting efficiency while keeping data footprints sustainable at scale.",
     "summarySource": "extractive",
     "clusterId": "15cff88ad412b7b1",
     "lang": "en",
@@ -4590,7 +4878,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "SIDN Publishes RSSAC002 Traffic Metrics for .nl",
+    "summary": "SIDN Labs has released open DNS traffic data for .nl in the same format used by root server operators. In this guest post, they explain what they’re sharing and how it opens up new comparisons across the DNS.",
     "summarySource": "extractive",
     "clusterId": "0372e4d6836a13e9",
     "lang": "en",
@@ -5506,7 +5794,9 @@
     "author": "Ramya Korada",
     "publishedAt": "2026-10-21T14:26:54+00:00",
     "fetchedAt": "2026-10-21T16:23:42+00:00",
-    "topics": [],
+    "topics": [
+      "cisco-data-fabric"
+    ],
     "tags": [],
     "categories": [
       "tutorial"
@@ -5514,7 +5804,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Cisco and Fortanix help make confidential AI verifiable from data to Kubernetes",
+    "summary": "Fortanix Confidential AI now supports CNCF Confidential Containers. Discover how Cisco, Fortanix, and VAST Data help enterprises run secure frontier AI, ensuring sensitive models and data remain protected and verifiable while in use.",
     "summarySource": "extractive",
     "clusterId": "ba499ec52bea249c",
     "lang": "en",
@@ -5784,7 +6074,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Introducing the Gigamon Network Observability App: Network-Derived Metadata Built on Cribl’s AI Platform for Telemetry Security Boulevard",
+    "summary": "Introducing the Gigamon Network Observability App: Network-Derived Metadata Built on Cribl’s AI Platform for Telemetry - Security Boulevard",
     "summarySource": "extractive",
     "clusterId": "96733258649e042a",
     "lang": "en",
@@ -6075,7 +6365,10 @@
     "author": "Kamal Hathi",
     "publishedAt": "2026-10-20T12:00:37+00:00",
     "fetchedAt": "2026-10-20T16:07:55+00:00",
-    "topics": [],
+    "topics": [
+      "splunk",
+      "cisco-data-fabric"
+    ],
     "tags": [],
     "categories": [
       "tutorial"
@@ -6083,7 +6376,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "State of Observability 2026 Reveals How Leaders Are Restoring Predictability to the Agentic Era",
+    "summary": "Agentic AI has made modern systems unpredictable by design, but Splunk's latest research reveals how leaders use observability to restore control and drive measurable business value.",
     "summarySource": "extractive",
     "clusterId": "f1b7d6e458e59da6",
     "lang": "en",
@@ -6145,7 +6438,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "AI agents drive up telemetry costs, complicate network observability Network World",
+    "summary": "AI agents drive up telemetry costs, complicate network observability - Network World",
     "summarySource": "extractive",
     "clusterId": "dfc315b8b97b4ff6",
     "lang": "en",
@@ -7105,7 +7398,10 @@
     "author": "Will Eatherton",
     "publishedAt": "2026-10-12T15:00:38+00:00",
     "fetchedAt": "2026-10-13T00:00:25+00:00",
-    "topics": [],
+    "topics": [
+      "cisco-data-fabric",
+      "network-observability"
+    ],
     "tags": [],
     "categories": [
       "tutorial"
@@ -7113,7 +7409,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "SONiC’s next chapter with Cisco: Open choice, production confidence",
+    "summary": "Cisco brings operational confidence to enterprise SONiC. Learn about our deployment paths, open interfaces in AI fabrics, and the essential security and day-2 operations needed to scale from hardware trust to production.",
     "summarySource": "extractive",
     "clusterId": "7afe432997e03925",
     "lang": "en",
@@ -7554,7 +7850,9 @@
     "publishedAt": "2026-10-08T15:00:59+00:00",
     "fetchedAt": "2026-10-08T22:43:02+00:00",
     "topics": [
-      "splunk"
+      "splunk",
+      "cisco-data-fabric",
+      "network-observability"
     ],
     "tags": [
       "enterprise-security",
@@ -7566,7 +7864,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Chasing AMMYY at Splunk .conf",
+    "summary": "Discover how Cisco's Encrypted Visibility Engine (EVE) and Endace PCAP uncovered Flawed AMMYY RAT traffic at Splunk .conf without breaking TLS encryption.",
     "summarySource": "extractive",
     "clusterId": "e82bd46a7aab2bb0",
     "lang": "en",
@@ -8069,38 +8367,6 @@
     "attribution": "via Splunk (canonical)"
   },
   {
-    "id": "8cc790e32cb9d7e2",
-    "title": "I Built an OpenTelemetry Logs Bridge. Encoding Was the Easy Part - HackerNoon",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOVBwZzhld1hJU2ZBNGp0QXI0RUZVZ3otTjVsRjUza2VsclhSUmZ0THhtcFRNQmJaUUE4Q1V6Nm9BcHlrYlotNVdBODBQVnNWMGFOR2lhREo2eExRQlNwVnliMXhzMTA0cVhialp0bmVjaDVvTHhUTFNRc1VtYnNGdWR2bXhUZThMWGQyblBHMA?oc=5",
-    "canonicalUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOVBwZzhld1hJU2ZBNGp0QXI0RUZVZ3otTjVsRjUza2VsclhSUmZ0THhtcFRNQmJaUUE4Q1V6Nm9BcHlrYlotNVdBODBQVnNWMGFOR2lhREo2eExRQlNwVnliMXhzMTA0cVhialp0bmVjaDVvTHhUTFNRc1VtYnNGdWR2bXhUZThMWGQyblBHMA?oc=5",
-    "source": {
-      "id": "gnews-opentelemetry-network",
-      "name": "HackerNoon",
-      "homepage": "https://news.google.com/search?q=OpenTelemetry%20network"
-    },
-    "author": null,
-    "publishedAt": "2026-10-06T22:19:25+00:00",
-    "fetchedAt": "2026-10-07T03:38:11+00:00",
-    "topics": [
-      "network-observability"
-    ],
-    "tags": [
-      "opentelemetry"
-    ],
-    "categories": [
-      "news"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "I Built an OpenTelemetry Logs Bridge. Encoding Was the Easy Part - HackerNoon",
-    "summarySource": "extractive",
-    "clusterId": "8cc790e32cb9d7e2",
-    "lang": "en",
-    "license": null,
-    "attribution": "via HackerNoon (Google News)"
-  },
-  {
     "id": "6cdda96033eda329",
     "title": "Introducing the PromQL Receiver for the Splunk OpenTelemetry Collector - Splunk",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSGJPMlQ0STNFYUdpUnpIdHBhQUd5NW05eG5ZNmlSbzhTRlVMdDY4Ti1CdTNLNG5EUW1jZHZsYWFIV1prMlhMYl95VXlXakV6X0ExcFhXakJQdWZhUWlQeHV2NmpQQ1E5WWVlbmN0eGkxbXB0ZDhnY1R3OWFqZ0dQQl9RLUxXV1NHVVJRZm9nNTJpTTRjaFo2NHczR3gzX2VEUFZET0JmRlhjSkE?oc=5",
@@ -8252,6 +8518,38 @@
     "lang": "en",
     "license": null,
     "attribution": "via OpenTelemetry Blog"
+  },
+  {
+    "id": "8cc790e32cb9d7e2",
+    "title": "I Built an OpenTelemetry Logs Bridge. Encoding Was the Easy Part - HackerNoon",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOVBwZzhld1hJU2ZBNGp0QXI0RUZVZ3otTjVsRjUza2VsclhSUmZ0THhtcFRNQmJaUUE4Q1V6Nm9BcHlrYlotNVdBODBQVnNWMGFOR2lhREo2eExRQlNwVnliMXhzMTA0cVhialp0bmVjaDVvTHhUTFNRc1VtYnNGdWR2bXhUZThMWGQyblBHMA?oc=5",
+    "canonicalUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOVBwZzhld1hJU2ZBNGp0QXI0RUZVZ3otTjVsRjUza2VsclhSUmZ0THhtcFRNQmJaUUE4Q1V6Nm9BcHlrYlotNVdBODBQVnNWMGFOR2lhREo2eExRQlNwVnliMXhzMTA0cVhialp0bmVjaDVvTHhUTFNRc1VtYnNGdWR2bXhUZThMWGQyblBHMA?oc=5",
+    "source": {
+      "id": "gnews-opentelemetry-network",
+      "name": "HackerNoon",
+      "homepage": "https://news.google.com/search?q=OpenTelemetry%20network"
+    },
+    "author": null,
+    "publishedAt": "2026-10-06T07:00:00+00:00",
+    "fetchedAt": "2026-10-07T03:38:11+00:00",
+    "topics": [
+      "network-observability"
+    ],
+    "tags": [
+      "opentelemetry"
+    ],
+    "categories": [
+      "news"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "I Built an OpenTelemetry Logs Bridge. Encoding Was the Easy Part HackerNoon",
+    "summarySource": "extractive",
+    "clusterId": "8cc790e32cb9d7e2",
+    "lang": "en",
+    "license": null,
+    "attribution": "via HackerNoon (Google News)"
   },
   {
     "id": "429a9b46a61841a3",
@@ -8418,7 +8716,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "IBM SevOne - Enterprise network performance monitoring yespress.io",
+    "summary": "IBM SevOne - Enterprise network performance monitoring - yespress.io",
     "summarySource": "extractive",
     "clusterId": "c33fe6b60659d2d6",
     "lang": "en",
@@ -10982,7 +11280,7 @@
     ],
     "summary": "Your network is a security layer. It’s time to treat it like one.",
     "summarySource": "extractive",
-    "clusterId": "39fc69a043dbf6e5",
+    "clusterId": "a159a212ed37e76a",
     "lang": "en",
     "license": null,
     "attribution": "via Cisco Networking Blog"
@@ -12129,8 +12427,7 @@
     "publishedAt": "2026-09-15T07:00:00+00:00",
     "fetchedAt": "2026-10-22T02:45:28+00:00",
     "topics": [
-      "splunk",
-      "network-observability"
+      "splunk"
     ],
     "tags": [],
     "categories": [
@@ -12139,7 +12436,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Cisco brings Splunk AI on premises, expands agent observability, monitors token costs Network World",
+    "summary": "Cisco brings Splunk AI on premises, expands agent observability, monitors token costs - Network World",
     "summarySource": "extractive",
     "clusterId": "696cf3e533059832",
     "lang": "en",
@@ -13059,210 +13356,6 @@
     "summary": "Set up and use HTTP Event Collector in Splunk Web | Splunk Enterprise (last updated 2026-09-09T14:38:36.003Z) - Splunk",
     "summarySource": "extractive",
     "clusterId": "45c04e7db2742e8a",
-    "lang": "en",
-    "license": null,
-    "attribution": "via Splunk (Google News)"
-  },
-  {
-    "id": "82e0f7e651724a41",
-    "title": "ML-DSA Certificates on Cisco Routers – IPsec Series, Part 10",
-    "url": "https://blogs.cisco.com/developer/ml-dsa-certificates-on-cisco-routers-ipsec-series-part-10/",
-    "canonicalUrl": "https://blogs.cisco.com/developer/ml-dsa-certificates-on-cisco-routers-ipsec-series-part-10",
-    "source": {
-      "id": "cisco-developer-blog",
-      "name": "Cisco Developer Blog",
-      "homepage": "https://blogs.cisco.com/developer"
-    },
-    "author": "Julio Gomez",
-    "publishedAt": "2026-09-08T17:48:10+00:00",
-    "fetchedAt": "2026-09-08T20:33:00+00:00",
-    "topics": [],
-    "tags": [],
-    "categories": [
-      "tutorial"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "ML-DSA Certificates on Cisco Routers – IPsec Series, Part 10",
-    "summarySource": "extractive",
-    "clusterId": "302970fd855eca06",
-    "lang": "en",
-    "license": null,
-    "attribution": "via Cisco Developer Blog"
-  },
-  {
-    "id": "302970fd855eca06",
-    "title": "ML-DSA Certificates on Cisco Routers – IPsec Series, Part 10",
-    "url": "https://blogs.cisco.com/cisco-devnet/ml-dsa-certificates-on-cisco-routers-ipsec-series-part-10/",
-    "canonicalUrl": "https://blogs.cisco.com/cisco-devnet/ml-dsa-certificates-on-cisco-routers-ipsec-series-part-10",
-    "source": {
-      "id": "cisco-developer-blog",
-      "name": "Cisco Developer Blog",
-      "homepage": "https://blogs.cisco.com/developer"
-    },
-    "author": "Julio Gomez",
-    "publishedAt": "2026-09-08T17:48:10+00:00",
-    "fetchedAt": "2026-10-20T21:05:16+00:00",
-    "topics": [],
-    "tags": [],
-    "categories": [
-      "tutorial"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "ML-DSA Certificates on Cisco Routers – IPsec Series, Part 10",
-    "summarySource": "extractive",
-    "clusterId": "302970fd855eca06",
-    "lang": "en",
-    "license": null,
-    "attribution": "via Cisco Developer Blog"
-  },
-  {
-    "id": "9b394794bbc43807",
-    "title": "Manage Cisco rugged switches right from Cisco Cloud Control",
-    "url": "https://blogs.cisco.com/networking/manage-cisco-rugged-switches-right-from-cisco-cloud-control/",
-    "canonicalUrl": "https://blogs.cisco.com/networking/manage-cisco-rugged-switches-right-from-cisco-cloud-control",
-    "source": {
-      "id": "cisco-networking-blog",
-      "name": "Cisco Networking Blog",
-      "homepage": "https://blogs.cisco.com/networking"
-    },
-    "author": "Vivek Bhargava",
-    "publishedAt": "2026-09-08T15:00:43+00:00",
-    "fetchedAt": "2026-09-08T15:46:22+00:00",
-    "topics": [],
-    "tags": [],
-    "categories": [
-      "tutorial"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "Manage Cisco rugged switches right from Cisco Cloud Control",
-    "summarySource": "extractive",
-    "clusterId": "9b394794bbc43807",
-    "lang": "en",
-    "license": null,
-    "attribution": "via Cisco Networking Blog"
-  },
-  {
-    "id": "1dd44cb259b6e11b",
-    "title": "Automatic Key Exchange: faster, post-quantum secure origin handshakes for 45 billion daily connections (and counting)",
-    "url": "https://blog.cloudflare.com/automatic-key-exchange-for-origins/",
-    "canonicalUrl": "https://blog.cloudflare.com/automatic-key-exchange-for-origins",
-    "source": {
-      "id": "cloudflare-blog",
-      "name": "Cloudflare Blog",
-      "homepage": "https://blog.cloudflare.com"
-    },
-    "author": "Alex Krivit",
-    "publishedAt": "2026-09-08T13:10:00+00:00",
-    "fetchedAt": "2026-09-08T15:46:22+00:00",
-    "topics": [],
-    "tags": [],
-    "categories": [
-      "tutorial"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "Automatic Key Exchange: faster, post-quantum secure origin handshakes for 45 billion daily connections (and counting)",
-    "summarySource": "extractive",
-    "clusterId": "1dd44cb259b6e11b",
-    "lang": "en",
-    "license": null,
-    "attribution": "via Cloudflare Blog"
-  },
-  {
-    "id": "6f1c318456355365",
-    "title": "Seeing Where Your Traffic Goes: Flow and Alert Geomaps",
-    "url": "https://www.ntop.org/seeing-where-your-traffic-goes-flow-and-alert-geomaps/",
-    "canonicalUrl": "https://www.ntop.org/seeing-where-your-traffic-goes-flow-and-alert-geomaps",
-    "source": {
-      "id": "ntop-blog",
-      "name": "ntop Blog",
-      "homepage": "https://www.ntop.org/blog"
-    },
-    "author": "admin",
-    "publishedAt": "2026-09-08T10:37:56+00:00",
-    "fetchedAt": "2026-10-05T13:13:07+00:00",
-    "topics": [],
-    "tags": [
-      "ntopng"
-    ],
-    "categories": [
-      "tutorial"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "Seeing Where Your Traffic Goes: Flow and Alert Geomaps",
-    "summarySource": "extractive",
-    "clusterId": "6f1c318456355365",
-    "lang": "en",
-    "license": null,
-    "attribution": "via ntop Blog"
-  },
-  {
-    "id": "414b571ab01b9985",
-    "title": "ThousandEyes Assurance and MCP in the Post-Mythos Era - ThousandEyes",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WbzB3Vk9XeUVYWXF0LXQ2SUF5aEhhM1JlQUtVZUh4WDBFa05CV1BwYVdNSDVRUXJGVnFZSmlOSHI0MXpvd2ZtNFNPY2R6cTYyRDJTR0FnUzY1bkUyQllUeFd4SWpaTEo4ZTJGSndDVlRuelhHS0VzTWtBUUtOX0k?oc=5",
-    "canonicalUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WbzB3Vk9XeUVYWXF0LXQ2SUF5aEhhM1JlQUtVZUh4WDBFa05CV1BwYVdNSDVRUXJGVnFZSmlOSHI0MXpvd2ZtNFNPY2R6cTYyRDJTR0FnUzY1bkUyQllUeFd4SWpaTEo4ZTJGSndDVlRuelhHS0VzTWtBUUtOX0k?oc=5",
-    "source": {
-      "id": "gnews-thousandeyes",
-      "name": "ThousandEyes",
-      "homepage": "https://news.google.com/search?q=ThousandEyes"
-    },
-    "author": null,
-    "publishedAt": "2026-09-08T07:00:00+00:00",
-    "fetchedAt": "2026-09-10T02:27:15+00:00",
-    "topics": [
-      "network-observability"
-    ],
-    "tags": [
-      "thousandeyes"
-    ],
-    "categories": [
-      "news"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "ThousandEyes Assurance and MCP in the Post-Mythos Era - ThousandEyes",
-    "summarySource": "extractive",
-    "clusterId": "414b571ab01b9985",
-    "lang": "en",
-    "license": null,
-    "attribution": "via ThousandEyes (Google News)"
-  },
-  {
-    "id": "1dacb8228bc2531e",
-    "title": "Splunk MCP Server 2.0: Moving at Agentic Speed, Without Giving Up Control - Splunk",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdURCaEtkS295Zy1aUEFib2g2a1B3YnNfZmNUR0MtNTluejRrMmtGOVNHQ1NLdEV6RllWUlp2SElfTHFzd3pPZnRJQzcxbmV6UkYwcDlabHJCeHVYQmZNWTRMc2tiMHJmN2dZb0hWQjJtMHFKX0xwVDBIcmxwZDF0TFYwVUpjVmFSWFdleA?oc=5",
-    "canonicalUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdURCaEtkS295Zy1aUEFib2g2a1B3YnNfZmNUR0MtNTluejRrMmtGOVNHQ1NLdEV6RllWUlp2SElfTHFzd3pPZnRJQzcxbmV6UkYwcDlabHJCeHVYQmZNWTRMc2tiMHJmN2dZb0hWQjJtMHFKX0xwVDBIcmxwZDF0TFYwVUpjVmFSWFdleA?oc=5",
-    "source": {
-      "id": "gnews-splunk-features",
-      "name": "Splunk",
-      "homepage": "https://www.splunk.com/en_us/blog"
-    },
-    "author": null,
-    "publishedAt": "2026-09-08T07:00:00+00:00",
-    "fetchedAt": "2026-09-14T11:23:32+00:00",
-    "topics": [
-      "splunk"
-    ],
-    "tags": [],
-    "categories": [
-      "product-release"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "Splunk MCP Server 2.0: Moving at Agentic Speed, Without Giving Up Control - Splunk",
-    "summarySource": "extractive",
-    "clusterId": "1dacb8228bc2531e",
     "lang": "en",
     "license": null,
     "attribution": "via Splunk (Google News)"
