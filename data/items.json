@@ -72,9 +72,7 @@
     "author": "Michelle Pathe",
     "publishedAt": "2026-12-10T13:15:00+00:00",
     "fetchedAt": "2026-12-10T21:43:41+00:00",
-    "topics": [
-      "network-observability"
-    ],
+    "topics": [],
     "tags": [],
     "categories": [
       "tutorial"
@@ -82,7 +80,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "November’s Topic of the Month discussion asked how teams handle CVEs and where Zeek fits in. Contributors described careful ways to work out whether a CVE puts them at risk. In this post, we’ll share how community members assess their exposure, decide what to act on, and use Zeek while a patch is pending.",
+    "summary": "How Zeek Users Assess CVE Risk, and Why Some Patch Anyway",
     "summarySource": "extractive",
     "clusterId": "31f66b7fab2f9794",
     "lang": "en",
@@ -328,6 +326,39 @@
     "lang": "en",
     "license": null,
     "attribution": "via APNIC Blog"
+  },
+  {
+    "id": "1009f7a641c46042",
+    "title": "Capability reference for Splunk Enterprise Security - Splunk",
+    "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQZW1WWmNIdVllU3EtS05DMUtEMW9Qem5wWEM3akRBczFBZ0wzQ2NTeWpBbDRDSUxNb3hKa0VvbUpXeHhubnZCeXJhVDNyWHRLNi1xU2VEQjNLN2pPZHVSTXRkN0szbURjYTItVXhLY1Q2SVBhM2ZVOEh4TXlpUVo4Z0s5V1BLY05KWmZMWXJLbVpsZ25NSUVDbXdKVlV6MlBYbFVtNFhUdjRMaktJVWJCQ2ZLQTVuRnhzZVRibUpjYUp6dW9jLXNXaDcxb29uVWtNVjM4TThxWU5sLWloNGE1akdQanhFeEdwSGJYV2ZiZzNZY1dZTTJrLWJGUW1jTHp6WEFOSFpfM0ZMZjVBMFlTRkRFRkZYbDdhYVZYZ2VwbHJhTFhyS0FSb0FxUQ?oc=5",
+    "canonicalUrl": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQZW1WWmNIdVllU3EtS05DMUtEMW9Qem5wWEM3akRBczFBZ0wzQ2NTeWpBbDRDSUxNb3hKa0VvbUpXeHhubnZCeXJhVDNyWHRLNi1xU2VEQjNLN2pPZHVSTXRkN0szbURjYTItVXhLY1Q2SVBhM2ZVOEh4TXlpUVo4Z0s5V1BLY05KWmZMWXJLbVpsZ25NSUVDbXdKVlV6MlBYbFVtNFhUdjRMaktJVWJCQ2ZLQTVuRnhzZVRibUpjYUp6dW9jLXNXaDcxb29uVWtNVjM4TThxWU5sLWloNGE1akdQanhFeEdwSGJYV2ZiZzNZY1dZTTJrLWJGUW1jTHp6WEFOSFpfM0ZMZjVBMFlTRkRFRkZYbDdhYVZYZ2VwbHJhTFhyS0FSb0FxUQ?oc=5",
+    "source": {
+      "id": "gnews-splunk-features",
+      "name": "Splunk",
+      "homepage": "https://www.splunk.com/en_us/blog"
+    },
+    "author": null,
+    "publishedAt": "2026-12-09T00:10:52+00:00",
+    "fetchedAt": "2026-12-11T13:03:43+00:00",
+    "topics": [
+      "splunk"
+    ],
+    "tags": [
+      "enterprise-security"
+    ],
+    "categories": [
+      "product-release",
+      "security"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "Capability reference for Splunk Enterprise Security Splunk",
+    "summarySource": "extractive",
+    "clusterId": "1009f7a641c46042",
+    "lang": "en",
+    "license": null,
+    "attribution": "via Splunk (Google News)"
   },
   {
     "id": "14c1bbbeaa8b2450",
@@ -668,35 +699,6 @@
     "attribution": "via Cisco Blogs — Splunk"
   },
   {
-    "id": "371b29bf25f1d255",
-    "title": "Introducing Registry Check: A Simpler Way to Keep Registry Information Accurate",
-    "url": "https://labs.ripe.net/author/smahena-amakran/introducing-registry-check-a-simpler-way-to-keep-registry-information-accurate/",
-    "canonicalUrl": "https://labs.ripe.net/author/smahena-amakran/introducing-registry-check-a-simpler-way-to-keep-registry-information-accurate",
-    "source": {
-      "id": "ripe-labs",
-      "name": "RIPE Labs",
-      "homepage": "https://labs.ripe.net"
-    },
-    "author": "Smahena Amakran",
-    "publishedAt": "2026-12-07T13:49:10+00:00",
-    "fetchedAt": "2026-12-07T18:01:49+00:00",
-    "topics": [],
-    "tags": [],
-    "categories": [
-      "product-release",
-      "standards"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "Introducing Registry Check: A Simpler Way to Keep Registry Information Accurate",
-    "summarySource": "extractive",
-    "clusterId": "371b29bf25f1d255",
-    "lang": "en",
-    "license": null,
-    "attribution": "via RIPE Labs"
-  },
-  {
     "id": "c9ef42a9f95ee3ee",
     "title": "Map the cryptography in your Cisco network: A PQC field guide",
     "url": "https://blogs.cisco.com/networking/map-the-cryptography-in-your-cisco-network-a-pqc-field-guide/",
@@ -908,34 +910,6 @@
     "lang": "en",
     "license": null,
     "attribution": "via Cloudflare Blog"
-  },
-  {
-    "id": "15ea3bbd8bc61469",
-    "title": "What the RETN Order Exposes",
-    "url": "https://labs.ripe.net/author/remco-van-mook/what-the-retn-order-exposes/",
-    "canonicalUrl": "https://labs.ripe.net/author/remco-van-mook/what-the-retn-order-exposes",
-    "source": {
-      "id": "ripe-labs",
-      "name": "RIPE Labs",
-      "homepage": "https://labs.ripe.net"
-    },
-    "author": "Remco van Mook",
-    "publishedAt": "2026-12-03T09:38:12+00:00",
-    "fetchedAt": "2026-12-07T18:01:49+00:00",
-    "topics": [],
-    "tags": [],
-    "categories": [
-      "standards"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "What the RETN Order Exposes",
-    "summarySource": "extractive",
-    "clusterId": "15ea3bbd8bc61469",
-    "lang": "en",
-    "license": null,
-    "attribution": "via RIPE Labs"
   },
   {
     "id": "ed60b37eccb7e79f",
@@ -1437,7 +1411,7 @@
     ],
     "summary": "What's new - Splunk",
     "summarySource": "extractive",
-    "clusterId": "51f2a5fa7f1e57dd",
+    "clusterId": "003a3d6381bd3d0f",
     "lang": "en",
     "license": null,
     "attribution": "via Splunk (Google News)"
@@ -1698,9 +1672,7 @@
     "author": "Evan Typanski",
     "publishedAt": "2026-11-30T17:00:00+00:00",
     "fetchedAt": "2026-11-30T17:57:57+00:00",
-    "topics": [
-      "network-observability"
-    ],
+    "topics": [],
     "tags": [],
     "categories": [
       "tutorial"
@@ -1708,7 +1680,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Zeek is security software, and as such, it should not be the weak link in anyone’s security stack. The Zeek team has a longstanding history of proactively finding and fixing bugs, with OSS-fuzz, multiple sanitizers in CI, mandatory code review, and a formal security reporting process. In the age of Large Language Models (LLMs), we’ve […]",
+    "summary": "90 Days Later: a First Look at LLM Scans of Zeek",
     "summarySource": "extractive",
     "clusterId": "bb3fad60c5bda710",
     "lang": "en",
@@ -1772,7 +1744,7 @@
       "global",
       "nordics"
     ],
-    "summary": "Cisco, AWS Aim To ‘Democratize’ Enterprise Security With New Agentic Splunk Offering CRN",
+    "summary": "Cisco, AWS Aim To ‘Democratize’ Enterprise Security With New Agentic Splunk Offering - CRN",
     "summarySource": "extractive",
     "clusterId": "b46c7a30e353f9e7",
     "lang": "en",
@@ -1805,6 +1777,36 @@
     "summary": "Cisco, in Collaboration with Amazon Web Services (AWS), Launches Splunk SecOps for the Agentic Era - Splunk",
     "summarySource": "extractive",
     "clusterId": "03af7313eee82ab6",
+    "lang": "en",
+    "license": null,
+    "attribution": "via Splunk (Google News)"
+  },
+  {
+    "id": "003a3d6381bd3d0f",
+    "title": "What's new - Splunk",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPalFfeW82SnJmd3Z2QkJ4cXo2dmlDd3BlZnp0V3JjMTNVNWU5OFhjbGE0RlNmcDE3akxDY19pWnE0Q2c5ZjM2NGRabzdZQnU2MGtRcGJoWG1KLXdiNnByelMzXzd2U25XZjFWeG1ValJhZUxERWswZ2hLOWVPZnJacG1iTnlGZ3hwSmF2TXdPS3NFbHZMT3c?oc=5",
+    "canonicalUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPalFfeW82SnJmd3Z2QkJ4cXo2dmlDd3BlZnp0V3JjMTNVNWU5OFhjbGE0RlNmcDE3akxDY19pWnE0Q2c5ZjM2NGRabzdZQnU2MGtRcGJoWG1KLXdiNnByelMzXzd2U25XZjFWeG1ValJhZUxERWswZ2hLOWVPZnJacG1iTnlGZ3hwSmF2TXdPS3NFbHZMT3c?oc=5",
+    "source": {
+      "id": "gnews-splunk-features",
+      "name": "Splunk",
+      "homepage": "https://www.splunk.com/en_us/blog"
+    },
+    "author": null,
+    "publishedAt": "2026-11-29T08:00:00+00:00",
+    "fetchedAt": "2026-12-11T13:03:43+00:00",
+    "topics": [
+      "splunk"
+    ],
+    "tags": [],
+    "categories": [
+      "product-release"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "What's new Splunk",
+    "summarySource": "extractive",
+    "clusterId": "003a3d6381bd3d0f",
     "lang": "en",
     "license": null,
     "attribution": "via Splunk (Google News)"
@@ -2011,7 +2013,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "By Adam Kułagowski, Principal Network Engineer, CodiLime Sponsored by CodiLime as part of their sponsorship of AutoCon6 Most of us probably remember when DevOps was introduced and two silos that had worked separately until then, development and operations, were asked to work closely together. What was a shiny new thing back then is a commodity now. ... Read more »",
+    "summary": "Into the Unknown of the Linux Network Stack (Sponsored)",
     "summarySource": "extractive",
     "clusterId": "a825cf15a3a214a7",
     "lang": "en",
@@ -2467,34 +2469,6 @@
     "attribution": "via Cloudflare Blog"
   },
   {
-    "id": "05676ae8b52f819a",
-    "title": "Is It the Network or the Website?",
-    "url": "https://labs.ripe.net/author/ciprian-lucanu/is-it-the-network-or-the-website/",
-    "canonicalUrl": "https://labs.ripe.net/author/ciprian-lucanu/is-it-the-network-or-the-website",
-    "source": {
-      "id": "ripe-labs",
-      "name": "RIPE Labs",
-      "homepage": "https://labs.ripe.net"
-    },
-    "author": "Ciprian Lucanu",
-    "publishedAt": "2026-11-19T09:57:50+00:00",
-    "fetchedAt": "2026-12-07T18:01:49+00:00",
-    "topics": [],
-    "tags": [],
-    "categories": [
-      "standards"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "Is It the Network or the Website?",
-    "summarySource": "extractive",
-    "clusterId": "05676ae8b52f819a",
-    "lang": "en",
-    "license": null,
-    "attribution": "via RIPE Labs"
-  },
-  {
     "id": "b877db3d3eddd7b9",
     "title": "Convert a search from SPL to SPL2 - Splunk",
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5sR29Tb3RkdXBHREx4em00TUlxaHVIam9QNlZKZHRQTzN0c2hjYjQydHBtVXVkREN3X1lKd2VTbjJoWWF5YnpEM1VpZUZTc2xBX1ZraDlRa09LZFFxcGRjUmhCVk1Fa0NjZFdVeVYzVnJJU2N3emV4UDgzTk16QQ?oc=5",
@@ -2517,7 +2491,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Convert a search from SPL to SPL2 Splunk",
+    "summary": "Convert a search from SPL to SPL2 - Splunk",
     "summarySource": "extractive",
     "clusterId": "b877db3d3eddd7b9",
     "lang": "en",
@@ -2708,34 +2682,6 @@
     "attribution": "via Cloudflare Blog"
   },
   {
-    "id": "3749ee056c29fa76",
-    "title": "Who’s Delivering GTA 6? A RIPE Atlas Measurement Story",
-    "url": "https://labs.ripe.net/author/emileaben/whos-delivering-gta-6-a-ripe-atlas-measurement-story/",
-    "canonicalUrl": "https://labs.ripe.net/author/emileaben/whos-delivering-gta-6-a-ripe-atlas-measurement-story",
-    "source": {
-      "id": "ripe-labs",
-      "name": "RIPE Labs",
-      "homepage": "https://labs.ripe.net"
-    },
-    "author": "Emile Aben",
-    "publishedAt": "2026-11-18T13:48:32+00:00",
-    "fetchedAt": "2026-12-07T18:01:49+00:00",
-    "topics": [],
-    "tags": [],
-    "categories": [
-      "standards"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "Who’s Delivering GTA 6? A RIPE Atlas Measurement Story",
-    "summarySource": "extractive",
-    "clusterId": "3749ee056c29fa76",
-    "lang": "en",
-    "license": null,
-    "attribution": "via RIPE Labs"
-  },
-  {
     "id": "c4c862ea405b1a77",
     "title": "Security Vulnerabilities in Splunk Enterprise - November 2026 - Splunk Vulnerability Disclosure",
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10MFBtNUdReWdaNHRDUHRBNVZSY1R4RHdkNHVLU0VHTjRUWWlyeEJITE5xcGNsTV8wTUtIcmpYOEtnTHBtNElNS2RWb1NzMTdXdjNlUXdsbU5UdVpoNFJMVUlB?oc=5",
@@ -2886,7 +2832,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "By Kris Beevers, Founder and CEO, NetBox Labs Sponsored by NetBox Labs as part of their sponsorship of AutoCon6 Networks have never been simple, but the last few years have pushed complexity to a new level. Hybrid and multi-cloud architectures, AI workloads that strain power and cooling, edge deployments, and constant change have turned the ... Read more »",
+    "summary": "NetBox Labs Adds New Datacenter Design, Network Analytics and Visualization Capabilities to Infrastructure Intelligence Platform (Sponsored)",
     "summarySource": "extractive",
     "clusterId": "46bc0d05ccc23240",
     "lang": "en",
@@ -3224,7 +3170,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "By Chris Wade | Co-Founder & CTO of Itential Sponsored by Itential as part of their sponsorship of AutoCon6 You’ve written the scripts. You have playbooks that work. You know which checks matter before a change and which warnings mean someone needs to stop and investigate.",
+    "summary": "Bringing AI Agents Into the Network Automation You Already Trust (Sponsored)",
     "summarySource": "extractive",
     "clusterId": "61060e15c0a2c6e9",
     "lang": "en",
@@ -3739,7 +3685,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Unimus, a network configuration management platform, is adding native MCP support in an upcoming release. I was briefed by Unimus ahead of the AutoCon 6 conference. Here’s what I learned.",
+    "summary": "Unimus To Add Native MCP Support – AutoCon 6 Briefing",
     "summarySource": "extractive",
     "clusterId": "183646b2de0c82c3",
     "lang": "en",
@@ -4314,9 +4260,7 @@
     "author": "Xavier Marjou",
     "publishedAt": "2026-11-06T00:04:21+00:00",
     "fetchedAt": "2026-11-06T04:32:12+00:00",
-    "topics": [
-      "network-observability"
-    ],
+    "topics": [],
     "tags": [],
     "categories": [
       "news"
@@ -4324,7 +4268,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Guest Post: Packet captures are the ground truth of network operations, but analysing them is slow, requires specialist expertise, and does not scale. PCAP-LM rewrites captures into a form that AI assistants can read, helping address that mismatch.",
+    "summary": "PCAP-LM: Helping AI assistants read network traffic",
     "summarySource": "extractive",
     "clusterId": "3f9f09ab48b1c565",
     "lang": "en",
@@ -4622,7 +4566,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "AI Assistant overview | Splunk Cloud Platform, Splunk Enterprise (last updated 2026-11-03T23:50:12.275Z) Splunk",
+    "summary": "AI Assistant overview | Splunk Cloud Platform, Splunk Enterprise (last updated 2026-11-03T23:50:12.275Z) - Splunk",
     "summarySource": "extractive",
     "clusterId": "37edaffca30791a1",
     "lang": "en",
@@ -4642,9 +4586,7 @@
     "author": "Michelle Pathe",
     "publishedAt": "2026-11-02T23:09:12+00:00",
     "fetchedAt": "2026-11-03T00:15:36+00:00",
-    "topics": [
-      "network-observability"
-    ],
+    "topics": [],
     "tags": [],
     "categories": [
       "tutorial"
@@ -4652,7 +4594,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "When the security cameras on one network weren’t syncing properly, the ntp logs were where one practitioner went looking. It’s the only time they’ve opened those logs, and they didn’t find much that helped, though they’re sure something useful must be in there. Another practitioner skips the ntp logs entirely, while admitting there’s probably some […]",
+    "summary": "Zeek Data Beyond Threat Detection",
     "summarySource": "extractive",
     "clusterId": "3a7b5e90d08a0204",
     "lang": "en",
@@ -5150,7 +5092,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Extreme Networks has announced a new AI agent to manage Extreme switches and APs. Called Agent One Operator, this AI agent that can take autonomous action such as running checks for new vulnerabilities, finding APs that drop clients, running firmware compliance audits, and other jobs. Nabil Bukhari, President AI Platforms and EVP, CTO, announced Agent ONE ...",
+    "summary": "Extreme Networks Adds Autonomous AI with Agent ONE Operator",
     "summarySource": "extractive",
     "clusterId": "98489b2d7f8d27b5",
     "lang": "en",
@@ -6031,15 +5973,16 @@
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE94U2RXZHd4S0o1Q1duODN0RXpDWVJCdEV4czYtSXA0OHdkYkZCZkc4OVpjVHNsWHkxbHlCUE5BeWREZVRJRFdTd0hFR1lnNF9XZVZjdW4tMVhZeVl5a0N4Z0xaTlhERUNFOU9fSm1B0gFzQVVfeXFMTjc0elRLdlNlUU5fT2lndzVJVFItSHZ5QURWcE1UbXc5dTVsMHR0S2ZyR3VOMTZ5N0o5M1lQdVlUa3dRZGpmTXRSeWdQdkY0NzdDSkE1R2dlLWt0NTlObkx3bHprN0JEYkVrNVhkeHQ3R3FIWQ?oc=5",
     "canonicalUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE94U2RXZHd4S0o1Q1duODN0RXpDWVJCdEV4czYtSXA0OHdkYkZCZkc4OVpjVHNsWHkxbHlCUE5BeWREZVRJRFdTd0hFR1lnNF9XZVZjdW4tMVhZeVl5a0N4Z0xaTlhERUNFOU9fSm1B0gFzQVVfeXFMTjc0elRLdlNlUU5fT2lndzVJVFItSHZ5QURWcE1UbXc5dTVsMHR0S2ZyR3VOMTZ5N0o5M1lQdVlUa3dRZGpmTXRSeWdQdkY0NzdDSkE1R2dlLWt0NTlObkx3bHprN0JEYkVrNVhkeHQ3R3FIWQ?oc=5",
     "source": {
-      "id": "gnews-splunk-es-soar",
+      "id": "gnews-splunk-platform",
       "name": "CyberSecurityNews",
-      "homepage": "https://news.google.com/search?q=Splunk%20Enterprise%20Security"
+      "homepage": "https://www.splunk.com/en_us/blog/platform"
     },
     "author": null,
     "publishedAt": "2026-10-23T07:00:00+00:00",
     "fetchedAt": "2026-10-24T20:02:28+00:00",
     "topics": [
-      "splunk"
+      "splunk",
+      "cisco-data-fabric"
     ],
     "tags": [],
     "categories": [
@@ -6068,9 +6011,7 @@
     "author": "Tim Wojtulewicz",
     "publishedAt": "2026-10-22T19:09:22+00:00",
     "fetchedAt": "2026-10-22T21:03:04+00:00",
-    "topics": [
-      "network-observability"
-    ],
+    "topics": [],
     "tags": [],
     "categories": [
       "tutorial"
@@ -6078,7 +6019,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "In the brave new world of LLMs, open-source projects are facing a much larger in-flux of security findings. Zeek is no different, and while we have always prided ourselves on the amount of automated scanning we already do to find issues, we have had a large amount of new findings. We have been fortunate enough […]",
+    "summary": "Updates to the Zeek Security Patch Process",
     "summarySource": "extractive",
     "clusterId": "d55280cd8e1ce1bd",
     "lang": "en",
@@ -7889,9 +7830,7 @@
     "author": "Sujala Vasanthasena",
     "publishedAt": "2026-10-13T18:43:11+00:00",
     "fetchedAt": "2026-10-13T18:43:49+00:00",
-    "topics": [
-      "network-observability"
-    ],
+    "topics": [],
     "tags": [],
     "categories": [
       "tutorial"
@@ -7899,7 +7838,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "When I first started learning Zeek, I mainly thought of it as a network security monitoring framework: inspect traffic, extract useful information, generate logs, and detect suspicious activity. But while experimenting with Zeek scripting, I became interested in a different question: Can Zeek’s scripting and logging capabilities be used to monitor IoT-style telemetry, even when […]",
+    "summary": "Building a Biological Incubator Environmental Monitoring System with Zeek",
     "summarySource": "extractive",
     "clusterId": "be4755144ad0b608",
     "lang": "en",
@@ -9207,7 +9146,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "I Built an OpenTelemetry Logs Bridge. Encoding Was the Easy Part HackerNoon",
+    "summary": "I Built an OpenTelemetry Logs Bridge. Encoding Was the Easy Part - HackerNoon",
     "summarySource": "extractive",
     "clusterId": "8cc790e32cb9d7e2",
     "lang": "en",
@@ -9257,9 +9196,7 @@
     "author": "Michelle Pathe",
     "publishedAt": "2026-10-05T21:53:58+00:00",
     "fetchedAt": "2026-10-05T23:32:51+00:00",
-    "topics": [
-      "network-observability"
-    ],
+    "topics": [],
     "tags": [],
     "categories": [
       "security",
@@ -9268,7 +9205,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "One team won’t start building an alert until someone has written down what it is, why it matters to the organization, what to do when it fires and how to confirm it’s resolved. Another curates and tests its Zeek alerts first, decides whether each one goes to the SIEM or triggers an automated block, and […]",
+    "summary": "Which Zeek Alerts Do You Trust? Practitioners Say It Depends.",
     "summarySource": "extractive",
     "clusterId": "9204a71a032e97f4",
     "lang": "en",
@@ -11269,9 +11206,7 @@
     "author": "Johanna Amann",
     "publishedAt": "2026-09-28T17:29:59+00:00",
     "fetchedAt": "2026-09-28T22:49:45+00:00",
-    "topics": [
-      "network-observability"
-    ],
+    "topics": [],
     "tags": [],
     "categories": [
       "security"
@@ -11279,7 +11214,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Zeek’s JSON logs can get large quickly, especially if you’re ingesting them into a SIEM that charges by data volume. There are two ways to address this: filtering out uninteresting log lines, and renaming fields to reduce per-event size. Both take only a few lines of code.",
+    "summary": "Reducing Zeek JSON Log Size: Field Name Mapping and Log Filtering Hooks",
     "summarySource": "extractive",
     "clusterId": "86c494a4337d6326",
     "lang": "en",
@@ -12247,34 +12182,6 @@
     "attribution": "via Cisco Data Center Blog"
   },
   {
-    "id": "fa984377e78b0ed6",
-    "title": "Startup Radar: EVA Networks – Secure, Ephemeral, On Demand Connectivity",
-    "url": "https://packetpushers.net/blog/startup-radar-eva-networks-secure-ephemeral-on-demand-connectivity/",
-    "canonicalUrl": "https://packetpushers.net/blog/startup-radar-eva-networks-secure-ephemeral-on-demand-connectivity",
-    "source": {
-      "id": "packetpushers-blog",
-      "name": "Packet Pushers Blog",
-      "homepage": "https://packetpushers.net/blog"
-    },
-    "author": "Ethan Banks",
-    "publishedAt": "2026-09-21T13:00:34+00:00",
-    "fetchedAt": "2026-12-10T02:02:46+00:00",
-    "topics": [],
-    "tags": [],
-    "categories": [
-      "news"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "EVA Networks' big idea is ephemeral connectivity. Don’t stand up a permanent network connections. Instead, instantiate on-demand connectivity, tearing it down when communications are done.",
-    "summarySource": "extractive",
-    "clusterId": "fa984377e78b0ed6",
-    "lang": "en",
-    "license": null,
-    "attribution": "via Packet Pushers Blog"
-  },
-  {
     "id": "bf2ea8abc504ecbb",
     "title": "Python Workers are now generally available",
     "url": "https://blog.cloudflare.com/python-workers-ga/",
@@ -12497,9 +12404,7 @@
     "author": "Michelle Pathe",
     "publishedAt": "2026-09-18T17:09:07+00:00",
     "fetchedAt": "2026-09-18T20:14:16+00:00",
-    "topics": [
-      "network-observability"
-    ],
+    "topics": [],
     "tags": [],
     "categories": [
       "tutorial"
@@ -12507,7 +12412,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Last week, the Zeek community gathered at the David Brower Center in Berkeley, California for two days of talks, trainings, and conversations about all things Zeek. After an energetic workshop at CERN back in March, we were very excited to see people show up again to learn what others are doing with Zeek and to […]",
+    "summary": "Zeek Workshop Berkeley 2026 Recap",
     "summarySource": "extractive",
     "clusterId": "68d10aab6904ffdf",
     "lang": "en",
@@ -12535,7 +12440,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "What’s LumaTrack do? LumaTrack quantifies how much money an automation saves (or loses!) a company each time it’s run. Jonathon described it to me as a \"system of record for automation value.\"",
+    "summary": "Startup Radar: LumaTrack – Financial Metrics For Network Automation",
     "summarySource": "extractive",
     "clusterId": "0201b6363492bc64",
     "lang": "en",
@@ -12613,9 +12518,7 @@
     "author": "Christian Kreibich",
     "publishedAt": "2026-09-17T21:14:14+00:00",
     "fetchedAt": "2026-09-18T02:33:36+00:00",
-    "topics": [
-      "network-observability"
-    ],
+    "topics": [],
     "tags": [],
     "categories": [
       "product-release"
@@ -12623,7 +12526,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "We’re proud to announce the release of Zeek 9.0! This long-term support release builds on our work in 8.1 and 8.2, and provides important new ways to communicate events in the cluster, consume encapsulated traffic, and orchestrate cluster processes. It also features a range of protocol analyzer improvements and additions, including a new version of […]",
+    "summary": "Introducing Zeek 9",
     "summarySource": "extractive",
     "clusterId": "8f5289f4236e4aa3",
     "lang": "en",
@@ -12632,16 +12535,16 @@
   },
   {
     "id": "fd07fd73494de313",
-    "title": "5 Key Takeaways From Splunk .Conf26 - crn.com",
+    "title": "5 Key Takeaways From Splunk .Conf26 - CRN",
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1rMTRQUVlMM0RZbl9fY3lsUXFGV3prVHpaLVpZVWd6bGtwZmhtNE9VMk5YTjhIS1loTUFHRHo0UXR5aWxPbWFfN2FhRVBXeXMwV2xUSHgwWDh4SVBUTWxUcVZ5Wnc5dEprNVlEY2daQzVjRFNaZkpwbzdtT01Idw?oc=5",
     "canonicalUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1rMTRQUVlMM0RZbl9fY3lsUXFGV3prVHpaLVpZVWd6bGtwZmhtNE9VMk5YTjhIS1loTUFHRHo0UXR5aWxPbWFfN2FhRVBXeXMwV2xUSHgwWDh4SVBUTWxUcVZ5Wnc5dEprNVlEY2daQzVjRFNaZkpwbzdtT01Idw?oc=5",
     "source": {
-      "id": "gnews-cisco-data-fabric",
-      "name": "crn.com",
-      "homepage": "https://news.google.com/search?q=%22Cisco%20Data%20Fabric%22"
+      "id": "gnews-splunk-nordics",
+      "name": "CRN",
+      "homepage": "https://news.google.com/"
     },
     "author": null,
-    "publishedAt": "2026-09-17T17:26:23+00:00",
+    "publishedAt": "2026-09-17T07:00:00+00:00",
     "fetchedAt": "2026-09-22T16:02:29+00:00",
     "topics": [
       "splunk"
@@ -12651,14 +12554,15 @@
       "news"
     ],
     "audiences": [
-      "global"
+      "global",
+      "nordics"
     ],
-    "summary": "5 Key Takeaways From Splunk .Conf26 - crn.com",
+    "summary": "5 Key Takeaways From Splunk .Conf26 CRN",
     "summarySource": "extractive",
     "clusterId": "fd07fd73494de313",
     "lang": "en",
     "license": null,
-    "attribution": "via crn.com (Google News)"
+    "attribution": "via CRN (Google News)"
   },
   {
     "id": "a81f18643ec0c457",
@@ -13192,7 +13096,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Top 10 Best Kubernetes Security Tools in 2026 CyberSecurityNews",
+    "summary": "Top 10 Best Kubernetes Security Tools in 2026 - CyberSecurityNews",
     "summarySource": "extractive",
     "clusterId": "3a02f800a8aa60bf",
     "lang": "en",
@@ -13559,70 +13463,6 @@
     "lang": "en",
     "license": null,
     "attribution": "via Splunk (Google News)"
-  },
-  {
-    "id": "6750a45f3c3ffa90",
-    "title": "ntop and the EU Cyber Resilience Act",
-    "url": "https://www.ntop.org/ntop-and-the-eu-cyber-resilience-act/",
-    "canonicalUrl": "https://www.ntop.org/ntop-and-the-eu-cyber-resilience-act",
-    "source": {
-      "id": "ntop-blog",
-      "name": "ntop Blog",
-      "homepage": "https://www.ntop.org/blog"
-    },
-    "author": "admin",
-    "publishedAt": "2026-09-12T07:31:03+00:00",
-    "fetchedAt": "2026-09-12T09:52:55+00:00",
-    "topics": [
-      "network-observability"
-    ],
-    "tags": [
-      "ntopng"
-    ],
-    "categories": [
-      "tutorial"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "ntop and the EU Cyber Resilience Act",
-    "summarySource": "extractive",
-    "clusterId": "172f63a11ee54623",
-    "lang": "en",
-    "license": null,
-    "attribution": "via ntop Blog"
-  },
-  {
-    "id": "172f63a11ee54623",
-    "title": "ntop and the EU Cyber Resilience Act",
-    "url": "https://ntop.org/ntop-and-the-eu-cyber-resilience-act/",
-    "canonicalUrl": "https://ntop.org/ntop-and-the-eu-cyber-resilience-act",
-    "source": {
-      "id": "ntop-blog",
-      "name": "ntop Blog",
-      "homepage": "https://www.ntop.org/blog"
-    },
-    "author": "admin",
-    "publishedAt": "2026-09-12T07:31:03+00:00",
-    "fetchedAt": "2026-11-03T22:44:56+00:00",
-    "topics": [
-      "network-observability"
-    ],
-    "tags": [
-      "ntopng"
-    ],
-    "categories": [
-      "tutorial"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "ntop and the EU Cyber Resilience Act",
-    "summarySource": "extractive",
-    "clusterId": "172f63a11ee54623",
-    "lang": "en",
-    "license": null,
-    "attribution": "via ntop Blog"
   },
   {
     "id": "6ae37150f8034b95",
