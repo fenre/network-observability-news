@@ -1,5 +1,65 @@
 [
   {
+    "id": "0ac61fc5b77c406c",
+    "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+    "url": "https://blog.cloudflare.com/pq-your-domain/",
+    "canonicalUrl": "https://blog.cloudflare.com/pq-your-domain",
+    "source": {
+      "id": "cloudflare-blog",
+      "name": "Cloudflare Blog",
+      "homepage": "https://blog.cloudflare.com"
+    },
+    "author": "Steve Goldsmith",
+    "publishedAt": "2026-12-11T15:59:41+00:00",
+    "fetchedAt": "2026-12-12T09:01:25+00:00",
+    "topics": [
+      "network-observability"
+    ],
+    "tags": [],
+    "categories": [
+      "tutorial"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "Newly disclosed cryptographic weaknesses are driving an urgent migration to post-quantum cryptography, and browsers will start rejecting P-256 CA keys starting in March 2027. Here is how Cloudflare is protecting your domains today and steps you can take for better security.",
+    "summarySource": "extractive",
+    "clusterId": "0ac61fc5b77c406c",
+    "lang": "en",
+    "license": null,
+    "attribution": "via Cloudflare Blog"
+  },
+  {
+    "id": "e524b05c97aef177",
+    "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+    "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+    "canonicalUrl": "https://blog.cloudflare.com/open-sourcing-infire",
+    "source": {
+      "id": "cloudflare-blog",
+      "name": "Cloudflare Blog",
+      "homepage": "https://blog.cloudflare.com"
+    },
+    "author": "Sven Sauleau",
+    "publishedAt": "2026-12-11T14:00:00+00:00",
+    "fetchedAt": "2026-12-12T09:01:25+00:00",
+    "topics": [
+      "network-observability"
+    ],
+    "tags": [],
+    "categories": [
+      "tutorial"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7 Code. Now, we’re open-sourcing it as a reference implementation and sharing what we learned.",
+    "summarySource": "extractive",
+    "clusterId": "e524b05c97aef177",
+    "lang": "en",
+    "license": null,
+    "attribution": "via Cloudflare Blog"
+  },
+  {
     "id": "49ee4bdd34c704c9",
     "title": "What we learned from scaling Git to 40 million repos in 3 months",
     "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
@@ -320,7 +380,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Guest Post: South Korea is testing post-quantum cryptography on live infrastructure, offering valuable lessons for network operators across the Asia Pacific region. For QUIC deployments, larger post-quantum handshakes could expose problems with load balancers, firewalls, and HTTP/3 that operators should start testing now.",
+    "summary": "What South Korea’s PQC pilots could teach Asia Pacific operators about QUIC",
     "summarySource": "extractive",
     "clusterId": "33760d494624d5c6",
     "lang": "en",
@@ -353,7 +413,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Capability reference for Splunk Enterprise Security Splunk",
+    "summary": "Capability reference for Splunk Enterprise Security - Splunk",
     "summarySource": "extractive",
     "clusterId": "1009f7a641c46042",
     "lang": "en",
@@ -874,7 +934,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Guest Post: SPF and DKIM can both pass while DMARC fails because authentication alone is not enough. Here's how to troubleshoot the failure.",
+    "summary": "Why SPF or DKIM can pass while DMARC fails",
     "summarySource": "extractive",
     "clusterId": "fc43b0be7681aed6",
     "lang": "en",
@@ -1833,7 +1893,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "The 2027 APNIC Activity Plan is now available.",
+    "summary": "2027 Activity Plan published",
     "summarySource": "extractive",
     "clusterId": "e4e54bb494f75e94",
     "lang": "en",
@@ -1954,7 +2014,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Small AI inference deployments do not necessarily need the expensive network architecture of a large training cluster. When a model fits within each GPU server, existing data centre networks can often handle the workload with careful attention to uplinks, reverse proxies, model transfers, and QoS.",
+    "summary": "The model inside the server: Network design for inference on a few GPU nodes",
     "summarySource": "extractive",
     "clusterId": "b2444db8cb00572f",
     "lang": "en",
@@ -2013,7 +2073,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Into the Unknown of the Linux Network Stack (Sponsored)",
+    "summary": "By Adam Kułagowski, Principal Network Engineer, CodiLime Sponsored by CodiLime as part of their sponsorship of AutoCon6 Most of us probably remember when DevOps was introduced and two silos that had worked separately until then, development and operations, were asked to work closely together. What was a shiny new thing back then is a commodity now. ... Read more »",
     "summarySource": "extractive",
     "clusterId": "a825cf15a3a214a7",
     "lang": "en",
@@ -2069,7 +2129,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Guest Post: Installation is only the beginning of a successful solar PV project. Careful commissioning, ongoing monitoring, and learning how your system behaves are essential to achieving long-term reliability and resilience.",
+    "summary": "Solar PV for Internet resilience (Part 3): Installing and operating your system",
     "summarySource": "extractive",
     "clusterId": "667fc3472e291a81",
     "lang": "en",
@@ -2312,7 +2372,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "A vulnerability does not have to exist in BGP, DNS, or another application to put those services at risk. Vulnerabilities in the underlying network stack remind operators that dependencies they rarely think about can become part of their attack surface.",
+    "summary": "The supply chain risk beneath our network services: Maybe it’s us",
     "summarySource": "extractive",
     "clusterId": "eadfc0c446c85b24",
     "lang": "en",
@@ -2832,7 +2892,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "NetBox Labs Adds New Datacenter Design, Network Analytics and Visualization Capabilities to Infrastructure Intelligence Platform (Sponsored)",
+    "summary": "By Kris Beevers, Founder and CEO, NetBox Labs Sponsored by NetBox Labs as part of their sponsorship of AutoCon6 Networks have never been simple, but the last few years have pushed complexity to a new level. Hybrid and multi-cloud architectures, AI workloads that strain power and cooling, edge deployments, and constant change have turned the ... Read more »",
     "summarySource": "extractive",
     "clusterId": "46bc0d05ccc23240",
     "lang": "en",
@@ -2852,9 +2912,7 @@
     "author": "Christiaan Smits",
     "publishedAt": "2026-11-17T20:24:27+00:00",
     "fetchedAt": "2026-11-18T00:19:23+00:00",
-    "topics": [
-      "network-observability"
-    ],
+    "topics": [],
     "tags": [],
     "categories": [
       "tutorial"
@@ -2862,7 +2920,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Quad9's forced withdrawal from France highlights the dangers of mandating DNS-level blocking. We explore why forcing public resolvers to act as content filters is technically flawed and threatens the open Internet.",
+    "summary": "Quad9’s withdrawal from France: A canary in the coal mine",
     "summarySource": "extractive",
     "clusterId": "340c2ff0827fd3fe",
     "lang": "en",
@@ -3170,7 +3228,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Bringing AI Agents Into the Network Automation You Already Trust (Sponsored)",
+    "summary": "By Chris Wade | Co-Founder & CTO of Itential Sponsored by Itential as part of their sponsorship of AutoCon6 You’ve written the scripts. You have playbooks that work. You know which checks matter before a change and which warnings mean someone needs to stop and investigate.",
     "summarySource": "extractive",
     "clusterId": "61060e15c0a2c6e9",
     "lang": "en",
@@ -3314,9 +3372,7 @@
     "author": "Luís Duarte",
     "publishedAt": "2026-11-13T20:20:21+00:00",
     "fetchedAt": "2026-11-13T23:05:59+00:00",
-    "topics": [
-      "network-observability"
-    ],
+    "topics": [],
     "tags": [],
     "categories": [
       "tutorial"
@@ -3324,7 +3380,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Kitesurf, our experimental browser engine for AI agents, is now open source. Inspect the code, run it locally, or deploy your own instance on Cloudflare Workers.",
+    "summary": "Kitesurf is now open source",
     "summarySource": "extractive",
     "clusterId": "09e5e80125ce2409",
     "lang": "en",
@@ -3624,7 +3680,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Guest Post: SIDN Labs shares insight into traffic to the authoritative .nl nameservers.",
+    "summary": "SIDN publishes RSSAC002 traffic metrics for .nl",
     "summarySource": "extractive",
     "clusterId": "0372e4d6836a13e9",
     "lang": "en",
@@ -3685,7 +3741,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Unimus To Add Native MCP Support – AutoCon 6 Briefing",
+    "summary": "Unimus, a network configuration management platform, is adding native MCP support in an upcoming release. I was briefed by Unimus ahead of the AutoCon 6 conference. Here’s what I learned.",
     "summarySource": "extractive",
     "clusterId": "183646b2de0c82c3",
     "lang": "en",
@@ -5092,7 +5148,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Extreme Networks Adds Autonomous AI with Agent ONE Operator",
+    "summary": "Extreme Networks has announced a new AI agent to manage Extreme switches and APs. Called Agent One Operator, this AI agent that can take autonomous action such as running checks for new vulnerabilities, finding APs that drop clients, running firmware compliance audits, and other jobs. Nabil Bukhari, President AI Platforms and EVP, CTO, announced Agent ONE ...",
     "summarySource": "extractive",
     "clusterId": "98489b2d7f8d27b5",
     "lang": "en",
@@ -6585,7 +6641,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Cilium 1.20 Expands Gateway API and Opens eBPF Datapath for Kubernetes infoq.com",
+    "summary": "Cilium 1.20 Expands Gateway API and Opens eBPF Datapath for Kubernetes - infoq.com",
     "summarySource": "extractive",
     "clusterId": "627fdae9bca0196f",
     "lang": "en",
@@ -6679,7 +6735,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Introducing the Gigamon Network Observability App: Network-Derived Metadata Built on Cribl’s AI Platform for Telemetry Security Boulevard",
+    "summary": "Introducing the Gigamon Network Observability App: Network-Derived Metadata Built on Cribl’s AI Platform for Telemetry - Security Boulevard",
     "summarySource": "extractive",
     "clusterId": "96733258649e042a",
     "lang": "en",
@@ -9176,7 +9232,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Nevion Announces Providius NVRT Integration with eMerge Switches for Expanded Broadcast Network Observability - Sony UK",
+    "summary": "Nevion Announces Providius NVRT Integration with eMerge Switches for Expanded Broadcast Network Observability Sony UK",
     "summarySource": "extractive",
     "clusterId": "429a9b46a61841a3",
     "lang": "en",
@@ -9199,7 +9255,6 @@
     "topics": [],
     "tags": [],
     "categories": [
-      "security",
       "tutorial"
     ],
     "audiences": [
@@ -11209,7 +11264,7 @@
     "topics": [],
     "tags": [],
     "categories": [
-      "security"
+      "tutorial"
     ],
     "audiences": [
       "global"
@@ -12182,6 +12237,34 @@
     "attribution": "via Cisco Data Center Blog"
   },
   {
+    "id": "fa984377e78b0ed6",
+    "title": "Startup Radar: EVA Networks – Secure, Ephemeral, On Demand Connectivity",
+    "url": "https://packetpushers.net/blog/startup-radar-eva-networks-secure-ephemeral-on-demand-connectivity/",
+    "canonicalUrl": "https://packetpushers.net/blog/startup-radar-eva-networks-secure-ephemeral-on-demand-connectivity",
+    "source": {
+      "id": "packetpushers-blog",
+      "name": "Packet Pushers Blog",
+      "homepage": "https://packetpushers.net/blog"
+    },
+    "author": "Ethan Banks",
+    "publishedAt": "2026-09-21T13:00:34+00:00",
+    "fetchedAt": "2026-12-12T09:01:25+00:00",
+    "topics": [],
+    "tags": [],
+    "categories": [
+      "news"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "EVA Networks' big idea is ephemeral connectivity. Don’t stand up a permanent network connections. Instead, instantiate on-demand connectivity, tearing it down when communications are done.",
+    "summarySource": "extractive",
+    "clusterId": "fa984377e78b0ed6",
+    "lang": "en",
+    "license": null,
+    "attribution": "via Packet Pushers Blog"
+  },
+  {
     "id": "bf2ea8abc504ecbb",
     "title": "Python Workers are now generally available",
     "url": "https://blog.cloudflare.com/python-workers-ga/",
@@ -12440,7 +12523,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Startup Radar: LumaTrack – Financial Metrics For Network Automation",
+    "summary": "What’s LumaTrack do? LumaTrack quantifies how much money an automation saves (or loses!) a company each time it’s run. Jonathon described it to me as a \"system of record for automation value.\"",
     "summarySource": "extractive",
     "clusterId": "0201b6363492bc64",
     "lang": "en",
@@ -12521,7 +12604,7 @@
     "topics": [],
     "tags": [],
     "categories": [
-      "product-release"
+      "tutorial"
     ],
     "audiences": [
       "global"
