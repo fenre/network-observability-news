@@ -574,7 +574,7 @@
     "topics": [],
     "tags": [],
     "categories": [
-      "research"
+      "tutorial"
     ],
     "audiences": [
       "global"
@@ -662,8 +662,7 @@
       "enterprise-security"
     ],
     "categories": [
-      "product-release",
-      "security"
+      "tutorial"
     ],
     "audiences": [
       "global"
@@ -1308,8 +1307,7 @@
     "topics": [],
     "tags": [],
     "categories": [
-      "security",
-      "outage"
+      "security"
     ],
     "audiences": [
       "global"
@@ -1902,7 +1900,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "By Adam Kułagowski, Principal Network Engineer, CodiLime Sponsored by CodiLime as part of their sponsorship of AutoCon6 Most of us probably remember when DevOps was introduced and two silos that had worked separately until then, development and operations, were asked to work closely together. What was a shiny new thing back then is a commodity now. ... Read more »",
+    "summary": "Into the Unknown of the Linux Network Stack (Sponsored)",
     "summarySource": "extractive",
     "clusterId": "a825cf15a3a214a7",
     "lang": "en",
@@ -2660,7 +2658,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "By Kris Beevers, Founder and CEO, NetBox Labs Sponsored by NetBox Labs as part of their sponsorship of AutoCon6 Networks have never been simple, but the last few years have pushed complexity to a new level. Hybrid and multi-cloud architectures, AI workloads that strain power and cooling, edge deployments, and constant change have turned the ... Read more »",
+    "summary": "NetBox Labs Adds New Datacenter Design, Network Analytics and Visualization Capabilities to Infrastructure Intelligence Platform (Sponsored)",
     "summarySource": "extractive",
     "clusterId": "46bc0d05ccc23240",
     "lang": "en",
@@ -2988,7 +2986,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "By Chris Wade | Co-Founder & CTO of Itential Sponsored by Itential as part of their sponsorship of AutoCon6 You’ve written the scripts. You have playbooks that work. You know which checks matter before a change and which warnings mean someone needs to stop and investigate.",
+    "summary": "Bringing AI Agents Into the Network Automation You Already Trust (Sponsored)",
     "summarySource": "extractive",
     "clusterId": "61060e15c0a2c6e9",
     "lang": "en",
@@ -3490,7 +3488,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Unimus, a network configuration management platform, is adding native MCP support in an upcoming release. I was briefed by Unimus ahead of the AutoCon 6 conference. Here’s what I learned.",
+    "summary": "Unimus To Add Native MCP Support – AutoCon 6 Briefing",
     "summarySource": "extractive",
     "clusterId": "183646b2de0c82c3",
     "lang": "en",
@@ -4889,7 +4887,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Extreme Networks has announced a new AI agent to manage Extreme switches and APs. Called Agent One Operator, this AI agent that can take autonomous action such as running checks for new vulnerabilities, finding APs that drop clients, running firmware compliance audits, and other jobs. Nabil Bukhari, President AI Platforms and EVP, CTO, announced Agent ONE ...",
+    "summary": "Extreme Networks Adds Autonomous AI with Agent ONE Operator",
     "summarySource": "extractive",
     "clusterId": "98489b2d7f8d27b5",
     "lang": "en",
@@ -6508,7 +6506,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Deploy and upgrade Splunk Enterprise Security Splunk",
+    "summary": "Deploy and upgrade Splunk Enterprise Security - Splunk",
     "summarySource": "extractive",
     "clusterId": "7e4a3a46646c71e1",
     "lang": "en",
@@ -8059,8 +8057,7 @@
     "publishedAt": "2026-10-09T07:00:00+00:00",
     "fetchedAt": "2026-11-26T01:23:42+00:00",
     "topics": [
-      "splunk",
-      "cisco-data-fabric"
+      "splunk"
     ],
     "tags": [],
     "categories": [
@@ -8069,7 +8066,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "22 Splunk Enterprise Flaws Now Fixed with Updates The Cyber Express",
+    "summary": "22 Splunk Enterprise Flaws Now Fixed with Updates - The Cyber Express",
     "summarySource": "extractive",
     "clusterId": "1a80c1b67f5c3ce6",
     "lang": "en",
@@ -9109,7 +9106,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "IBM SevOne - Enterprise network performance monitoring yespress.io",
+    "summary": "IBM SevOne - Enterprise network performance monitoring - yespress.io",
     "summarySource": "extractive",
     "clusterId": "c33fe6b60659d2d6",
     "lang": "en",
@@ -11972,34 +11969,6 @@
     "attribution": "via Cisco Data Center Blog"
   },
   {
-    "id": "fa984377e78b0ed6",
-    "title": "Startup Radar: EVA Networks – Secure, Ephemeral, On Demand Connectivity",
-    "url": "https://packetpushers.net/blog/startup-radar-eva-networks-secure-ephemeral-on-demand-connectivity/",
-    "canonicalUrl": "https://packetpushers.net/blog/startup-radar-eva-networks-secure-ephemeral-on-demand-connectivity",
-    "source": {
-      "id": "packetpushers-blog",
-      "name": "Packet Pushers Blog",
-      "homepage": "https://packetpushers.net/blog"
-    },
-    "author": "Ethan Banks",
-    "publishedAt": "2026-09-21T13:00:34+00:00",
-    "fetchedAt": "2026-12-12T09:01:25+00:00",
-    "topics": [],
-    "tags": [],
-    "categories": [
-      "news"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "EVA Networks' big idea is ephemeral connectivity. Don’t stand up a permanent network connections. Instead, instantiate on-demand connectivity, tearing it down when communications are done.",
-    "summarySource": "extractive",
-    "clusterId": "fa984377e78b0ed6",
-    "lang": "en",
-    "license": null,
-    "attribution": "via Packet Pushers Blog"
-  },
-  {
     "id": "bf2ea8abc504ecbb",
     "title": "Python Workers are now generally available",
     "url": "https://blog.cloudflare.com/python-workers-ga/",
@@ -12258,7 +12227,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "What’s LumaTrack do? LumaTrack quantifies how much money an automation saves (or loses!) a company each time it’s run. Jonathon described it to me as a \"system of record for automation value.\"",
+    "summary": "Startup Radar: LumaTrack – Financial Metrics For Network Automation",
     "summarySource": "extractive",
     "clusterId": "0201b6363492bc64",
     "lang": "en",
@@ -12978,309 +12947,6 @@
     "lang": "en",
     "license": null,
     "attribution": "via splunk.com (Google News)"
-  },
-  {
-    "id": "356cbaf4601fdcfd",
-    "title": "Closing the Resilience Gap with Native Splunk in Cisco Nexus One",
-    "url": "https://blogs.cisco.com/datacenter/closing-the-resilience-gap-with-native-splunk-in-cisco-nexus-one/",
-    "canonicalUrl": "https://blogs.cisco.com/datacenter/closing-the-resilience-gap-with-native-splunk-in-cisco-nexus-one",
-    "source": {
-      "id": "cisco-datacenter-blog",
-      "name": "Cisco Data Center Blog",
-      "homepage": "https://blogs.cisco.com/datacenter"
-    },
-    "author": "Murali Gandluru",
-    "publishedAt": "2026-09-14T19:55:29+00:00",
-    "fetchedAt": "2026-09-14T21:15:08+00:00",
-    "topics": [
-      "splunk",
-      "cisco-data-fabric"
-    ],
-    "tags": [
-      "nexus-dashboard"
-    ],
-    "categories": [
-      "tutorial"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "Closing the Resilience Gap with Native Splunk in Cisco Nexus One",
-    "summarySource": "extractive",
-    "clusterId": "356cbaf4601fdcfd",
-    "lang": "en",
-    "license": null,
-    "attribution": "via Cisco Data Center Blog"
-  },
-  {
-    "id": "820ad99be137e547",
-    "title": "The Honest Migration Playbook – IPsec Series, Part 11",
-    "url": "https://blogs.cisco.com/developer/the-honest-migration-playbook-ipsec-series-part-11/",
-    "canonicalUrl": "https://blogs.cisco.com/developer/the-honest-migration-playbook-ipsec-series-part-11",
-    "source": {
-      "id": "cisco-developer-blog",
-      "name": "Cisco Developer Blog",
-      "homepage": "https://blogs.cisco.com/developer"
-    },
-    "author": "Julio Gomez",
-    "publishedAt": "2026-09-14T19:41:59+00:00",
-    "fetchedAt": "2026-09-14T21:15:08+00:00",
-    "topics": [],
-    "tags": [],
-    "categories": [
-      "tutorial"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "The Honest Migration Playbook – IPsec Series, Part 11",
-    "summarySource": "extractive",
-    "clusterId": "506a242a079db411",
-    "lang": "en",
-    "license": null,
-    "attribution": "via Cisco Developer Blog"
-  },
-  {
-    "id": "506a242a079db411",
-    "title": "The Honest Migration Playbook – IPsec Series, Part 11",
-    "url": "https://blogs.cisco.com/cisco-devnet/the-honest-migration-playbook-ipsec-series-part-11/",
-    "canonicalUrl": "https://blogs.cisco.com/cisco-devnet/the-honest-migration-playbook-ipsec-series-part-11",
-    "source": {
-      "id": "cisco-developer-blog",
-      "name": "Cisco Developer Blog",
-      "homepage": "https://blogs.cisco.com/developer"
-    },
-    "author": "Julio Gomez",
-    "publishedAt": "2026-09-14T19:41:59+00:00",
-    "fetchedAt": "2026-10-20T21:05:16+00:00",
-    "topics": [],
-    "tags": [],
-    "categories": [
-      "tutorial"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "The Honest Migration Playbook – IPsec Series, Part 11",
-    "summarySource": "extractive",
-    "clusterId": "506a242a079db411",
-    "lang": "en",
-    "license": null,
-    "attribution": "via Cisco Developer Blog"
-  },
-  {
-    "id": "76952cdbf8e6dcad",
-    "title": "7Sigma Announces Official Launch of NOC360 Network Monitoring, a Groundbreaking New Intelligence Product Built for ISPs - FinancialContent",
-    "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOYkxPR1lGcklZUlI3ZWg0T1BNY2lPb291NHlsVVlldkFNaEZsaXJkQ3dJMGlZeENHeDNoeEQzQTl2emRXSXNVSExqbzVuVVp1NzQ5NUwwQmRWUmp6dVVTTEhOV0Rfa3RzWFRwNHhzUUVKaVpLSk5JRHd3NVZyLTR4R2R5MFJETlZCa0pKUEVqbXctUFlLTkpFYzM1WnVIZVh3WjV1X2h1eDgxWjVnTVJSX1FmNUlXaFhEN1NZVm9JbTFjQk1rYmowUG9IOW5SQ09XX0ZJWGlfZk5tZkJhcnJmU3JYZTE2QjZGN1M0TnhIbE1jOW1MSzNiT0Vfc1VwNm9acC1vUmZ2dTNyRW8?oc=5",
-    "canonicalUrl": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOYkxPR1lGcklZUlI3ZWg0T1BNY2lPb291NHlsVVlldkFNaEZsaXJkQ3dJMGlZeENHeDNoeEQzQTl2emRXSXNVSExqbzVuVVp1NzQ5NUwwQmRWUmp6dVVTTEhOV0Rfa3RzWFRwNHhzUUVKaVpLSk5JRHd3NVZyLTR4R2R5MFJETlZCa0pKUEVqbXctUFlLTkpFYzM1WnVIZVh3WjV1X2h1eDgxWjVnTVJSX1FmNUlXaFhEN1NZVm9JbTFjQk1rYmowUG9IOW5SQ09XX0ZJWGlfZk5tZkJhcnJmU3JYZTE2QjZGN1M0TnhIbE1jOW1MSzNiT0Vfc1VwNm9acC1vUmZ2dTNyRW8?oc=5",
-    "source": {
-      "id": "gnews-opentelemetry-network",
-      "name": "FinancialContent",
-      "homepage": "https://news.google.com/search?q=OpenTelemetry%20network"
-    },
-    "author": null,
-    "publishedAt": "2026-09-14T18:45:00+00:00",
-    "fetchedAt": "2026-10-07T03:38:11+00:00",
-    "topics": [
-      "network-observability"
-    ],
-    "tags": [],
-    "categories": [
-      "product-release"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "7Sigma Announces Official Launch of NOC360 Network Monitoring, a Groundbreaking New Intelligence Product Built for ISPs - FinancialContent",
-    "summarySource": "extractive",
-    "clusterId": "76952cdbf8e6dcad",
-    "lang": "en",
-    "license": null,
-    "attribution": "via FinancialContent (Google News)"
-  },
-  {
-    "id": "6174aa94bfc6454c",
-    "title": "Inside the LLM Call: GenAI Observability with OpenTelemetry",
-    "url": "https://opentelemetry.io/blog/2026/genai-observability/",
-    "canonicalUrl": "https://opentelemetry.io/blog/2026/genai-observability",
-    "source": {
-      "id": "opentelemetry-blog",
-      "name": "OpenTelemetry Blog",
-      "homepage": "https://opentelemetry.io/blog"
-    },
-    "author": null,
-    "publishedAt": "2026-09-14T16:56:42+00:00",
-    "fetchedAt": "2026-09-07T11:13:36+00:00",
-    "topics": [
-      "network-observability"
-    ],
-    "tags": [
-      "opentelemetry"
-    ],
-    "categories": [
-      "tutorial"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "Inside the LLM Call: GenAI Observability with OpenTelemetry",
-    "summarySource": "extractive",
-    "clusterId": "6174aa94bfc6454c",
-    "lang": "en",
-    "license": null,
-    "attribution": "via OpenTelemetry Blog"
-  },
-  {
-    "id": "aba3ea3ef53c9f4c",
-    "title": "Cento 2.6: ClickHouse Support, Enhanced Tunnel Visibility, PQC, and more",
-    "url": "https://ntop.org/cento-2-6-clickhouse-support-enhanced-tunnel-visibility-pqc-and-more/",
-    "canonicalUrl": "https://ntop.org/cento-2-6-clickhouse-support-enhanced-tunnel-visibility-pqc-and-more",
-    "source": {
-      "id": "ntop-blog",
-      "name": "ntop Blog",
-      "homepage": "https://www.ntop.org/blog"
-    },
-    "author": "admin",
-    "publishedAt": "2026-09-14T16:41:05+00:00",
-    "fetchedAt": "2026-11-03T22:44:56+00:00",
-    "topics": [],
-    "tags": [
-      "ntopng"
-    ],
-    "categories": [
-      "tutorial"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "Cento 2.6: ClickHouse Support, Enhanced Tunnel Visibility, PQC, and more",
-    "summarySource": "extractive",
-    "clusterId": "48647b4d1a85533a",
-    "lang": "en",
-    "license": null,
-    "attribution": "via ntop Blog"
-  },
-  {
-    "id": "48647b4d1a85533a",
-    "title": "Cento 2.6: ClickHouse Support, Enhanced Tunnel Visibility, PQC, and more",
-    "url": "https://www.ntop.org/cento-2-6-clickhouse-support-enhanced-tunnel-visibility-pqc-and-more/",
-    "canonicalUrl": "https://www.ntop.org/cento-2-6-clickhouse-support-enhanced-tunnel-visibility-pqc-and-more",
-    "source": {
-      "id": "ntop-blog",
-      "name": "ntop Blog",
-      "homepage": "https://www.ntop.org/blog"
-    },
-    "author": "admin",
-    "publishedAt": "2026-09-14T16:41:05+00:00",
-    "fetchedAt": "2026-09-14T17:21:22+00:00",
-    "topics": [],
-    "tags": [
-      "ntopng"
-    ],
-    "categories": [
-      "tutorial"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "Cento 2.6: ClickHouse Support, Enhanced Tunnel Visibility, PQC, and more",
-    "summarySource": "extractive",
-    "clusterId": "48647b4d1a85533a",
-    "lang": "en",
-    "license": null,
-    "attribution": "via ntop Blog"
-  },
-  {
-    "id": "c039533fe1f321cf",
-    "title": "Cisco's New Splunk AI Package Targets Computing Inside the Customer's Walls - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbHVWMFhlellYUGtSanRYRXVYYUNEeFVRWjdnaE9UQ1VrZEFYQ1dGNllRSHVCY09nWERHUU9iZDJNdkNZZWFYeTBmZ2ttckw0bm5lcE5MUlJHZXYyZHRmWXYxSEU5QjVpTUQ3LVpuc25jNmV2VVRUNGFYNHVqdHp1OXdPMHpmckJ3TW1EM0dzZE9IZmt5NkJmenAzeUY?oc=5",
-    "canonicalUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbHVWMFhlellYUGtSanRYRXVYYUNEeFVRWjdnaE9UQ1VrZEFYQ1dGNllRSHVCY09nWERHUU9iZDJNdkNZZWFYeTBmZ2ttckw0bm5lcE5MUlJHZXYyZHRmWXYxSEU5QjVpTUQ3LVpuc25jNmV2VVRUNGFYNHVqdHp1OXdPMHpmckJ3TW1EM0dzZE9IZmt5NkJmenAzeUY?oc=5",
-    "source": {
-      "id": "gnews-splunk-nordics",
-      "name": "Yahoo Finance",
-      "homepage": "https://news.google.com/"
-    },
-    "author": null,
-    "publishedAt": "2026-09-14T07:00:00+00:00",
-    "fetchedAt": "2026-10-03T03:11:56+00:00",
-    "topics": [
-      "splunk"
-    ],
-    "tags": [],
-    "categories": [
-      "news"
-    ],
-    "audiences": [
-      "global",
-      "nordics"
-    ],
-    "summary": "Cisco's New Splunk AI Package Targets Computing Inside the Customer's Walls - Yahoo Finance",
-    "summarySource": "extractive",
-    "clusterId": "c039533fe1f321cf",
-    "lang": "en",
-    "license": null,
-    "attribution": "via Yahoo Finance (Google News)"
-  },
-  {
-    "id": "39251aaddc1df4bb",
-    "title": "Announcing the Network Intelligence App and New Network Visibility in Splunk Synthetic Monitoring - Splunk",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTUZlQVBFZUNHOUZvRy1hc1N1QlFjaTlRbnJwUGRKcGlyci1ReFR6OGMxMjRUWlByUk1VeF83aU9BZTA3eW8tejlaeURwY0RmSlJfMnVlWDRIR2ZLcjlfN0dhZDNfcVJSZGpsU21QdDdZM3FHWWFzb0hWeHY1bTh4all5X0gtNlNDeUhJMTNiYUR6M21ndnRvR2F2SkIwU0pjN0tIREllcXNlanBXMjIycXJrM1gxQlFMRXNxbG1raUswMWw2Tm5GZUhBdw?oc=5",
-    "canonicalUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTUZlQVBFZUNHOUZvRy1hc1N1QlFjaTlRbnJwUGRKcGlyci1ReFR6OGMxMjRUWlByUk1VeF83aU9BZTA3eW8tejlaeURwY0RmSlJfMnVlWDRIR2ZLcjlfN0dhZDNfcVJSZGpsU21QdDdZM3FHWWFzb0hWeHY1bTh4all5X0gtNlNDeUhJMTNiYUR6M21ndnRvR2F2SkIwU0pjN0tIREllcXNlanBXMjIycXJrM1gxQlFMRXNxbG1raUswMWw2Tm5GZUhBdw?oc=5",
-    "source": {
-      "id": "gnews-splunk-blog",
-      "name": "Splunk",
-      "homepage": "https://www.splunk.com/en_us/blog"
-    },
-    "author": null,
-    "publishedAt": "2026-09-14T07:00:00+00:00",
-    "fetchedAt": "2026-09-25T02:49:41+00:00",
-    "topics": [
-      "splunk",
-      "network-observability"
-    ],
-    "tags": [],
-    "categories": [
-      "product-release"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "Announcing the Network Intelligence App and New Network Visibility in Splunk Synthetic Monitoring - Splunk",
-    "summarySource": "extractive",
-    "clusterId": "39251aaddc1df4bb",
-    "lang": "en",
-    "license": null,
-    "attribution": "via Splunk (Google News)"
-  },
-  {
-    "id": "1ca194d8ee17f8e3",
-    "title": "Splunk Cloud Platform Service Details | Splunk Cloud Platform (last updated 2026-09-14T19:15:57.121Z) - Splunk",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZ2pjWmNJc2VydXItbl9QUTk2RzluMF94ZXgwT3pqcmZkZkZwZ0hjSWRwNm00eHhUZ2xGZFJBQnVuNG5DRmFmakpldy1ldFpZdV9VSFJ5dEtfdm0wRktrNjZJNTM5WEpiZDB3eVRZaWd2a29WRnBhSFJrOGNNUGFwVENB?oc=5",
-    "canonicalUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZ2pjWmNJc2VydXItbl9QUTk2RzluMF94ZXgwT3pqcmZkZkZwZ0hjSWRwNm00eHhUZ2xGZFJBQnVuNG5DRmFmakpldy1ldFpZdV9VSFJ5dEtfdm0wRktrNjZJNTM5WEpiZDB3eVRZaWd2a29WRnBhSFJrOGNNUGFwVENB?oc=5",
-    "source": {
-      "id": "gnews-splunk-blog",
-      "name": "Splunk",
-      "homepage": "https://www.splunk.com/en_us/blog"
-    },
-    "author": null,
-    "publishedAt": "2026-09-14T07:00:00+00:00",
-    "fetchedAt": "2026-10-22T10:56:18+00:00",
-    "topics": [
-      "splunk"
-    ],
-    "tags": [],
-    "categories": [
-      "product-release"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "Splunk Cloud Platform Service Details | Splunk Cloud Platform (last updated 2026-09-14T19:15:57.121Z) - Splunk",
-    "summarySource": "extractive",
-    "clusterId": "1ca194d8ee17f8e3",
-    "lang": "en",
-    "license": null,
-    "attribution": "via Splunk (Google News)"
   },
   {
     "id": "6ae37150f8034b95",
