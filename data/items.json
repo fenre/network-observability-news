@@ -1,5 +1,153 @@
 [
   {
+    "id": "8a9d39ba1fdf7db5",
+    "title": "A Quantum-Safe Foundation for Storage Networking: Cisco MDS Modular Platforms and 64G Fabric Switches",
+    "url": "https://blogs.cisco.com/datacenter/a-quantum-safe-foundation-for-storage-networking-cisco-mds-modular-platforms-and-64g-fabric-switches/",
+    "canonicalUrl": "https://blogs.cisco.com/datacenter/a-quantum-safe-foundation-for-storage-networking-cisco-mds-modular-platforms-and-64g-fabric-switches",
+    "source": {
+      "id": "cisco-datacenter-blog",
+      "name": "Cisco Data Center Blog",
+      "homepage": "https://blogs.cisco.com/datacenter"
+    },
+    "author": "Rahul Kumar",
+    "publishedAt": "2026-12-16T15:16:52+00:00",
+    "fetchedAt": "2026-12-16T16:33:16+00:00",
+    "topics": [
+      "cisco-data-fabric"
+    ],
+    "tags": [],
+    "categories": [
+      "tutorial"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "PQC capabilities for Cisco MDS boot integrity, image signing, management protocols, and Fibre Channel security, designed to support CNSA 2.0 requirements",
+    "summarySource": "extractive",
+    "clusterId": "8a9d39ba1fdf7db5",
+    "lang": "en",
+    "license": null,
+    "attribution": "via Cisco Data Center Blog"
+  },
+  {
+    "id": "b051117816f00f27",
+    "title": "A year in milliseconds: 2026 Radar Year in Review",
+    "url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+    "canonicalUrl": "https://blog.cloudflare.com/radar-2026-year-in-review",
+    "source": {
+      "id": "cloudflare-blog",
+      "name": "Cloudflare Blog",
+      "homepage": "https://blog.cloudflare.com"
+    },
+    "author": "Lai Yi Ohlsen",
+    "publishedAt": "2026-12-16T14:01:07+00:00",
+    "fetchedAt": "2026-12-16T16:33:16+00:00",
+    "topics": [
+      "network-observability"
+    ],
+    "tags": [],
+    "categories": [
+      "tutorial"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026.",
+    "summarySource": "extractive",
+    "clusterId": "b051117816f00f27",
+    "lang": "en",
+    "license": null,
+    "attribution": "via Cloudflare Blog"
+  },
+  {
+    "id": "ac34910a547049bf",
+    "title": "So much crawling goes to waste. We looked at how to make it smarter.",
+    "url": "https://blog.cloudflare.com/crawler-waste-freshness/",
+    "canonicalUrl": "https://blog.cloudflare.com/crawler-waste-freshness",
+    "source": {
+      "id": "cloudflare-blog",
+      "name": "Cloudflare Blog",
+      "homepage": "https://blog.cloudflare.com"
+    },
+    "author": "Oscar Chen",
+    "publishedAt": "2026-12-16T14:00:00+00:00",
+    "fetchedAt": "2026-12-16T16:33:16+00:00",
+    "topics": [
+      "network-observability"
+    ],
+    "tags": [],
+    "categories": [
+      "tutorial"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "About one in three crawler requests fetches something the crawler already has. Here's what we measured, why it happens, and what would help crawlers come back only when something has changed.",
+    "summarySource": "extractive",
+    "clusterId": "ac34910a547049bf",
+    "lang": "en",
+    "license": null,
+    "attribution": "via Cloudflare Blog"
+  },
+  {
+    "id": "727ba521d56f1110",
+    "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+    "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
+    "canonicalUrl": "https://blog.cloudflare.com/oidc-workers-bindings",
+    "source": {
+      "id": "cloudflare-blog",
+      "name": "Cloudflare Blog",
+      "homepage": "https://blog.cloudflare.com"
+    },
+    "author": "Brendan Irvine-Broque",
+    "publishedAt": "2026-12-16T14:00:00+00:00",
+    "fetchedAt": "2026-12-16T16:33:16+00:00",
+    "topics": [
+      "network-observability"
+    ],
+    "tags": [],
+    "categories": [
+      "tutorial"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies.",
+    "summarySource": "extractive",
+    "clusterId": "727ba521d56f1110",
+    "lang": "en",
+    "license": null,
+    "attribution": "via Cloudflare Blog"
+  },
+  {
+    "id": "325151922fdbca61",
+    "title": "Community Input on ISE Selection Criteria: Survey Results",
+    "url": "http://www.ietf.org/blog/ise-selection-criteria-survey-results/",
+    "canonicalUrl": "https://www.ietf.org/blog/ise-selection-criteria-survey-results",
+    "source": {
+      "id": "ietf-blog",
+      "name": "IETF Blog",
+      "homepage": "https://www.ietf.org/blog"
+    },
+    "author": "Dhruv Dhody, Akanksha Gohil",
+    "publishedAt": "2026-12-16T10:00:00+00:00",
+    "fetchedAt": "2026-12-16T16:33:16+00:00",
+    "topics": [],
+    "tags": [],
+    "categories": [
+      "news"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "The Internet Architecture Board (IAB) has published the results of its survey to gather community input on the selection criteria for a future Independent Submissions Editor (ISE). The findings highlight the importance respondents place on high-quality publications and a transparent review process for the Independent Stream, as well as technical competence and decision communication among the capabilities expected of an ISE. Core expectations are broadly consistent across respondent groups.",
+    "summarySource": "extractive",
+    "clusterId": "325151922fdbca61",
+    "lang": "en",
+    "license": null,
+    "attribution": "via IETF Blog"
+  },
+  {
     "id": "2b154ac3a4844817",
     "title": "Transform processor reaches v1",
     "url": "https://opentelemetry.io/blog/2026/transform-processor-v1/",
@@ -577,6 +725,34 @@
     "attribution": "via Cisco Networking Blog"
   },
   {
+    "id": "d791ee6ed0ed1b3d",
+    "title": "Engineering for Continuity in RPKI Certification",
+    "url": "https://labs.ripe.net/author/job/engineering-for-continuity-in-rpki-certification/",
+    "canonicalUrl": "https://labs.ripe.net/author/job/engineering-for-continuity-in-rpki-certification",
+    "source": {
+      "id": "ripe-labs",
+      "name": "RIPE Labs",
+      "homepage": "https://labs.ripe.net"
+    },
+    "author": "Job Snijders",
+    "publishedAt": "2026-12-09T14:00:37+00:00",
+    "fetchedAt": "2026-12-16T16:33:16+00:00",
+    "topics": [],
+    "tags": [],
+    "categories": [
+      "standards"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "On 18 November 2026 the RIPE NCC published a renewed RPKI Trust Anchor certificate before the start of its usability period. Some validators fell back to a previously fetched, still-valid certificate. Others rejected the entire RIPE NCC RPKI hierarchy.",
+    "summarySource": "extractive",
+    "clusterId": "d791ee6ed0ed1b3d",
+    "lang": "en",
+    "license": null,
+    "attribution": "via RIPE Labs"
+  },
+  {
     "id": "b7804f40c809e947",
     "title": "Why Cloudflare supports Freedom House's Freedom on the Net",
     "url": "https://blog.cloudflare.com/freedom-on-the-net/",
@@ -989,7 +1165,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Dangling DNS in DMARC: An Expired Reporting Endpoint for 80 Dutch Organisations",
+    "summary": "While scanning Dutch domains, we found 80 DMARC records pointing to the same reporting address on an expired domain. We registered the domain and began receiving reports. Here’s what they revealed.",
     "summarySource": "extractive",
     "clusterId": "750d210bfab280b5",
     "lang": "en",
@@ -1085,7 +1261,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Introducing Registry Check: A Simpler Way to Keep Registry Information Accurate",
+    "summary": "Registry Check, now available in the LIR Portal, lets invited RIPE NCC members review and confirm their details in their own time. The goal: less time arranging checks, an easier process for members, and a RIPE Registry that stays accurate and up to date.",
     "summarySource": "extractive",
     "clusterId": "371b29bf25f1d255",
     "lang": "en",
@@ -1326,7 +1502,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "What the RETN Order Exposes",
+    "summary": "On 27 November the US Department of Commerce filed an order that bars RETN (AS9002) from providing transit, peering, exchange access and BGP routing in the US or to US persons from 1 January 2027. I want to look at what follows from it and what it shows about how exposed the rest of us are.",
     "summarySource": "extractive",
     "clusterId": "15ea3bbd8bc61469",
     "lang": "en",
@@ -1839,36 +2015,6 @@
     "attribution": "via Splunk (Google News)"
   },
   {
-    "id": "efb4dd7bb6e76207",
-    "title": "Cloud Connect 2.0 Brings Agentic Workflows to Splunk Enterprise - Splunk",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTzdLc05fOVZIYWR2cWQ4RVpEWEV2azdWNHRwSEQ0Y0NrTFVWM013ZU5INlpVejc2aHU2M0Q1ZldDRjN2SGZLSHF6U1piR1N4eUpjVXg4X3F5TTRlcy1zbWtFVF9OazI5VEVsQU5KRE9WSjVhXzVxNmNhdXRHMzkxdDNoZzhaZmZTM3dVN2RLTHBzdFdNTHJMSGUyMmlaNnM3Q0dPSDh6Rk5BMmRBNjllcg?oc=5",
-    "canonicalUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTzdLc05fOVZIYWR2cWQ4RVpEWEV2azdWNHRwSEQ0Y0NrTFVWM013ZU5INlpVejc2aHU2M0Q1ZldDRjN2SGZLSHF6U1piR1N4eUpjVXg4X3F5TTRlcy1zbWtFVF9OazI5VEVsQU5KRE9WSjVhXzVxNmNhdXRHMzkxdDNoZzhaZmZTM3dVN2RLTHBzdFdNTHJMSGUyMmlaNnM3Q0dPSDh6Rk5BMmRBNjllcg?oc=5",
-    "source": {
-      "id": "gnews-splunk-blog",
-      "name": "Splunk",
-      "homepage": "https://www.splunk.com/en_us/blog"
-    },
-    "author": null,
-    "publishedAt": "2026-12-01T22:21:38+00:00",
-    "fetchedAt": "2026-12-03T14:16:17+00:00",
-    "topics": [
-      "splunk"
-    ],
-    "tags": [],
-    "categories": [
-      "product-release"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "Cloud Connect 2.0 Brings Agentic Workflows to Splunk Enterprise - Splunk",
-    "summarySource": "extractive",
-    "clusterId": "efb4dd7bb6e76207",
-    "lang": "en",
-    "license": null,
-    "attribution": "via Splunk (Google News)"
-  },
-  {
     "id": "44c87b709122144e",
     "title": "Cisco Validated Design for AI PODs",
     "url": "https://blogs.cisco.com/cisco-devnet/cisco-validated-design-for-ai-pods/",
@@ -1989,6 +2135,36 @@
     "lang": "en",
     "license": null,
     "attribution": "via Cisco Blogs — Splunk"
+  },
+  {
+    "id": "efb4dd7bb6e76207",
+    "title": "Cloud Connect 2.0 Brings Agentic Workflows to Splunk Enterprise - Splunk",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTzdLc05fOVZIYWR2cWQ4RVpEWEV2azdWNHRwSEQ0Y0NrTFVWM013ZU5INlpVejc2aHU2M0Q1ZldDRjN2SGZLSHF6U1piR1N4eUpjVXg4X3F5TTRlcy1zbWtFVF9OazI5VEVsQU5KRE9WSjVhXzVxNmNhdXRHMzkxdDNoZzhaZmZTM3dVN2RLTHBzdFdNTHJMSGUyMmlaNnM3Q0dPSDh6Rk5BMmRBNjllcg?oc=5",
+    "canonicalUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTzdLc05fOVZIYWR2cWQ4RVpEWEV2azdWNHRwSEQ0Y0NrTFVWM013ZU5INlpVejc2aHU2M0Q1ZldDRjN2SGZLSHF6U1piR1N4eUpjVXg4X3F5TTRlcy1zbWtFVF9OazI5VEVsQU5KRE9WSjVhXzVxNmNhdXRHMzkxdDNoZzhaZmZTM3dVN2RLTHBzdFdNTHJMSGUyMmlaNnM3Q0dPSDh6Rk5BMmRBNjllcg?oc=5",
+    "source": {
+      "id": "gnews-splunk-blog",
+      "name": "Splunk",
+      "homepage": "https://www.splunk.com/en_us/blog"
+    },
+    "author": null,
+    "publishedAt": "2026-12-01T08:00:00+00:00",
+    "fetchedAt": "2026-12-03T14:16:17+00:00",
+    "topics": [
+      "splunk"
+    ],
+    "tags": [],
+    "categories": [
+      "product-release"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "Cloud Connect 2.0 Brings Agentic Workflows to Splunk Enterprise Splunk",
+    "summarySource": "extractive",
+    "clusterId": "efb4dd7bb6e76207",
+    "lang": "en",
+    "license": null,
+    "attribution": "via Splunk (Google News)"
   },
   {
     "id": "99d6b1cd1e5524a9",
@@ -2646,7 +2822,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Would You Have Noticed? A Blind Test of BGP Anomaly Detection",
+    "summary": "We built a BGP anomaly detector on public RIPE RIS data and tested it on the 2025 Iberian blackout and in a blind test with a network's operations team. It holds up within one network, but not across networks of different shapes. We describe the results and ask for operator input.",
     "summarySource": "extractive",
     "clusterId": "cae25aa55d97cfed",
     "lang": "en",
@@ -2756,9 +2932,7 @@
     "author": "Christian Larsen",
     "publishedAt": "2026-11-20T20:00:45+00:00",
     "fetchedAt": "2026-11-20T23:32:02+00:00",
-    "topics": [
-      "network-observability"
-    ],
+    "topics": [],
     "tags": [],
     "categories": [
       "tutorial"
@@ -2766,7 +2940,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "phpAfterShell is a critical flaw in PHP's default session handler that can lead to code execution. Cloudflare WAF blocks it for all customers, including Free plans, and adds new rules for other PHP flaws fixed in the same release.",
+    "summary": "How Cloudflare WAF helps protect against phpAfterShell and other critical PHP flaws",
     "summarySource": "extractive",
     "clusterId": "7066f202a884aec0",
     "lang": "en",
@@ -2845,9 +3019,7 @@
     "author": "Daniele Molteni",
     "publishedAt": "2026-11-20T01:58:29+00:00",
     "fetchedAt": "2026-11-20T14:42:10+00:00",
-    "topics": [
-      "network-observability"
-    ],
+    "topics": [],
     "tags": [],
     "categories": [
       "tutorial"
@@ -2855,7 +3027,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Five memory corruption bugs in nginx, called nginx2root, can let an unauthenticated attacker run code on a server. Here’s how they work, and why origins behind Cloudflare's proxy are shielded from the most serious of these bugs.",
+    "summary": "nginx2root: Five new nginx vulnerabilities, and how Cloudflare protects origins from the worst of them",
     "summarySource": "extractive",
     "clusterId": "ff4da9032d2d0257",
     "lang": "en",
@@ -2875,7 +3047,9 @@
     "author": "Ciprian Lucanu",
     "publishedAt": "2026-11-19T09:57:50+00:00",
     "fetchedAt": "2026-12-15T09:15:54+00:00",
-    "topics": [],
+    "topics": [
+      "network-observability"
+    ],
     "tags": [],
     "categories": [
       "standards"
@@ -2883,7 +3057,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Is It the Network or the Website?",
+    "summary": "Some visitors couldn't open a US school's website. Packet captures showed a mobile carrier forging TLS replies and a VPN refusing DNS lookups, both because the domain was on a reputation blocklist. With a credit grant from RIPE Atlas, we checked DNS and TLS from 45 probes inside 21 US ISPs.",
     "summarySource": "extractive",
     "clusterId": "05676ae8b52f819a",
     "lang": "en",
@@ -3120,7 +3294,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Who’s Delivering GTA 6? A RIPE Atlas Measurement Story",
+    "summary": "How do you deliver a 200 GB game to millions of players? As GTA 6 pre-loads got underway last week, we turned to RIPE Atlas to examine how DNS and content delivery networks help PlayStation and Xbox share the load.",
     "summarySource": "extractive",
     "clusterId": "3749ee056c29fa76",
     "lang": "en",
@@ -3129,12 +3303,12 @@
   },
   {
     "id": "c4c862ea405b1a77",
-    "title": "Security Vulnerabilities in Splunk Enterprise - November 2026 - Splunk Vulnerability Disclosure",
+    "title": "Security Vulnerabilities in Splunk Enterprise - November 2026 - Splunk",
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10MFBtNUdReWdaNHRDUHRBNVZSY1R4RHdkNHVLU0VHTjRUWWlyeEJITE5xcGNsTV8wTUtIcmpYOEtnTHBtNElNS2RWb1NzMTdXdjNlUXdsbU5UdVpoNFJMVUlB?oc=5",
     "canonicalUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10MFBtNUdReWdaNHRDUHRBNVZSY1R4RHdkNHVLU0VHTjRUWWlyeEJITE5xcGNsTV8wTUtIcmpYOEtnTHBtNElNS2RWb1NzMTdXdjNlUXdsbU5UdVpoNFJMVUlB?oc=5",
     "source": {
       "id": "gnews-splunk-blog",
-      "name": "Splunk Vulnerability Disclosure",
+      "name": "Splunk",
       "homepage": "https://www.splunk.com/en_us/blog"
     },
     "author": null,
@@ -3151,12 +3325,12 @@
     "audiences": [
       "global"
     ],
-    "summary": "Security Vulnerabilities in Splunk Enterprise - November 2026 Splunk Vulnerability Disclosure",
+    "summary": "Security Vulnerabilities in Splunk Enterprise - November 2026 Splunk",
     "summarySource": "extractive",
     "clusterId": "560026a78789dca4",
     "lang": "en",
     "license": null,
-    "attribution": "via Splunk Vulnerability Disclosure (Google News)"
+    "attribution": "via Splunk (Google News)"
   },
   {
     "id": "89c6dea78d99b6ae",
@@ -4404,7 +4578,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Your Router Trusts Its Validator. But Who's Watching the Validator?",
+    "summary": "ROV turned your validator into a forwarding policy source. The registries have strengthened their side of the RPKI, but the chain from repository to router runs on your infrastructure. When that chain breaks, it often breaks silently.",
     "summarySource": "extractive",
     "clusterId": "fe6b3d050e721656",
     "lang": "en",
@@ -4871,9 +5045,7 @@
     "author": "Adhiraj Lahiri",
     "publishedAt": "2026-11-04T16:00:25+00:00",
     "fetchedAt": "2026-11-04T23:03:00+00:00",
-    "topics": [
-      "cisco-data-fabric"
-    ],
+    "topics": [],
     "tags": [],
     "categories": [
       "tutorial"
@@ -4881,7 +5053,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "See how the Cisco N9348C8D-H2 combines dense 100G ports, 400G uplinks, and software choice in a compact 1RU leaf switch.",
+    "summary": "More 100G in every rack: Meet the Cisco N9348C8D-H2",
     "summarySource": "extractive",
     "clusterId": "f86994dd1e1d74dd",
     "lang": "en",
@@ -6012,7 +6184,7 @@
       "nordics",
       "nordics-no"
     ],
-    "summary": "Sentinel vs Splunk vs Elastic: SIEM fra 100 GB/dag [2026] shattered.io",
+    "summary": "Sentinel vs Splunk vs Elastic: SIEM fra 100 GB/dag [2026] - shattered.io",
     "summarySource": "extractive",
     "clusterId": "e3f41d25cb4c82f6",
     "lang": "en",
@@ -6468,16 +6640,15 @@
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE94U2RXZHd4S0o1Q1duODN0RXpDWVJCdEV4czYtSXA0OHdkYkZCZkc4OVpjVHNsWHkxbHlCUE5BeWREZVRJRFdTd0hFR1lnNF9XZVZjdW4tMVhZeVl5a0N4Z0xaTlhERUNFOU9fSm1B0gFzQVVfeXFMTjc0elRLdlNlUU5fT2lndzVJVFItSHZ5QURWcE1UbXc5dTVsMHR0S2ZyR3VOMTZ5N0o5M1lQdVlUa3dRZGpmTXRSeWdQdkY0NzdDSkE1R2dlLWt0NTlObkx3bHprN0JEYkVrNVhkeHQ3R3FIWQ?oc=5",
     "canonicalUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE94U2RXZHd4S0o1Q1duODN0RXpDWVJCdEV4czYtSXA0OHdkYkZCZkc4OVpjVHNsWHkxbHlCUE5BeWREZVRJRFdTd0hFR1lnNF9XZVZjdW4tMVhZeVl5a0N4Z0xaTlhERUNFOU9fSm1B0gFzQVVfeXFMTjc0elRLdlNlUU5fT2lndzVJVFItSHZ5QURWcE1UbXc5dTVsMHR0S2ZyR3VOMTZ5N0o5M1lQdVlUa3dRZGpmTXRSeWdQdkY0NzdDSkE1R2dlLWt0NTlObkx3bHprN0JEYkVrNVhkeHQ3R3FIWQ?oc=5",
     "source": {
-      "id": "gnews-splunk-platform",
+      "id": "gnews-splunk-es-soar",
       "name": "CyberSecurityNews",
-      "homepage": "https://www.splunk.com/en_us/blog/platform"
+      "homepage": "https://news.google.com/search?q=Splunk%20Enterprise%20Security"
     },
     "author": null,
     "publishedAt": "2026-10-23T07:00:00+00:00",
     "fetchedAt": "2026-10-24T20:02:28+00:00",
     "topics": [
-      "splunk",
-      "cisco-data-fabric"
+      "splunk"
     ],
     "tags": [],
     "categories": [
@@ -8748,6 +8919,36 @@
     "attribution": "via Cloudflare Blog"
   },
   {
+    "id": "cd9c5141376dbea7",
+    "title": "Splunk correlates observability signals in a knowledge graph for faster root cause analysis - Neo4j",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HRXlwQzMycU93RTBEeWZLUzlxSFQ1Q3R6THJPeG9qWmJNNmJBQl9uTENLZWRBSlU5R1l2UHBMVHJ5dkEwXy00YV9CS3cxQ1ZsYm01RTg0YWhzTEpBOGRFSmN3QQ?oc=5",
+    "canonicalUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HRXlwQzMycU93RTBEeWZLUzlxSFQ1Q3R6THJPeG9qWmJNNmJBQl9uTENLZWRBSlU5R1l2UHBMVHJ5dkEwXy00YV9CS3cxQ1ZsYm01RTg0YWhzTEpBOGRFSmN3QQ?oc=5",
+    "source": {
+      "id": "gnews-splunk",
+      "name": "Neo4j",
+      "homepage": "https://news.google.com/search?q=Splunk%20observability"
+    },
+    "author": null,
+    "publishedAt": "2026-10-09T08:08:48+00:00",
+    "fetchedAt": "2026-12-16T16:33:15+00:00",
+    "topics": [
+      "splunk"
+    ],
+    "tags": [],
+    "categories": [
+      "outage"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "Splunk correlates observability signals in a knowledge graph for faster root cause analysis Neo4j",
+    "summarySource": "extractive",
+    "clusterId": "cd9c5141376dbea7",
+    "lang": "en",
+    "license": null,
+    "attribution": "via Neo4j (Google News)"
+  },
+  {
     "id": "7fd05fd29120a706",
     "title": "22 Splunk Enterprise Flaws Now Fixed with Updates - The Cyber Express",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4dU12cmc1aVFEaGhQbHVuRURwaXZ5dXo1aTRlNThJMmlweHp1b29rT2NhY2JWWTNWQmlBTHFoSDJKWWRCY2h5eFktUGlrRlEtVndnRDFxXzJZZEUycUZ1WFhuTjBwbTdDcVpKd2xn0gFzQVVfeXFMTnpXcVVuV19vYUVta2U2YnVEZkV6dl9fczV4d1dMOVVoWERUQWd1RzRQR1h2aFVkbUNCckNWOXdhVGZfbDBSSWhWTy13TzAwSWNCQ2h5c21yT29yeVlkSGd2SFBiYjVZdHh3azE1MUdsSHIzMA?oc=5",
@@ -9670,7 +9871,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Nevion Announces Providius NVRT Integration with eMerge Switches for Expanded Broadcast Network Observability Sony UK",
+    "summary": "Nevion Announces Providius NVRT Integration with eMerge Switches for Expanded Broadcast Network Observability - Sony UK",
     "summarySource": "extractive",
     "clusterId": "429a9b46a61841a3",
     "lang": "en",
@@ -9812,7 +10013,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "IBM SevOne - Enterprise network performance monitoring - yespress.io",
+    "summary": "IBM SevOne - Enterprise network performance monitoring yespress.io",
     "summarySource": "extractive",
     "clusterId": "c33fe6b60659d2d6",
     "lang": "en",
@@ -12089,6 +12290,38 @@
     "attribution": "via Cloudflare Blog"
   },
   {
+    "id": "9b808808aa1485f0",
+    "title": "OpenTelemetry and Prometheus interoperability improves for cloud-native teams - TechGig",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOejl4R0hhQzNyOC1xZ2tUdHBHWFphcmVjSUlaQVQ2aXRFQndCVGZfT3hXeUY4WHdEZFJiR2l3dXFwa0RZNDE4WmVZLUc1S0RJS25oeXMyYXZWTkZCUWlCLVVUNFU1c2trSEhkZkM1M0Q3N0lhc3ZLWXFuaWR1dC1rejVTd3pTM1hoVzgxaWVraWJZT2dwdDFMeDRwSHp3YVNGTlFyYm1NNEltd0JBSlBPM1REZndZWGV4OE0tRVNDSUFyMk1BaUc5ZkFEMXBsd9IB0wFBVV95cUxPT3ptUVpmSnNrYktONnlhSzY3VEp1N2pqYTltMWs1ck5uWUhhd0twU3RnMFBIWnB5QmtJTFRvcEY2emZSd216RGhZU25rZUlGSGVJWEpueHhnbXdSN21jcmQyY1dMQy1SeHd4VkkzVzlsdFVLaXpfcnlQdEZEZmU5T0hzd2ZCVnZWMXgyLUJTZE95bVlXRDZZQmdPYU5RV0xJZEc2Tk0zamloclYxMmdOanFWREVTX3VDRkQ2Q0dSa1NFQnFUcEo2U2FrUWY1eXFBdzdj?oc=5",
+    "canonicalUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOejl4R0hhQzNyOC1xZ2tUdHBHWFphcmVjSUlaQVQ2aXRFQndCVGZfT3hXeUY4WHdEZFJiR2l3dXFwa0RZNDE4WmVZLUc1S0RJS25oeXMyYXZWTkZCUWlCLVVUNFU1c2trSEhkZkM1M0Q3N0lhc3ZLWXFuaWR1dC1rejVTd3pTM1hoVzgxaWVraWJZT2dwdDFMeDRwSHp3YVNGTlFyYm1NNEltd0JBSlBPM1REZndZWGV4OE0tRVNDSUFyMk1BaUc5ZkFEMXBsd9IB0wFBVV95cUxPT3ptUVpmSnNrYktONnlhSzY3VEp1N2pqYTltMWs1ck5uWUhhd0twU3RnMFBIWnB5QmtJTFRvcEY2emZSd216RGhZU25rZUlGSGVJWEpueHhnbXdSN21jcmQyY1dMQy1SeHd4VkkzVzlsdFVLaXpfcnlQdEZEZmU5T0hzd2ZCVnZWMXgyLUJTZE95bVlXRDZZQmdPYU5RV0xJZEc2Tk0zamloclYxMmdOanFWREVTX3VDRkQ2Q0dSa1NFQnFUcEo2U2FrUWY1eXFBdzdj?oc=5",
+    "source": {
+      "id": "gnews-opentelemetry-network",
+      "name": "TechGig",
+      "homepage": "https://news.google.com/search?q=OpenTelemetry%20network"
+    },
+    "author": null,
+    "publishedAt": "2026-09-26T07:00:00+00:00",
+    "fetchedAt": "2026-12-16T16:33:16+00:00",
+    "topics": [
+      "network-observability"
+    ],
+    "tags": [
+      "opentelemetry"
+    ],
+    "categories": [
+      "news"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "OpenTelemetry and Prometheus interoperability improves for cloud-native teams TechGig",
+    "summarySource": "extractive",
+    "clusterId": "9b808808aa1485f0",
+    "lang": "en",
+    "license": null,
+    "attribution": "via TechGig (Google News)"
+  },
+  {
     "id": "9663ae093c630567",
     "title": "New webinar series now on demand: Secure Networking Ecosystem Insights",
     "url": "https://blogs.cisco.com/networking/new-webinar-series-now-on-demand-secure-networking-ecosystem-insights/",
@@ -13084,67 +13317,6 @@
     "lang": "en",
     "license": null,
     "attribution": "via Zeek Blog"
-  },
-  {
-    "id": "fd07fd73494de313",
-    "title": "5 Key Takeaways From Splunk .Conf26 - CRN",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1rMTRQUVlMM0RZbl9fY3lsUXFGV3prVHpaLVpZVWd6bGtwZmhtNE9VMk5YTjhIS1loTUFHRHo0UXR5aWxPbWFfN2FhRVBXeXMwV2xUSHgwWDh4SVBUTWxUcVZ5Wnc5dEprNVlEY2daQzVjRFNaZkpwbzdtT01Idw?oc=5",
-    "canonicalUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1rMTRQUVlMM0RZbl9fY3lsUXFGV3prVHpaLVpZVWd6bGtwZmhtNE9VMk5YTjhIS1loTUFHRHo0UXR5aWxPbWFfN2FhRVBXeXMwV2xUSHgwWDh4SVBUTWxUcVZ5Wnc5dEprNVlEY2daQzVjRFNaZkpwbzdtT01Idw?oc=5",
-    "source": {
-      "id": "gnews-splunk-nordics",
-      "name": "CRN",
-      "homepage": "https://news.google.com/"
-    },
-    "author": null,
-    "publishedAt": "2026-09-17T07:00:00+00:00",
-    "fetchedAt": "2026-09-22T16:02:29+00:00",
-    "topics": [
-      "splunk"
-    ],
-    "tags": [],
-    "categories": [
-      "news"
-    ],
-    "audiences": [
-      "global",
-      "nordics"
-    ],
-    "summary": "5 Key Takeaways From Splunk .Conf26 CRN",
-    "summarySource": "extractive",
-    "clusterId": "fd07fd73494de313",
-    "lang": "en",
-    "license": null,
-    "attribution": "via CRN (Google News)"
-  },
-  {
-    "id": "a81f18643ec0c457",
-    "title": "Install Splunk AI Assistant for Splunk Enterprise customers with Cloud Connected - Splunk",
-    "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPd3oyXy14M2VQTXlPa0huQ0dvNnp2ZGFCQTFlc09CcXFkcE9qX0FreXk0ZmVzTXVOSEh5VERsbzVseXBmbkJqYURXdEdsemNxdWFTUGtxOUpOWEhENzZudjVkaXhXRjNIX2hpdFFCZlhldmFvRHpMTDZKUGdnaklXb2E3QVRNeEwwVHhaWmRqSS11VlRfSVZWSWE0QlZwRDhscUFna243QmlCaFFUbG8zRF93Wm93ZFVGTGtVclBKVDF0TEluQ3pWRzBuWTgwRWdWUEhvLVdlRkdMMHpaLTN4M1Vpb3VmbHZveEsxRWs0bWRDbFhRSGk2TFlCanBCU0F2YUNXajUwUWFhVHZ5c2M3QTliTXc5Q1BaTUFNQ2F6VVdiV0NoQTNkZ3p4WG8?oc=5",
-    "canonicalUrl": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPd3oyXy14M2VQTXlPa0huQ0dvNnp2ZGFCQTFlc09CcXFkcE9qX0FreXk0ZmVzTXVOSEh5VERsbzVseXBmbkJqYURXdEdsemNxdWFTUGtxOUpOWEhENzZudjVkaXhXRjNIX2hpdFFCZlhldmFvRHpMTDZKUGdnaklXb2E3QVRNeEwwVHhaWmRqSS11VlRfSVZWSWE0QlZwRDhscUFna243QmlCaFFUbG8zRF93Wm93ZFVGTGtVclBKVDF0TEluQ3pWRzBuWTgwRWdWUEhvLVdlRkdMMHpaLTN4M1Vpb3VmbHZveEsxRWs0bWRDbFhRSGk2TFlCanBCU0F2YUNXajUwUWFhVHZ5c2M3QTliTXc5Q1BaTUFNQ2F6VVdiV0NoQTNkZ3p4WG8?oc=5",
-    "source": {
-      "id": "gnews-splunk-blog",
-      "name": "Splunk",
-      "homepage": "https://www.splunk.com/en_us/blog"
-    },
-    "author": null,
-    "publishedAt": "2026-09-17T07:00:00+00:00",
-    "fetchedAt": "2026-10-09T22:05:08+00:00",
-    "topics": [
-      "splunk"
-    ],
-    "tags": [],
-    "categories": [
-      "product-release"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "Install Splunk AI Assistant for Splunk Enterprise customers with Cloud Connected - Splunk",
-    "summarySource": "extractive",
-    "clusterId": "a81f18643ec0c457",
-    "lang": "en",
-    "license": null,
-    "attribution": "via Splunk (Google News)"
   },
   {
     "id": "6ae37150f8034b95",
