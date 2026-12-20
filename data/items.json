@@ -415,7 +415,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "VictoriaMetrics 2027 Predictions: What AI Agents and OpenTelemetry Mean for Observability VMblog",
+    "summary": "VictoriaMetrics 2027 Predictions: What AI Agents and OpenTelemetry Mean for Observability - VMblog",
     "summarySource": "extractive",
     "clusterId": "d438d702785b0503",
     "lang": "en",
@@ -2172,7 +2172,7 @@
       "nordics",
       "nordics-no"
     ],
-    "summary": "(+) Cisco og AWS med agenter for mindre selskaper - Computerworld",
+    "summary": "(+) Cisco og AWS med agenter for mindre selskaper Computerworld",
     "summarySource": "extractive",
     "clusterId": "99d6b1cd1e5524a9",
     "lang": "en",
@@ -2411,7 +2411,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "OpenTelemetry Collector on Kubernetes: 12 Steps, 80 Min shattered.io",
+    "summary": "OpenTelemetry Collector on Kubernetes: 12 Steps, 80 Min - shattered.io",
     "summarySource": "extractive",
     "clusterId": "5e672593ca7d20ad",
     "lang": "en",
@@ -4525,36 +4525,6 @@
     "summary": "Install Splunk Enterprise - Splunk",
     "summarySource": "extractive",
     "clusterId": "6ec9bedef15e07c8",
-    "lang": "en",
-    "license": null,
-    "attribution": "via Splunk (Google News)"
-  },
-  {
-    "id": "2c68808f33945c5f",
-    "title": "Introduction to Getting Data In | Splunk Cloud Platform (last updated 2026-11-07T15:06:00.442Z) - Splunk",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhdTAxOG5hYkdqSWs4UGFMUngxWmdKWFd1VFVOeVVGZ0hhY1NqdDJKTHB1elFkNG8yVUdZN1U5cU1RUE13M2dNMUFkX1loMERaS1NkTVNvZVpZOWJ5WnFwRW05R2FTcERjejFBTS1DT2lGZw?oc=5",
-    "canonicalUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhdTAxOG5hYkdqSWs4UGFMUngxWmdKWFd1VFVOeVVGZ0hhY1NqdDJKTHB1elFkNG8yVUdZN1U5cU1RUE13M2dNMUFkX1loMERaS1NkTVNvZVpZOWJ5WnFwRW05R2FTcERjejFBTS1DT2lGZw?oc=5",
-    "source": {
-      "id": "gnews-splunk-blog",
-      "name": "Splunk",
-      "homepage": "https://www.splunk.com/en_us/blog"
-    },
-    "author": null,
-    "publishedAt": "2026-11-07T08:00:00+00:00",
-    "fetchedAt": "2026-12-16T05:27:39+00:00",
-    "topics": [
-      "splunk"
-    ],
-    "tags": [],
-    "categories": [
-      "product-release"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "Introduction to Getting Data In | Splunk Cloud Platform (last updated 2026-11-07T15:06:00.442Z) Splunk",
-    "summarySource": "extractive",
-    "clusterId": "2c68808f33945c5f",
     "lang": "en",
     "license": null,
     "attribution": "via Splunk (Google News)"
@@ -8392,7 +8362,8 @@
     "publishedAt": "2026-10-13T07:00:00+00:00",
     "fetchedAt": "2026-10-14T10:57:42+00:00",
     "topics": [
-      "splunk"
+      "splunk",
+      "cisco-data-fabric"
     ],
     "tags": [],
     "categories": [
@@ -8401,7 +8372,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Warning: Multiple Vulnerabilities in Splunk Enterprise including critical RCE, Patch Immediately! - CCB Belgium",
+    "summary": "Warning: Multiple Vulnerabilities in Splunk Enterprise including critical RCE, Patch Immediately! CCB Belgium",
     "summarySource": "extractive",
     "clusterId": "b82b48ea6c29de92",
     "lang": "en",
@@ -8583,6 +8554,38 @@
     "lang": "en",
     "license": null,
     "attribution": "via OpenTelemetry Blog"
+  },
+  {
+    "id": "fa34cabdbb0ecda9",
+    "title": "Cloudflare Traces Turns the Proxy Layer into OpenTelemetry Spans, with New Volume-Based Pricing - infoq.com",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PQWZDUWNxNVlnOVN3TTVHNWN3OHg4OE9WME5jUlZDVW94WW1WTGM5NmxZUHRVakM3OWgySzNkN3d3LWxzNG9pWXd2TmxMX2hxZk1WMXplVmNJSmc1NzJ2V3F6a3lrM1ZXazFvbzk0cmk?oc=5",
+    "canonicalUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PQWZDUWNxNVlnOVN3TTVHNWN3OHg4OE9WME5jUlZDVW94WW1WTGM5NmxZUHRVakM3OWgySzNkN3d3LWxzNG9pWXd2TmxMX2hxZk1WMXplVmNJSmc1NzJ2V3F6a3lrM1ZXazFvbzk0cmk?oc=5",
+    "source": {
+      "id": "gnews-opentelemetry-network",
+      "name": "infoq.com",
+      "homepage": "https://news.google.com/search?q=OpenTelemetry%20network"
+    },
+    "author": null,
+    "publishedAt": "2026-10-10T07:00:00+00:00",
+    "fetchedAt": "2026-12-20T03:04:41+00:00",
+    "topics": [
+      "network-observability"
+    ],
+    "tags": [
+      "opentelemetry"
+    ],
+    "categories": [
+      "news"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "Cloudflare Traces Turns the Proxy Layer into OpenTelemetry Spans, with New Volume-Based Pricing infoq.com",
+    "summarySource": "extractive",
+    "clusterId": "fa34cabdbb0ecda9",
+    "lang": "en",
+    "license": null,
+    "attribution": "via infoq.com (Google News)"
   },
   {
     "id": "8782101300123bfd",
@@ -11518,6 +11521,38 @@
     "attribution": "via ntop Blog"
   },
   {
+    "id": "36492ceb7be09970",
+    "title": "OpenTelemetry as an Enterprise Data Asset - Snowflake",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1uLVJ3S2JpUThyRFRDYmNma1dIQVNnRkdRTjFtSlRHaFNkR0JuRkNkdUpfcUdla0xRdmZ3VEhWemRzNW9HU3RCeDJfQ1hlUFJhOWplYUc4UjNPNWpTdmVpRzN5WXNHLXl3dDZaOTROcVZESGlPUHVxZGZB?oc=5",
+    "canonicalUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1uLVJ3S2JpUThyRFRDYmNma1dIQVNnRkdRTjFtSlRHaFNkR0JuRkNkdUpfcUdla0xRdmZ3VEhWemRzNW9HU3RCeDJfQ1hlUFJhOWplYUc4UjNPNWpTdmVpRzN5WXNHLXl3dDZaOTROcVZESGlPUHVxZGZB?oc=5",
+    "source": {
+      "id": "gnews-opentelemetry-network",
+      "name": "Snowflake",
+      "homepage": "https://news.google.com/search?q=OpenTelemetry%20network"
+    },
+    "author": null,
+    "publishedAt": "2026-09-29T07:00:00+00:00",
+    "fetchedAt": "2026-12-20T03:04:41+00:00",
+    "topics": [
+      "network-observability"
+    ],
+    "tags": [
+      "opentelemetry"
+    ],
+    "categories": [
+      "news"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "OpenTelemetry as an Enterprise Data Asset Snowflake",
+    "summarySource": "extractive",
+    "clusterId": "36492ceb7be09970",
+    "lang": "en",
+    "license": null,
+    "attribution": "via Snowflake (Google News)"
+  },
+  {
     "id": "6bbf354314064a01",
     "title": "(+) Studie: «Forgiftning» av KI-modeller truer påliteligheten - digi.no",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcFFfenNLNDZrNEhkSDFTcW5JU0pBc3Z0eHNnVWZ3bmdPa19UN2VzajZCRjZPREdab0JORHA2UU1FaTB5LWplVFU1VEtLT05rRk9tWVVZZk9iWTNIWVoxU3BoT3pTc1ZPUHJ1ZENWTnFqTkdOQ29nYWYzSk1fVEdITnB5d0Q5SllZZWpaRWRGMENKR1RCeW1TMTZLX19UT0hSRnlPUQ?oc=5",
@@ -11540,7 +11575,7 @@
       "nordics",
       "nordics-no"
     ],
-    "summary": "(+) Studie: «Forgiftning» av KI-modeller truer påliteligheten - digi.no",
+    "summary": "(+) Studie: «Forgiftning» av KI-modeller truer påliteligheten digi.no",
     "summarySource": "extractive",
     "clusterId": "6bbf354314064a01",
     "lang": "en",
@@ -12836,67 +12871,6 @@
     "lang": "en",
     "license": null,
     "attribution": "via ntop Blog"
-  },
-  {
-    "id": "6421a883222beb21",
-    "title": "Prometheus and OpenTelemetry interoperability in 2026 - Survey results",
-    "url": "https://prometheus.io/blog/2026/09/21/otel-prometheus-interoperability-survey/",
-    "canonicalUrl": "https://prometheus.io/blog/2026/09/21/otel-prometheus-interoperability-survey",
-    "source": {
-      "id": "prometheus-blog",
-      "name": "Prometheus Blog",
-      "homepage": "https://prometheus.io/blog"
-    },
-    "author": "Dhruv Ahuja (@dhruv-ahuja), Andrej Kiripolsky (@andrejkiri), Ana Muenz (@vampirarte), Arthur Silva Sens (@ArthurSens)",
-    "publishedAt": "2026-09-21T00:00:00+00:00",
-    "fetchedAt": "2026-09-22T16:02:29+00:00",
-    "topics": [
-      "network-observability"
-    ],
-    "tags": [
-      "grafana",
-      "opentelemetry"
-    ],
-    "categories": [
-      "news"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "Prometheus and OpenTelemetry interoperability in 2026 - Survey results",
-    "summarySource": "extractive",
-    "clusterId": "6421a883222beb21",
-    "lang": "en",
-    "license": null,
-    "attribution": "via Prometheus Blog"
-  },
-  {
-    "id": "e292202e70538dc1",
-    "title": "APNIC 62: Updates in DNS, DHCP, certificate security, and BGP routing resilience",
-    "url": "https://blog.apnic.net/2026/09/21/apnic-62-updates-in-dns-dhcp-certificate-security-and-bgp-routing-resilience/",
-    "canonicalUrl": "https://blog.apnic.net/2026/09/21/apnic-62-updates-in-dns-dhcp-certificate-security-and-bgp-routing-resilience",
-    "source": {
-      "id": "apnic-blog",
-      "name": "APNIC Blog",
-      "homepage": "https://blog.apnic.net"
-    },
-    "author": "George Michaelson",
-    "publishedAt": "2026-09-20T22:52:43+00:00",
-    "fetchedAt": "2026-09-21T02:41:09+00:00",
-    "topics": [],
-    "tags": [],
-    "categories": [
-      "standards"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "APNIC 62: Updates in DNS, DHCP, certificate security, and BGP routing resilience",
-    "summarySource": "extractive",
-    "clusterId": "e292202e70538dc1",
-    "lang": "en",
-    "license": null,
-    "attribution": "via APNIC Blog"
   },
   {
     "id": "6ae37150f8034b95",
