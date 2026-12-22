@@ -80,7 +80,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "When does a small GPU cluster need RDMA? RoCE on a single switch",
+    "summary": "Guest Post: When an AI model outgrows a single GPU server, adding a high-performance network isn’t necessarily the first step. Understanding how the model is split, measuring its performance, and scaling progressively can help you decide when standard Ethernet is enough and when RDMA becomes necessary.",
     "summarySource": "extractive",
     "clusterId": "7341ff51a0a72a3b",
     "lang": "en",
@@ -487,34 +487,6 @@
     "attribution": "via Cloudflare Blog"
   },
   {
-    "id": "325151922fdbca61",
-    "title": "Community Input on ISE Selection Criteria: Survey Results",
-    "url": "http://www.ietf.org/blog/ise-selection-criteria-survey-results/",
-    "canonicalUrl": "https://www.ietf.org/blog/ise-selection-criteria-survey-results",
-    "source": {
-      "id": "ietf-blog",
-      "name": "IETF Blog",
-      "homepage": "https://www.ietf.org/blog"
-    },
-    "author": "Dhruv Dhody, Akanksha Gohil",
-    "publishedAt": "2026-12-16T10:00:00+00:00",
-    "fetchedAt": "2026-12-21T23:57:13+00:00",
-    "topics": [],
-    "tags": [],
-    "categories": [
-      "news"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "Community Input on ISE Selection Criteria: Survey Results",
-    "summarySource": "extractive",
-    "clusterId": "325151922fdbca61",
-    "lang": "en",
-    "license": null,
-    "attribution": "via IETF Blog"
-  },
-  {
     "id": "2b154ac3a4844817",
     "title": "Transform processor reaches v1",
     "url": "https://opentelemetry.io/blog/2026/transform-processor-v1/",
@@ -657,7 +629,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "RootViz source code and daily datasets now available",
+    "summary": "Guest Post: SIDN Labs has released the RootViz source code and daily datasets, giving researchers and network operators new ways to analyse DNS root server reachability and latency. The release also includes API access to aggregated measurement results.",
     "summarySource": "extractive",
     "clusterId": "f8df10fcfcd188a4",
     "lang": "en",
@@ -1169,6 +1141,34 @@
     "attribution": "via Splunk (Google News)"
   },
   {
+    "id": "33760d494624d5c6",
+    "title": "What South Korea’s PQC pilots could teach Asia Pacific operators about QUIC",
+    "url": "https://blog.apnic.net/2026/12/09/what-south-koreas-pqc-pilots-could-teach-asia-pacific-operators-about-quic/",
+    "canonicalUrl": "https://blog.apnic.net/2026/12/09/what-south-koreas-pqc-pilots-could-teach-asia-pacific-operators-about-quic",
+    "source": {
+      "id": "apnic-blog",
+      "name": "APNIC Blog",
+      "homepage": "https://blog.apnic.net"
+    },
+    "author": "Mayank Hete",
+    "publishedAt": "2026-12-09T03:34:01+00:00",
+    "fetchedAt": "2026-12-22T13:16:49+00:00",
+    "topics": [],
+    "tags": [],
+    "categories": [
+      "news"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "Guest Post: South Korea is testing post-quantum cryptography on live infrastructure, offering valuable lessons for network operators across the Asia Pacific region. For QUIC deployments, larger post-quantum handshakes could expose problems with load balancers, firewalls, and HTTP/3 that operators should start testing now.",
+    "summarySource": "extractive",
+    "clusterId": "33760d494624d5c6",
+    "lang": "en",
+    "license": null,
+    "attribution": "via APNIC Blog"
+  },
+  {
     "id": "bf1a41b6accdc7c5",
     "title": "Create and manage data models in Splunk Enterprise Security - Splunk",
     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPMzJGUC1sdjUzWkplV1RoWDdXWVloaTdSdU5CbzRDdTQ3X1pteGVpOE9taEp5d3EzWEplaXVfMy1yZ053NjM1OGNXeVp3Ql82TkxVM2ZtOHBqZFB4a1pCYlcxQ0xJSk5rSEN3cmI0Rkx6MDY1c1h4QlNKcHJvNzlLWmJXQzk4OVhqMDNFMDAzdkNpUmhuTlV4LVZuZXlNQld5QkZlU243U1lFdUVoS0RiVzBTb2F5bXB0V2ZVaTA3SnJOZmFzYXcwU0xKY01TQWV2cEVJXzdtUjlIZkZsRkFMZ0ctUTk4a0lDNkV2Zw?oc=5",
@@ -1230,6 +1230,39 @@
     "summary": "Capability reference for Splunk Enterprise Security - Splunk",
     "summarySource": "extractive",
     "clusterId": "1009f7a641c46042",
+    "lang": "en",
+    "license": null,
+    "attribution": "via Splunk (Google News)"
+  },
+  {
+    "id": "ea3d9c7474105343",
+    "title": "Splunk Enterprise Security Editions Cloud Capability Matrix - Splunk",
+    "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQUzRpbTlyN2tfTlF2c1JnUXVjQVByYlAzVWRLUEZxbFpzWWZBXzdwaU0yNVNSNzFRRk52eHUwWVF2Umd0aHNmSkExcVBqZnNuMGNGZXNGMWRqbk1aX1phcXY0bWtKY1RTRWxHOUhWanNJczh2Nkh0VTlxakU3dWpOVFV4azJMU0c5WmlyX1Y4WjZPQ2k0RExic19rVnhqNVhFaTdFUkZzQXVyYnFqQzZGX2k1WlBUVlpKVEZ2dUdfbDRvNkxaRkVyRDhPSDhTLTVSZHpnZlpaZXdFS2JNYzRkdlRNaG9WMDFtWU9TUmczQTlISEpNYTQzRDRQRXd0SHZjWWxkdlBld0paQm1pM2FnRUktTHhUNzg?oc=5",
+    "canonicalUrl": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQUzRpbTlyN2tfTlF2c1JnUXVjQVByYlAzVWRLUEZxbFpzWWZBXzdwaU0yNVNSNzFRRk52eHUwWVF2Umd0aHNmSkExcVBqZnNuMGNGZXNGMWRqbk1aX1phcXY0bWtKY1RTRWxHOUhWanNJczh2Nkh0VTlxakU3dWpOVFV4azJMU0c5WmlyX1Y4WjZPQ2k0RExic19rVnhqNVhFaTdFUkZzQXVyYnFqQzZGX2k1WlBUVlpKVEZ2dUdfbDRvNkxaRkVyRDhPSDhTLTVSZHpnZlpaZXdFS2JNYzRkdlRNaG9WMDFtWU9TUmczQTlISEpNYTQzRDRQRXd0SHZjWWxkdlBld0paQm1pM2FnRUktTHhUNzg?oc=5",
+    "source": {
+      "id": "gnews-splunk-features",
+      "name": "Splunk",
+      "homepage": "https://www.splunk.com/en_us/blog"
+    },
+    "author": null,
+    "publishedAt": "2026-12-09T00:09:28+00:00",
+    "fetchedAt": "2026-12-22T13:16:49+00:00",
+    "topics": [
+      "splunk"
+    ],
+    "tags": [
+      "enterprise-security"
+    ],
+    "categories": [
+      "product-release",
+      "security"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "Splunk Enterprise Security Editions Cloud Capability Matrix Splunk",
+    "summarySource": "extractive",
+    "clusterId": "ea3d9c7474105343",
     "lang": "en",
     "license": null,
     "attribution": "via Splunk (Google News)"
@@ -1396,7 +1429,7 @@
     "topics": [],
     "tags": [],
     "categories": [
-      "research"
+      "tutorial"
     ],
     "audiences": [
       "global"
@@ -1542,8 +1575,7 @@
       "enterprise-security"
     ],
     "categories": [
-      "product-release",
-      "security"
+      "tutorial"
     ],
     "audiences": [
       "global"
@@ -1730,6 +1762,34 @@
     "lang": "en",
     "license": null,
     "attribution": "via OpenTelemetry Blog"
+  },
+  {
+    "id": "fc43b0be7681aed6",
+    "title": "Why SPF or DKIM can pass while DMARC fails",
+    "url": "https://blog.apnic.net/2026/12/04/why-spf-or-dkim-can-pass-while-dmarc-fails/",
+    "canonicalUrl": "https://blog.apnic.net/2026/12/04/why-spf-or-dkim-can-pass-while-dmarc-fails",
+    "source": {
+      "id": "apnic-blog",
+      "name": "APNIC Blog",
+      "homepage": "https://blog.apnic.net"
+    },
+    "author": "Ramesh Choudhary",
+    "publishedAt": "2026-12-03T23:41:22+00:00",
+    "fetchedAt": "2026-12-22T13:16:49+00:00",
+    "topics": [],
+    "tags": [],
+    "categories": [
+      "tutorial"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "Guest Post: SPF and DKIM can both pass while DMARC fails because authentication alone is not enough. Here's how to troubleshoot the failure.",
+    "summarySource": "extractive",
+    "clusterId": "fc43b0be7681aed6",
+    "lang": "en",
+    "license": null,
+    "attribution": "via APNIC Blog"
   },
   {
     "id": "81b772761ea6f931",
@@ -2220,8 +2280,7 @@
     "topics": [],
     "tags": [],
     "categories": [
-      "security",
-      "outage"
+      "security"
     ],
     "audiences": [
       "global"
@@ -2460,7 +2519,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "OpenTelemetry Collector on Kubernetes: 12 Steps, 80 Min shattered.io",
+    "summary": "OpenTelemetry Collector on Kubernetes: 12 Steps, 80 Min - shattered.io",
     "summarySource": "extractive",
     "clusterId": "5e672593ca7d20ad",
     "lang": "en",
@@ -2705,6 +2764,35 @@
     "attribution": "via Splunk (Google News)"
   },
   {
+    "id": "e4e54bb494f75e94",
+    "title": "2027 Activity Plan published",
+    "url": "https://blog.apnic.net/2026/11/26/2027-activity-plan-published/",
+    "canonicalUrl": "https://blog.apnic.net/2026/11/26/2027-activity-plan-published",
+    "source": {
+      "id": "apnic-blog",
+      "name": "APNIC Blog",
+      "homepage": "https://blog.apnic.net"
+    },
+    "author": "Jia Rong Low",
+    "publishedAt": "2026-11-26T06:38:59+00:00",
+    "fetchedAt": "2026-12-22T13:16:49+00:00",
+    "topics": [],
+    "tags": [],
+    "categories": [
+      "product-release",
+      "standards"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "The 2027 APNIC Activity Plan is now available.",
+    "summarySource": "extractive",
+    "clusterId": "e4e54bb494f75e94",
+    "lang": "en",
+    "license": null,
+    "attribution": "via APNIC Blog"
+  },
+  {
     "id": "ed118398e6d6a3f3",
     "title": "Exploring Distributed Prometheus.rs: Horizontally Scalable Metrics in Rust",
     "url": "https://prometheus.io/blog/2026/11/26/exploring-horizontally-scalable-prometheus-in-rust/",
@@ -2798,6 +2886,34 @@
     "attribution": "via Splunk (Google News)"
   },
   {
+    "id": "b2444db8cb00572f",
+    "title": "The model inside the server: Network design for inference on a few GPU nodes",
+    "url": "https://blog.apnic.net/2026/11/25/the-model-inside-the-server-network-design-for-inference-on-a-few-gpu-nodes/",
+    "canonicalUrl": "https://blog.apnic.net/2026/11/25/the-model-inside-the-server-network-design-for-inference-on-a-few-gpu-nodes",
+    "source": {
+      "id": "apnic-blog",
+      "name": "APNIC Blog",
+      "homepage": "https://blog.apnic.net"
+    },
+    "author": "Sabina Anja",
+    "publishedAt": "2026-11-25T06:11:44+00:00",
+    "fetchedAt": "2026-12-22T13:16:49+00:00",
+    "topics": [],
+    "tags": [],
+    "categories": [
+      "news"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "Small AI inference deployments do not necessarily need the expensive network architecture of a large training cluster. When a model fits within each GPU server, existing data centre networks can often handle the workload with careful attention to uplinks, reverse proxies, model transfers, and QoS.",
+    "summarySource": "extractive",
+    "clusterId": "b2444db8cb00572f",
+    "lang": "en",
+    "license": null,
+    "attribution": "via APNIC Blog"
+  },
+  {
     "id": "93ccc28030e9e756",
     "title": "The intelligent workplace is taking shape. We’re building it ourselves.",
     "url": "https://blogs.cisco.com/networking/the-intelligent-workplace-is-taking-shape-were-building-it-ourselves/",
@@ -2824,6 +2940,34 @@
     "lang": "en",
     "license": null,
     "attribution": "via Cisco Networking Blog"
+  },
+  {
+    "id": "667fc3472e291a81",
+    "title": "Solar PV for Internet resilience (Part 3): Installing and operating your system",
+    "url": "https://blog.apnic.net/2026/11/24/solar-pv-for-internet-resilience-part-3-installing-and-operating-your-system/",
+    "canonicalUrl": "https://blog.apnic.net/2026/11/24/solar-pv-for-internet-resilience-part-3-installing-and-operating-your-system",
+    "source": {
+      "id": "apnic-blog",
+      "name": "APNIC Blog",
+      "homepage": "https://blog.apnic.net"
+    },
+    "author": "Ulrich Speidel",
+    "publishedAt": "2026-11-23T22:51:47+00:00",
+    "fetchedAt": "2026-12-22T13:16:49+00:00",
+    "topics": [],
+    "tags": [],
+    "categories": [
+      "news"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "Guest Post: Installation is only the beginning of a successful solar PV project. Careful commissioning, ongoing monitoring, and learning how your system behaves are essential to achieving long-term reliability and resilience.",
+    "summarySource": "extractive",
+    "clusterId": "667fc3472e291a81",
+    "lang": "en",
+    "license": null,
+    "attribution": "via APNIC Blog"
   },
   {
     "id": "64195d5006c97664",
@@ -3032,6 +3176,34 @@
     "lang": "en",
     "license": null,
     "attribution": "via AiThority (Google News)"
+  },
+  {
+    "id": "eadfc0c446c85b24",
+    "title": "The supply chain risk beneath our network services: Maybe it’s us",
+    "url": "https://blog.apnic.net/2026/11/23/the-supply-chain-risk-beneath-our-network-services-maybe-its-us/",
+    "canonicalUrl": "https://blog.apnic.net/2026/11/23/the-supply-chain-risk-beneath-our-network-services-maybe-its-us",
+    "source": {
+      "id": "apnic-blog",
+      "name": "APNIC Blog",
+      "homepage": "https://blog.apnic.net"
+    },
+    "author": "George Michaelson",
+    "publishedAt": "2026-11-23T05:39:14+00:00",
+    "fetchedAt": "2026-12-22T13:16:49+00:00",
+    "topics": [],
+    "tags": [],
+    "categories": [
+      "security"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "A vulnerability does not have to exist in BGP, DNS, or another application to put those services at risk. Vulnerabilities in the underlying network stack remind operators that dependencies they rarely think about can become part of their attack surface.",
+    "summarySource": "extractive",
+    "clusterId": "eadfc0c446c85b24",
+    "lang": "en",
+    "license": null,
+    "attribution": "via APNIC Blog"
   },
   {
     "id": "f93ea93941f60201",
@@ -4229,35 +4401,6 @@
     "lang": "en",
     "license": null,
     "attribution": "via OpenTelemetry Blog"
-  },
-  {
-    "id": "8b35539ca193ffe6",
-    "title": "What’s up with email at IETF 127",
-    "url": "http://www.ietf.org/blog/ietf127-email/",
-    "canonicalUrl": "https://www.ietf.org/blog/ietf127-email",
-    "source": {
-      "id": "ietf-blog",
-      "name": "IETF Blog",
-      "homepage": "https://www.ietf.org/blog"
-    },
-    "author": "John Levine",
-    "publishedAt": "2026-11-11T15:35:00+00:00",
-    "fetchedAt": "2026-12-21T23:57:13+00:00",
-    "topics": [],
-    "tags": [],
-    "categories": [
-      "product-release",
-      "standards"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "What’s up with email at IETF 127",
-    "summarySource": "extractive",
-    "clusterId": "8b35539ca193ffe6",
-    "lang": "en",
-    "license": null,
-    "attribution": "via IETF Blog"
   },
   {
     "id": "ff2baa5783a3aa29",
@@ -10839,8 +10982,7 @@
     "topics": [],
     "tags": [],
     "categories": [
-      "product-release",
-      "standards"
+      "product-release"
     ],
     "audiences": [
       "global"
@@ -11886,7 +12028,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "OpenTelemetry as an Enterprise Data Asset - Snowflake",
+    "summary": "OpenTelemetry as an Enterprise Data Asset Snowflake",
     "summarySource": "extractive",
     "clusterId": "36492ceb7be09970",
     "lang": "en",
