@@ -1,5 +1,38 @@
 [
   {
+    "id": "77a14c062b4017fb",
+    "title": "All Is Calm, Until the Queries Start: MySQL OpenTelemetry Meets Grafana - Oracle Blogs",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeDhNVFEyLW9QQTVIODlva2p3X0VJRFZ5ZjR2Y3ZGTXZQb2pnUU9yXy1MUkpMQkdMTXkyT3czYjcyMERobjR6VTJtWnNsNkl6YUlRMkFhRDdMalhlbDAtbmRTRUJqWXRhM2doNU9wckFYbDBablNpQm0zbm0wX2lXNnl5WEZaYmN2YzVxTmp5MlhtbGNyR2ZIMzFuc1E0UnVWTlE?oc=5",
+    "canonicalUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeDhNVFEyLW9QQTVIODlva2p3X0VJRFZ5ZjR2Y3ZGTXZQb2pnUU9yXy1MUkpMQkdMTXkyT3czYjcyMERobjR6VTJtWnNsNkl6YUlRMkFhRDdMalhlbDAtbmRTRUJqWXRhM2doNU9wckFYbDBablNpQm0zbm0wX2lXNnl5WEZaYmN2YzVxTmp5MlhtbGNyR2ZIMzFuc1E0UnVWTlE?oc=5",
+    "source": {
+      "id": "gnews-opentelemetry-network",
+      "name": "Oracle Blogs",
+      "homepage": "https://news.google.com/search?q=OpenTelemetry%20network"
+    },
+    "author": null,
+    "publishedAt": "2026-12-23T07:51:08+00:00",
+    "fetchedAt": "2026-12-23T12:56:48+00:00",
+    "topics": [
+      "network-observability"
+    ],
+    "tags": [
+      "grafana",
+      "opentelemetry"
+    ],
+    "categories": [
+      "news"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "All Is Calm, Until the Queries Start: MySQL OpenTelemetry Meets Grafana Oracle Blogs",
+    "summarySource": "extractive",
+    "clusterId": "77a14c062b4017fb",
+    "lang": "en",
+    "license": null,
+    "attribution": "via Oracle Blogs (Google News)"
+  },
+  {
     "id": "4797b5d605100688",
     "title": "Introducing Autonomous WAF: The attack is in the pattern",
     "url": "https://blog.cloudflare.com/autonomous-waf/",
@@ -140,7 +173,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Guest Post: When an AI model outgrows a single GPU server, adding a high-performance network isn’t necessarily the first step. Understanding how the model is split, measuring its performance, and scaling progressively can help you decide when standard Ethernet is enough and when RDMA becomes necessary.",
+    "summary": "When does a small GPU cluster need RDMA? RoCE on a single switch",
     "summarySource": "extractive",
     "clusterId": "7341ff51a0a72a3b",
     "lang": "en",
@@ -393,7 +426,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Precisely Ironstream Adds Copilot Support for Mainframe Operations and OpenTelemetry Output Windows Forum",
+    "summary": "Precisely Ironstream Adds Copilot Support for Mainframe Operations and OpenTelemetry Output - Windows Forum",
     "summarySource": "extractive",
     "clusterId": "e79f5eb3f13869f7",
     "lang": "en",
@@ -689,7 +722,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Guest Post: SIDN Labs has released the RootViz source code and daily datasets, giving researchers and network operators new ways to analyse DNS root server reachability and latency. The release also includes API access to aggregated measurement results.",
+    "summary": "RootViz source code and daily datasets now available",
     "summarySource": "extractive",
     "clusterId": "f8df10fcfcd188a4",
     "lang": "en",
@@ -720,7 +753,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Now Available: ES 8.9 - How to Use It for Agentic Investigation and Response Splunk Community",
+    "summary": "Now Available: ES 8.9 - How to Use It for Agentic Investigation and Response - Splunk Community",
     "summarySource": "extractive",
     "clusterId": "3c59c421cc02b69e",
     "lang": "en",
@@ -1221,7 +1254,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Guest Post: South Korea is testing post-quantum cryptography on live infrastructure, offering valuable lessons for network operators across the Asia Pacific region. For QUIC deployments, larger post-quantum handshakes could expose problems with load balancers, firewalls, and HTTP/3 that operators should start testing now.",
+    "summary": "What South Korea’s PQC pilots could teach Asia Pacific operators about QUIC",
     "summarySource": "extractive",
     "clusterId": "33760d494624d5c6",
     "lang": "en",
@@ -1489,7 +1522,7 @@
     "topics": [],
     "tags": [],
     "categories": [
-      "research"
+      "tutorial"
     ],
     "audiences": [
       "global"
@@ -1635,8 +1668,7 @@
       "enterprise-security"
     ],
     "categories": [
-      "product-release",
-      "security"
+      "tutorial"
     ],
     "audiences": [
       "global"
@@ -1845,7 +1877,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Guest Post: SPF and DKIM can both pass while DMARC fails because authentication alone is not enough. Here's how to troubleshoot the failure.",
+    "summary": "Why SPF or DKIM can pass while DMARC fails",
     "summarySource": "extractive",
     "clusterId": "fc43b0be7681aed6",
     "lang": "en",
@@ -2341,8 +2373,7 @@
     "topics": [],
     "tags": [],
     "categories": [
-      "security",
-      "outage"
+      "security"
     ],
     "audiences": [
       "global"
@@ -2843,7 +2874,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "The 2027 APNIC Activity Plan is now available.",
+    "summary": "2027 Activity Plan published",
     "summarySource": "extractive",
     "clusterId": "e4e54bb494f75e94",
     "lang": "en",
@@ -2962,7 +2993,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Small AI inference deployments do not necessarily need the expensive network architecture of a large training cluster. When a model fits within each GPU server, existing data centre networks can often handle the workload with careful attention to uplinks, reverse proxies, model transfers, and QoS.",
+    "summary": "The model inside the server: Network design for inference on a few GPU nodes",
     "summarySource": "extractive",
     "clusterId": "b2444db8cb00572f",
     "lang": "en",
@@ -3018,7 +3049,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Guest Post: Installation is only the beginning of a successful solar PV project. Careful commissioning, ongoing monitoring, and learning how your system behaves are essential to achieving long-term reliability and resilience.",
+    "summary": "Solar PV for Internet resilience (Part 3): Installing and operating your system",
     "summarySource": "extractive",
     "clusterId": "667fc3472e291a81",
     "lang": "en",
@@ -3254,7 +3285,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "A vulnerability does not have to exist in BGP, DNS, or another application to put those services at risk. Vulnerabilities in the underlying network stack remind operators that dependencies they rarely think about can become part of their attack surface.",
+    "summary": "The supply chain risk beneath our network services: Maybe it’s us",
     "summarySource": "extractive",
     "clusterId": "eadfc0c446c85b24",
     "lang": "en",
@@ -3457,7 +3488,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Quick Reference for SPL2 | Splunk Enterprise, Splunk Cloud Platform (last updated 2026-11-19T21:46:38.619Z) Splunk",
+    "summary": "Quick Reference for SPL2 | Splunk Enterprise, Splunk Cloud Platform (last updated 2026-11-19T21:46:38.619Z) - Splunk",
     "summarySource": "extractive",
     "clusterId": "776f5ce51945a1b4",
     "lang": "en",
@@ -7701,7 +7732,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Introducing the Gigamon Network Observability App: Network-Derived Metadata Built on Cribl’s AI Platform for Telemetry - Security Boulevard",
+    "summary": "Introducing the Gigamon Network Observability App: Network-Derived Metadata Built on Cribl’s AI Platform for Telemetry Security Boulevard",
     "summarySource": "extractive",
     "clusterId": "96733258649e042a",
     "lang": "en",
@@ -9119,7 +9150,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Cloudflare Traces Turns the Proxy Layer into OpenTelemetry Spans, with New Volume-Based Pricing infoq.com",
+    "summary": "Cloudflare Traces Turns the Proxy Layer into OpenTelemetry Spans, with New Volume-Based Pricing - infoq.com",
     "summarySource": "extractive",
     "clusterId": "fa34cabdbb0ecda9",
     "lang": "en",
