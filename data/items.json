@@ -203,7 +203,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Guest Post: When an AI model outgrows a single GPU server, adding a high-performance network isn’t necessarily the first step. Understanding how the model is split, measuring its performance, and scaling progressively can help you decide when standard Ethernet is enough and when RDMA becomes necessary.",
+    "summary": "When does a small GPU cluster need RDMA? RoCE on a single switch",
     "summarySource": "extractive",
     "clusterId": "7341ff51a0a72a3b",
     "lang": "en",
@@ -630,7 +630,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "The Internet Architecture Board (IAB) has published the results of its survey to gather community input on the selection criteria for a future Independent Submissions Editor (ISE). The findings highlight the importance respondents place on high-quality publications and a transparent review process for the Independent Stream, as well as technical competence and decision communication among the capabilities expected of an ISE. Core expectations are broadly consistent across respondent groups.",
+    "summary": "Community Input on ISE Selection Criteria: Survey Results",
     "summarySource": "extractive",
     "clusterId": "325151922fdbca61",
     "lang": "en",
@@ -780,7 +780,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Guest Post: SIDN Labs has released the RootViz source code and daily datasets, giving researchers and network operators new ways to analyse DNS root server reachability and latency. The release also includes API access to aggregated measurement results.",
+    "summary": "RootViz source code and daily datasets now available",
     "summarySource": "extractive",
     "clusterId": "f8df10fcfcd188a4",
     "lang": "en",
@@ -1245,7 +1245,7 @@
     "fetchedAt": "2026-05-31T10:48:25+00:00",
     "topics": [],
     "tags": [],
-    "summary": "2026 network outage report and internet health check Network World",
+    "summary": "2026 network outage report and internet health check - Network World",
     "summarySource": "extractive",
     "clusterId": "b371ae0584668e9d",
     "lang": "en",
@@ -1312,7 +1312,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Guest Post: South Korea is testing post-quantum cryptography on live infrastructure, offering valuable lessons for network operators across the Asia Pacific region. For QUIC deployments, larger post-quantum handshakes could expose problems with load balancers, firewalls, and HTTP/3 that operators should start testing now.",
+    "summary": "What South Korea’s PQC pilots could teach Asia Pacific operators about QUIC",
     "summarySource": "extractive",
     "clusterId": "33760d494624d5c6",
     "lang": "en",
@@ -1580,7 +1580,7 @@
     "topics": [],
     "tags": [],
     "categories": [
-      "research"
+      "tutorial"
     ],
     "audiences": [
       "global"
@@ -1701,7 +1701,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "AI SOC Tools Compared: 5 SIEMs, AlertZero in Preview shattered.io",
+    "summary": "AI SOC Tools Compared: 5 SIEMs, AlertZero in Preview - shattered.io",
     "summarySource": "extractive",
     "clusterId": "1a6707f4e8662ff9",
     "lang": "en",
@@ -1726,8 +1726,7 @@
       "enterprise-security"
     ],
     "categories": [
-      "product-release",
-      "security"
+      "tutorial"
     ],
     "audiences": [
       "global"
@@ -1768,6 +1767,36 @@
     "lang": "en",
     "license": null,
     "attribution": "via Cisco Blogs — Splunk"
+  },
+  {
+    "id": "346e998242067093",
+    "title": "Which Splunk AI capability should you start with? A new guide from Splunk Lantern - Splunk Community",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTGJlVGtPY0J2WFBGeXlDNEtCTWxwMnpER0hJOWh1MlpWV1hKUzhiUU16Q1d0emZjcHo5cGhPb1A5ZVk2ek1URm5GYjY1ZjBIZWctT250ZjdaWWI5dzFXSGZRT2FEYTNEb19LRXJ2T0wyNFpPUHZ1Rk1vZ01OYUl1allHdks2U2lDZ2tOY2hFNEFHeUNwQVNDTmNWeVhkWjJhZWFUVkxVX1c4SW03bUZhMWxOeHdLY3dETUE0?oc=5",
+    "canonicalUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTGJlVGtPY0J2WFBGeXlDNEtCTWxwMnpER0hJOWh1MlpWV1hKUzhiUU16Q1d0emZjcHo5cGhPb1A5ZVk2ek1URm5GYjY1ZjBIZWctT250ZjdaWWI5dzFXSGZRT2FEYTNEb19LRXJ2T0wyNFpPUHZ1Rk1vZ01OYUl1allHdks2U2lDZ2tOY2hFNEFHeUNwQVNDTmNWeVhkWjJhZWFUVkxVX1c4SW03bUZhMWxOeHdLY3dETUE0?oc=5",
+    "source": {
+      "id": "gnews-splunk-features",
+      "name": "Splunk Community",
+      "homepage": "https://www.splunk.com/en_us/blog"
+    },
+    "author": null,
+    "publishedAt": "2026-12-07T08:19:48+00:00",
+    "fetchedAt": "2026-12-24T13:01:29+00:00",
+    "topics": [
+      "splunk"
+    ],
+    "tags": [],
+    "categories": [
+      "news"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "Which Splunk AI capability should you start with? A new guide from Splunk Lantern Splunk Community",
+    "summarySource": "extractive",
+    "clusterId": "346e998242067093",
+    "lang": "en",
+    "license": null,
+    "attribution": "via Splunk Community (Google News)"
   },
   {
     "id": "c9ef42a9f95ee3ee",
@@ -1936,7 +1965,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Guest Post: SPF and DKIM can both pass while DMARC fails because authentication alone is not enough. Here's how to troubleshoot the failure.",
+    "summary": "Why SPF or DKIM can pass while DMARC fails",
     "summarySource": "extractive",
     "clusterId": "fc43b0be7681aed6",
     "lang": "en",
@@ -2430,8 +2459,7 @@
     "topics": [],
     "tags": [],
     "categories": [
-      "security",
-      "outage"
+      "security"
     ],
     "audiences": [
       "global"
@@ -2932,7 +2960,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "The 2027 APNIC Activity Plan is now available.",
+    "summary": "2027 Activity Plan published",
     "summarySource": "extractive",
     "clusterId": "e4e54bb494f75e94",
     "lang": "en",
@@ -3051,7 +3079,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Small AI inference deployments do not necessarily need the expensive network architecture of a large training cluster. When a model fits within each GPU server, existing data centre networks can often handle the workload with careful attention to uplinks, reverse proxies, model transfers, and QoS.",
+    "summary": "The model inside the server: Network design for inference on a few GPU nodes",
     "summarySource": "extractive",
     "clusterId": "b2444db8cb00572f",
     "lang": "en",
@@ -3107,7 +3135,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Guest Post: Installation is only the beginning of a successful solar PV project. Careful commissioning, ongoing monitoring, and learning how your system behaves are essential to achieving long-term reliability and resilience.",
+    "summary": "Solar PV for Internet resilience (Part 3): Installing and operating your system",
     "summarySource": "extractive",
     "clusterId": "667fc3472e291a81",
     "lang": "en",
@@ -3343,7 +3371,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "A vulnerability does not have to exist in BGP, DNS, or another application to put those services at risk. Vulnerabilities in the underlying network stack remind operators that dependencies they rarely think about can become part of their attack surface.",
+    "summary": "The supply chain risk beneath our network services: Maybe it’s us",
     "summarySource": "extractive",
     "clusterId": "eadfc0c446c85b24",
     "lang": "en",
@@ -3599,8 +3627,7 @@
     "publishedAt": "2026-11-19T08:00:00+00:00",
     "fetchedAt": "2026-11-22T23:03:01+00:00",
     "topics": [
-      "splunk",
-      "cisco-data-fabric"
+      "splunk"
     ],
     "tags": [],
     "categories": [
@@ -3609,7 +3636,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Splunk Patches Critical 9.9 RCE and Authentication Bypass Vulnerabilities in SOAR and Enterprise CyberSecurityNews",
+    "summary": "Splunk Patches Critical 9.9 RCE and Authentication Bypass Vulnerabilities in SOAR and Enterprise - CyberSecurityNews",
     "summarySource": "extractive",
     "clusterId": "48bd66b1d449d182",
     "lang": "en",
@@ -4110,7 +4137,6 @@
     "publishedAt": "2026-11-17T08:00:00+00:00",
     "fetchedAt": "2026-11-12T23:02:20+00:00",
     "topics": [
-      "cisco-data-fabric",
       "network-observability"
     ],
     "tags": [
@@ -4122,7 +4148,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Microsoft Outlook Outage Analysis: November 12–13, 2026 ThousandEyes",
+    "summary": "Microsoft Outlook Outage Analysis: November 12–13, 2026 - ThousandEyes",
     "summarySource": "extractive",
     "clusterId": "59405bbcefdbad93",
     "lang": "en",
@@ -4443,7 +4469,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "In October, the Internet Architecture Board (IAB) held a two-day workshop in Prague with people who are deploying post-quantum authentication. These are the first impressions from the co-chairs, ahead of the full workshop report.",
+    "summary": "Post-Quantum Authentication: Lessons from Prague",
     "summarySource": "extractive",
     "clusterId": "1aef6accfcf4dfbd",
     "lang": "en",
@@ -4569,7 +4595,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Email is the oldest widely used application on the Internet, but it continues to evolve. At IETF 127 four working groups will meet to improve the security and usability of mail, and two Birds-of-a-Feather sessions propose improvements in mail operations and the way users sign up for mail subscriptions.",
+    "summary": "What’s up with email at IETF 127",
     "summarySource": "extractive",
     "clusterId": "8b35539ca193ffe6",
     "lang": "en",
@@ -4862,7 +4888,7 @@
     ],
     "summary": "Agentic AI demands a stronger, more assured network foundation",
     "summarySource": "extractive",
-    "clusterId": "8263c10413758b80",
+    "clusterId": "d971fd36a174025e",
     "lang": "en",
     "license": null,
     "attribution": "via Cisco Networking Blog"
@@ -5210,7 +5236,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Kubernetes Gateway API on Cilium: 12 Steps, 90 Min [2026] shattered.io",
+    "summary": "Kubernetes Gateway API on Cilium: 12 Steps, 90 Min [2026] - shattered.io",
     "summarySource": "extractive",
     "clusterId": "19bacdcdf881dd78",
     "lang": "en",
@@ -6164,7 +6190,6 @@
     "publishedAt": "2026-10-29T07:00:00+00:00",
     "fetchedAt": "2026-10-29T22:15:38+00:00",
     "topics": [
-      "cisco-data-fabric",
       "network-observability"
     ],
     "tags": [
@@ -6176,7 +6201,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Cisco ThousandEyes brings improved BGP visibility to enterprise networks SDxCentral",
+    "summary": "Cisco ThousandEyes brings improved BGP visibility to enterprise networks - SDxCentral",
     "summarySource": "extractive",
     "clusterId": "8f3630ba95cbf174",
     "lang": "en",
@@ -7725,7 +7750,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Cilium 1.20 Expands Gateway API and Opens eBPF Datapath for Kubernetes infoq.com",
+    "summary": "Cilium 1.20 Expands Gateway API and Opens eBPF Datapath for Kubernetes - infoq.com",
     "summarySource": "extractive",
     "clusterId": "627fdae9bca0196f",
     "lang": "en",
@@ -8198,7 +8223,6 @@
     "publishedAt": "2026-10-20T07:00:00+00:00",
     "fetchedAt": "2026-10-21T21:05:15+00:00",
     "topics": [
-      "cisco-data-fabric",
       "network-observability"
     ],
     "tags": [
@@ -8210,7 +8234,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Google Cloud Outage Analysis: October 20, 2026 ThousandEyes",
+    "summary": "Google Cloud Outage Analysis: October 20, 2026 - ThousandEyes",
     "summarySource": "extractive",
     "clusterId": "1d095e2a1b55c366",
     "lang": "en",
@@ -9461,8 +9485,7 @@
     "publishedAt": "2026-10-09T07:00:00+00:00",
     "fetchedAt": "2026-10-10T03:42:13+00:00",
     "topics": [
-      "splunk",
-      "cisco-data-fabric"
+      "splunk"
     ],
     "tags": [],
     "categories": [
@@ -9471,7 +9494,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Splunk Enterprise Patroni REST API Has Unauthenticated OS Command Execution That Ships Without Authentication Forkast News",
+    "summary": "Splunk Enterprise Patroni REST API Has Unauthenticated OS Command Execution That Ships Without Authentication - Forkast News",
     "summarySource": "extractive",
     "clusterId": "2641d461cd550b48",
     "lang": "en",
@@ -9871,7 +9894,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "When the Observability Layer Becomes the Attack Surface — Splunk’s MCP Server and the Protocol Vulnerability Nobody Patched forkast.news",
+    "summary": "When the Observability Layer Becomes the Attack Surface — Splunk’s MCP Server and the Protocol Vulnerability Nobody Patched - forkast.news",
     "summarySource": "extractive",
     "clusterId": "884110a51418e95f",
     "lang": "en",
@@ -9892,8 +9915,7 @@
     "publishedAt": "2026-10-08T07:00:00+00:00",
     "fetchedAt": "2026-10-08T12:35:13+00:00",
     "topics": [
-      "splunk",
-      "cisco-data-fabric"
+      "splunk"
     ],
     "tags": [],
     "categories": [
@@ -9902,7 +9924,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Splunk Patches Critical 9.8 Flaw Allowing Unauthenticated Remote Command Execution CyberSecurityNews",
+    "summary": "Splunk Patches Critical 9.8 Flaw Allowing Unauthenticated Remote Command Execution - CyberSecurityNews",
     "summarySource": "extractive",
     "clusterId": "a0a53e15519d15f8",
     "lang": "en",
@@ -9923,8 +9945,7 @@
     "publishedAt": "2026-10-08T07:00:00+00:00",
     "fetchedAt": "2026-10-08T12:35:13+00:00",
     "topics": [
-      "splunk",
-      "cisco-data-fabric"
+      "splunk"
     ],
     "tags": [],
     "categories": [
@@ -9934,7 +9955,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Critical Splunk Enterprise Vulnerability Lets Unauthenticated Attackers Execute OS Commands GBHackers News",
+    "summary": "Critical Splunk Enterprise Vulnerability Lets Unauthenticated Attackers Execute OS Commands - GBHackers News",
     "summarySource": "extractive",
     "clusterId": "4b59429c4548e3e9",
     "lang": "en",
@@ -9955,8 +9976,7 @@
     "publishedAt": "2026-10-08T07:00:00+00:00",
     "fetchedAt": "2026-10-08T12:35:13+00:00",
     "topics": [
-      "splunk",
-      "cisco-data-fabric"
+      "splunk"
     ],
     "tags": [],
     "categories": [
@@ -9966,7 +9986,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Critical Splunk Enterprise Vulnerability Lets Unauthenticated Attackers Execute OS Commands Cyber Press",
+    "summary": "Critical Splunk Enterprise Vulnerability Lets Unauthenticated Attackers Execute OS Commands - Cyber Press",
     "summarySource": "extractive",
     "clusterId": "4b59429c4548e3e9",
     "lang": "en",
@@ -11161,7 +11181,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "New features implemented on RFC-Editor.org aim to make the site more useful and engaging for RFC consumers.",
+    "summary": "New features for RFC-Editor.org",
     "summarySource": "extractive",
     "clusterId": "6f18b5af74c74b5a",
     "lang": "en",
@@ -12223,7 +12243,6 @@
     "publishedAt": "2026-09-29T02:48:29+00:00",
     "fetchedAt": "2026-10-05T13:13:07+00:00",
     "topics": [
-      "cisco-data-fabric",
       "network-observability"
     ],
     "tags": [
@@ -12235,7 +12254,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "ThousandEyes Kubernetes Agent ThousandEyes",
+    "summary": "ThousandEyes Kubernetes Agent - ThousandEyes",
     "summarySource": "extractive",
     "clusterId": "983fcafd693ba67d",
     "lang": "en",
@@ -12783,7 +12802,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "OpenTelemetry and Prometheus interoperability improves for cloud-native teams - TechGig",
+    "summary": "OpenTelemetry and Prometheus interoperability improves for cloud-native teams TechGig",
     "summarySource": "extractive",
     "clusterId": "9b808808aa1485f0",
     "lang": "en",
@@ -12817,126 +12836,6 @@
     "lang": "en",
     "license": null,
     "attribution": "via Cisco Networking Blog"
-  },
-  {
-    "id": "b3c4883870e49b83",
-    "title": "Agents can now set up your website’s security with Turnstile Spin",
-    "url": "https://blog.cloudflare.com/turnstile-spin/",
-    "canonicalUrl": "https://blog.cloudflare.com/turnstile-spin",
-    "source": {
-      "id": "cloudflare-blog",
-      "name": "Cloudflare Blog",
-      "homepage": "https://blog.cloudflare.com"
-    },
-    "author": "Jules Lemee",
-    "publishedAt": "2026-09-25T13:00:00+00:00",
-    "fetchedAt": "2026-09-25T16:16:12+00:00",
-    "topics": [],
-    "tags": [],
-    "categories": [
-      "tutorial"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "Agents can now set up your website’s security with Turnstile Spin",
-    "summarySource": "extractive",
-    "clusterId": "b3c4883870e49b83",
-    "lang": "en",
-    "license": null,
-    "attribution": "via Cloudflare Blog"
-  },
-  {
-    "id": "ce2a45e91600c04e",
-    "title": "AS/IXP Traffic Observability: From Flows to AI-Assisted Root-Cause Analysis",
-    "url": "https://ntop.org/as-ixp-traffic-observability-from-flows-to-ai-assisted-root-cause-analysis/",
-    "canonicalUrl": "https://ntop.org/as-ixp-traffic-observability-from-flows-to-ai-assisted-root-cause-analysis",
-    "source": {
-      "id": "ntop-blog",
-      "name": "ntop Blog",
-      "homepage": "https://www.ntop.org/blog"
-    },
-    "author": "admin",
-    "publishedAt": "2026-09-25T12:53:44+00:00",
-    "fetchedAt": "2026-11-03T22:44:56+00:00",
-    "topics": [],
-    "tags": [
-      "ntopng"
-    ],
-    "categories": [
-      "tutorial"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "AS/IXP Traffic Observability: From Flows to AI-Assisted Root-Cause Analysis",
-    "summarySource": "extractive",
-    "clusterId": "797fb8839f4af38d",
-    "lang": "en",
-    "license": null,
-    "attribution": "via ntop Blog"
-  },
-  {
-    "id": "797fb8839f4af38d",
-    "title": "AS/IXP Traffic Observability: From Flows to AI-Assisted Root-Cause Analysis",
-    "url": "https://www.ntop.org/as-ixp-traffic-observability-from-flows-to-ai-assisted-root-cause-analysis/",
-    "canonicalUrl": "https://www.ntop.org/as-ixp-traffic-observability-from-flows-to-ai-assisted-root-cause-analysis",
-    "source": {
-      "id": "ntop-blog",
-      "name": "ntop Blog",
-      "homepage": "https://www.ntop.org/blog"
-    },
-    "author": "admin",
-    "publishedAt": "2026-09-25T12:53:44+00:00",
-    "fetchedAt": "2026-09-25T16:16:12+00:00",
-    "topics": [],
-    "tags": [
-      "ntopng"
-    ],
-    "categories": [
-      "tutorial"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "AS/IXP Traffic Observability: From Flows to AI-Assisted Root-Cause Analysis",
-    "summarySource": "extractive",
-    "clusterId": "797fb8839f4af38d",
-    "lang": "en",
-    "license": null,
-    "attribution": "via ntop Blog"
-  },
-  {
-    "id": "ab9b4c651cddf2eb",
-    "title": "Exploring the OpenTelemetry Instrumentation Ecosystem",
-    "url": "https://opentelemetry.io/blog/2026/exploring-instrumentation-ecosystem/",
-    "canonicalUrl": "https://opentelemetry.io/blog/2026/exploring-instrumentation-ecosystem",
-    "source": {
-      "id": "opentelemetry-blog",
-      "name": "OpenTelemetry Blog",
-      "homepage": "https://opentelemetry.io/blog"
-    },
-    "author": null,
-    "publishedAt": "2026-09-25T11:24:23+00:00",
-    "fetchedAt": "2026-09-25T16:16:12+00:00",
-    "topics": [
-      "network-observability"
-    ],
-    "tags": [
-      "opentelemetry"
-    ],
-    "categories": [
-      "tutorial"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "Exploring the OpenTelemetry Instrumentation Ecosystem",
-    "summarySource": "extractive",
-    "clusterId": "ab9b4c651cddf2eb",
-    "lang": "en",
-    "license": null,
-    "attribution": "via OpenTelemetry Blog"
   },
   {
     "id": "6ae37150f8034b95",
