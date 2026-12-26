@@ -55,7 +55,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "All Is Calm, Until the Queries Start: MySQL OpenTelemetry Meets Grafana - Oracle Blogs",
+    "summary": "All Is Calm, Until the Queries Start: MySQL OpenTelemetry Meets Grafana Oracle Blogs",
     "summarySource": "extractive",
     "clusterId": "77a14c062b4017fb",
     "lang": "en",
@@ -233,7 +233,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "MCP Server release notes - Splunk",
+    "summary": "MCP Server release notes Splunk",
     "summarySource": "extractive",
     "clusterId": "0de63ac87b808a57",
     "lang": "en",
@@ -380,11 +380,11 @@
       "splunk"
     ],
     "tags": [
-      "10.4",
-      "dashboard-studio",
-      "federated-search",
+      "splunk-enterprise",
       "splunk-cloud",
-      "splunk-enterprise"
+      "10.4",
+      "federated-search",
+      "dashboard-studio"
     ],
     "categories": [
       "product-release"
@@ -1256,7 +1256,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Overview of threat intelligence in Splunk Enterprise Security - Splunk",
+    "summary": "Overview of threat intelligence in Splunk Enterprise Security Splunk",
     "summarySource": "extractive",
     "clusterId": "09f22d91dcb2e4d7",
     "lang": "en",
@@ -1289,7 +1289,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Create and manage data models in Splunk Enterprise Security - Splunk",
+    "summary": "Create and manage data models in Splunk Enterprise Security Splunk",
     "summarySource": "extractive",
     "clusterId": "bf1a41b6accdc7c5",
     "lang": "en",
@@ -1524,7 +1524,7 @@
     "topics": [],
     "tags": [],
     "categories": [
-      "research"
+      "tutorial"
     ],
     "audiences": [
       "global"
@@ -1617,7 +1617,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Private App Release Manager for Splunk - Splunkbase",
+    "summary": "Private App Release Manager for Splunk Splunkbase",
     "summarySource": "extractive",
     "clusterId": "60ad54ddb92b5f00",
     "lang": "en",
@@ -1670,8 +1670,7 @@
       "enterprise-security"
     ],
     "categories": [
-      "product-release",
-      "security"
+      "tutorial"
     ],
     "audiences": [
       "global"
@@ -1942,7 +1941,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Azure Monitor Pipeline Adds Managed OpenTelemetry Collection for Hybrid and Edge in Public Preview - Windows Forum",
+    "summary": "Azure Monitor Pipeline Adds Managed OpenTelemetry Collection for Hybrid and Edge in Public Preview Windows Forum",
     "summarySource": "extractive",
     "clusterId": "2daf101270818382",
     "lang": "en",
@@ -2376,8 +2375,7 @@
     "topics": [],
     "tags": [],
     "categories": [
-      "security",
-      "outage"
+      "security"
     ],
     "audiences": [
       "global"
@@ -2582,7 +2580,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Cloud Connect 2.0 Brings Agentic Workflows to Splunk Enterprise - Splunk",
+    "summary": "Cloud Connect 2.0 Brings Agentic Workflows to Splunk Enterprise Splunk",
     "summarySource": "extractive",
     "clusterId": "efb4dd7bb6e76207",
     "lang": "en",
@@ -3278,7 +3276,7 @@
       "homepage": "https://news.google.com/search?q=Splunk%20Enterprise%20Security"
     },
     "author": null,
-    "publishedAt": "2026-11-20T08:30:00+00:00",
+    "publishedAt": "2026-11-20T08:50:31+00:00",
     "fetchedAt": "2026-11-20T23:32:02+00:00",
     "topics": [
       "splunk"
@@ -3411,7 +3409,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Monitor Valkey clusters with OpenTelemetry metrics in Amazon ElastiCache - Amazon Web Services",
+    "summary": "Monitor Valkey clusters with OpenTelemetry metrics in Amazon ElastiCache Amazon Web Services",
     "summarySource": "extractive",
     "clusterId": "56ac863aeb02d60f",
     "lang": "en",
@@ -4986,7 +4984,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Introduction to Getting Data In | Splunk Cloud Platform (last updated 2026-11-07T15:06:00.442Z) - Splunk",
+    "summary": "Introduction to Getting Data In | Splunk Cloud Platform (last updated 2026-11-07T15:06:00.442Z) Splunk",
     "summarySource": "extractive",
     "clusterId": "2c68808f33945c5f",
     "lang": "en",
@@ -7981,7 +7979,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Dataminr CTTI for Splunk Enterprise and Splunk Cloud - Splunkbase",
+    "summary": "Dataminr CTTI for Splunk Enterprise and Splunk Cloud Splunkbase",
     "summarySource": "extractive",
     "clusterId": "5e3fcf83747e3fd7",
     "lang": "en",
@@ -8278,7 +8276,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Troubleshooting MySQL with OpenTelemetry Metrics - Oracle Blogs",
+    "summary": "Troubleshooting MySQL with OpenTelemetry Metrics Oracle Blogs",
     "summarySource": "extractive",
     "clusterId": "33d9d9319238afe7",
     "lang": "en",
@@ -8640,6 +8638,36 @@
     "attribution": "via VMblog (Google News)"
   },
   {
+    "id": "4f398ea0df833203",
+    "title": "Troubleshoot Splunk AI Assistant | Splunk Enterprise, Splunk Cloud Platform (last updated 2026-10-15T00:28:12.903Z) - Splunk",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWWxqMEcxOVFnaWdHZWFPZmVJd0xHekU4TzM1TXNwWTl4SDFtTHhLYlRBdW5XVnlKclhiOGU2OUFwNXFkaXJsVC1FM3J5a3JlekFRc0h6eFIyelFVallZc0N3MEx0ZEhia2NzM1dSaFZaVDdiU2xLWTYtZVZJU3dIaDdrUUFRZTJuZ2JJMVlGLTdrUlZIZWZPUk9HWWRNeUIxWFhrZHdJM0xlUzF6ekt3bDhrUm80Q1BMRmVIZVFMYjA3Z09sVlUtNXltYW1HRFg2QTVNTg?oc=5",
+    "canonicalUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWWxqMEcxOVFnaWdHZWFPZmVJd0xHekU4TzM1TXNwWTl4SDFtTHhLYlRBdW5XVnlKclhiOGU2OUFwNXFkaXJsVC1FM3J5a3JlekFRc0h6eFIyelFVallZc0N3MEx0ZEhia2NzM1dSaFZaVDdiU2xLWTYtZVZJU3dIaDdrUUFRZTJuZ2JJMVlGLTdrUlZIZWZPUk9HWWRNeUIxWFhrZHdJM0xlUzF6ekt3bDhrUm80Q1BMRmVIZVFMYjA3Z09sVlUtNXltYW1HRFg2QTVNTg?oc=5",
+    "source": {
+      "id": "gnews-splunk-blog",
+      "name": "Splunk",
+      "homepage": "https://www.splunk.com/en_us/blog"
+    },
+    "author": null,
+    "publishedAt": "2026-10-15T07:00:00+00:00",
+    "fetchedAt": "2026-12-26T12:13:16+00:00",
+    "topics": [
+      "splunk"
+    ],
+    "tags": [],
+    "categories": [
+      "product-release"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "Troubleshoot Splunk AI Assistant | Splunk Enterprise, Splunk Cloud Platform (last updated 2026-10-15T00:28:12.903Z) Splunk",
+    "summarySource": "extractive",
+    "clusterId": "4f398ea0df833203",
+    "lang": "en",
+    "license": null,
+    "attribution": "via Splunk (Google News)"
+  },
+  {
     "id": "d99ce6561eba5656",
     "title": "Yandex outage: Data shows that instead of going dark, malicious bots went on the move",
     "url": "https://blog.cloudflare.com/yandex-outage/",
@@ -8823,7 +8851,8 @@
     "publishedAt": "2026-10-13T07:00:00+00:00",
     "fetchedAt": "2026-10-14T10:57:42+00:00",
     "topics": [
-      "splunk"
+      "splunk",
+      "cisco-data-fabric"
     ],
     "tags": [],
     "categories": [
@@ -8832,7 +8861,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Warning: Multiple Vulnerabilities in Splunk Enterprise including critical RCE, Patch Immediately! - CCB Belgium",
+    "summary": "Warning: Multiple Vulnerabilities in Splunk Enterprise including critical RCE, Patch Immediately! CCB Belgium",
     "summarySource": "extractive",
     "clusterId": "b82b48ea6c29de92",
     "lang": "en",
@@ -10142,7 +10171,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Nevion Announces Providius NVRT Integration with eMerge Switches for Expanded Broadcast Network Observability - Sony UK",
+    "summary": "Nevion Announces Providius NVRT Integration with eMerge Switches for Expanded Broadcast Network Observability Sony UK",
     "summarySource": "extractive",
     "clusterId": "429a9b46a61841a3",
     "lang": "en",
@@ -10936,7 +10965,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Limitations | Splunk Cloud Platform, Splunk Enterprise (last updated 2026-10-01T18:02:06.805Z) - Splunk",
+    "summary": "Limitations | Splunk Cloud Platform, Splunk Enterprise (last updated 2026-10-01T18:02:06.805Z) Splunk",
     "summarySource": "extractive",
     "clusterId": "b30390597f415534",
     "lang": "en",
@@ -11664,7 +11693,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Splunk Enterprise Security 8.7: Bringing Trusted Autonomy to the SOC - Splunk",
+    "summary": "Splunk Enterprise Security 8.7: Bringing Trusted Autonomy to the SOC Splunk",
     "summarySource": "extractive",
     "clusterId": "0235afd6de838def",
     "lang": "en",
