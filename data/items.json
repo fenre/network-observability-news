@@ -203,7 +203,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Guest Post: When an AI model outgrows a single GPU server, adding a high-performance network isn’t necessarily the first step. Understanding how the model is split, measuring its performance, and scaling progressively can help you decide when standard Ethernet is enough and when RDMA becomes necessary.",
+    "summary": "When does a small GPU cluster need RDMA? RoCE on a single switch",
     "summarySource": "extractive",
     "clusterId": "7341ff51a0a72a3b",
     "lang": "en",
@@ -752,7 +752,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Guest Post: SIDN Labs has released the RootViz source code and daily datasets, giving researchers and network operators new ways to analyse DNS root server reachability and latency. The release also includes API access to aggregated measurement results.",
+    "summary": "RootViz source code and daily datasets now available",
     "summarySource": "extractive",
     "clusterId": "f8df10fcfcd188a4",
     "lang": "en",
@@ -1284,7 +1284,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Guest Post: South Korea is testing post-quantum cryptography on live infrastructure, offering valuable lessons for network operators across the Asia Pacific region. For QUIC deployments, larger post-quantum handshakes could expose problems with load balancers, firewalls, and HTTP/3 that operators should start testing now.",
+    "summary": "What South Korea’s PQC pilots could teach Asia Pacific operators about QUIC",
     "summarySource": "extractive",
     "clusterId": "33760d494624d5c6",
     "lang": "en",
@@ -1317,7 +1317,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Create and manage data models in Splunk Enterprise Security Splunk",
+    "summary": "Create and manage data models in Splunk Enterprise Security - Splunk",
     "summarySource": "extractive",
     "clusterId": "bf1a41b6accdc7c5",
     "lang": "en",
@@ -1552,7 +1552,7 @@
     "topics": [],
     "tags": [],
     "categories": [
-      "research"
+      "tutorial"
     ],
     "audiences": [
       "global"
@@ -1698,8 +1698,7 @@
       "enterprise-security"
     ],
     "categories": [
-      "product-release",
-      "security"
+      "tutorial"
     ],
     "audiences": [
       "global"
@@ -1938,7 +1937,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Guest Post: SPF and DKIM can both pass while DMARC fails because authentication alone is not enough. Here's how to troubleshoot the failure.",
+    "summary": "Why SPF or DKIM can pass while DMARC fails",
     "summarySource": "extractive",
     "clusterId": "fc43b0be7681aed6",
     "lang": "en",
@@ -2432,8 +2431,7 @@
     "topics": [],
     "tags": [],
     "categories": [
-      "security",
-      "outage"
+      "security"
     ],
     "audiences": [
       "global"
@@ -2934,7 +2932,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "The 2027 APNIC Activity Plan is now available.",
+    "summary": "2027 Activity Plan published",
     "summarySource": "extractive",
     "clusterId": "e4e54bb494f75e94",
     "lang": "en",
@@ -3053,7 +3051,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Small AI inference deployments do not necessarily need the expensive network architecture of a large training cluster. When a model fits within each GPU server, existing data centre networks can often handle the workload with careful attention to uplinks, reverse proxies, model transfers, and QoS.",
+    "summary": "The model inside the server: Network design for inference on a few GPU nodes",
     "summarySource": "extractive",
     "clusterId": "b2444db8cb00572f",
     "lang": "en",
@@ -3109,7 +3107,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Guest Post: Installation is only the beginning of a successful solar PV project. Careful commissioning, ongoing monitoring, and learning how your system behaves are essential to achieving long-term reliability and resilience.",
+    "summary": "Solar PV for Internet resilience (Part 3): Installing and operating your system",
     "summarySource": "extractive",
     "clusterId": "667fc3472e291a81",
     "lang": "en",
@@ -11873,380 +11871,6 @@
     "lang": "en",
     "license": null,
     "attribution": "via Splunk Lantern (Google News)"
-  },
-  {
-    "id": "fdeae7bb039f782b",
-    "title": "Using AI to chart a course for our post-quantum migration",
-    "url": "https://blog.cloudflare.com/ai-driven-cryptography-discovery/",
-    "canonicalUrl": "https://blog.cloudflare.com/ai-driven-cryptography-discovery",
-    "source": {
-      "id": "cloudflare-blog",
-      "name": "Cloudflare Blog",
-      "homepage": "https://blog.cloudflare.com"
-    },
-    "author": "Tiago Silva",
-    "publishedAt": "2026-09-29T13:00:00+00:00",
-    "fetchedAt": "2026-09-29T17:24:37+00:00",
-    "topics": [],
-    "tags": [],
-    "categories": [
-      "tutorial"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "Using AI to chart a course for our post-quantum migration",
-    "summarySource": "extractive",
-    "clusterId": "fdeae7bb039f782b",
-    "lang": "en",
-    "license": null,
-    "attribution": "via Cloudflare Blog"
-  },
-  {
-    "id": "f1ff1c95f2bad8ea",
-    "title": "Enforce positive security with Cloudflare Application Profiles",
-    "url": "https://blog.cloudflare.com/application-profiles/",
-    "canonicalUrl": "https://blog.cloudflare.com/application-profiles",
-    "source": {
-      "id": "cloudflare-blog",
-      "name": "Cloudflare Blog",
-      "homepage": "https://blog.cloudflare.com"
-    },
-    "author": "Zhiyuan Zheng",
-    "publishedAt": "2026-09-29T13:00:00+00:00",
-    "fetchedAt": "2026-09-29T17:24:37+00:00",
-    "topics": [],
-    "tags": [],
-    "categories": [
-      "tutorial"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "Enforce positive security with Cloudflare Application Profiles",
-    "summarySource": "extractive",
-    "clusterId": "f1ff1c95f2bad8ea",
-    "lang": "en",
-    "license": null,
-    "attribution": "via Cloudflare Blog"
-  },
-  {
-    "id": "e8a54d503ecec13f",
-    "title": "Preventing quantum downgrade attacks against IPsec",
-    "url": "https://blog.cloudflare.com/ipsec-downgrade-protection/",
-    "canonicalUrl": "https://blog.cloudflare.com/ipsec-downgrade-protection",
-    "source": {
-      "id": "cloudflare-blog",
-      "name": "Cloudflare Blog",
-      "homepage": "https://blog.cloudflare.com"
-    },
-    "author": "Lina Baquero",
-    "publishedAt": "2026-09-29T13:00:00+00:00",
-    "fetchedAt": "2026-09-29T17:24:37+00:00",
-    "topics": [],
-    "tags": [],
-    "categories": [
-      "tutorial"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "Preventing quantum downgrade attacks against IPsec",
-    "summarySource": "extractive",
-    "clusterId": "e8a54d503ecec13f",
-    "lang": "en",
-    "license": null,
-    "attribution": "via Cloudflare Blog"
-  },
-  {
-    "id": "d385a22532007727",
-    "title": "Building a certificate authority for the whole Internet",
-    "url": "https://blog.cloudflare.com/cloudflare-certificate-authority/",
-    "canonicalUrl": "https://blog.cloudflare.com/cloudflare-certificate-authority",
-    "source": {
-      "id": "cloudflare-blog",
-      "name": "Cloudflare Blog",
-      "homepage": "https://blog.cloudflare.com"
-    },
-    "author": "Steve Goldsmith",
-    "publishedAt": "2026-09-29T13:00:00+00:00",
-    "fetchedAt": "2026-09-29T17:24:37+00:00",
-    "topics": [],
-    "tags": [],
-    "categories": [
-      "tutorial"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "Building a certificate authority for the whole Internet",
-    "summarySource": "extractive",
-    "clusterId": "d385a22532007727",
-    "lang": "en",
-    "license": null,
-    "attribution": "via Cloudflare Blog"
-  },
-  {
-    "id": "ab881b15a8c6e839",
-    "title": "Building a post-quantum certificate authority with Merkle Tree Certificates",
-    "url": "https://blog.cloudflare.com/pq-ca-with-mtcs/",
-    "canonicalUrl": "https://blog.cloudflare.com/pq-ca-with-mtcs",
-    "source": {
-      "id": "cloudflare-blog",
-      "name": "Cloudflare Blog",
-      "homepage": "https://blog.cloudflare.com"
-    },
-    "author": "Mari Galicer",
-    "publishedAt": "2026-09-29T13:00:00+00:00",
-    "fetchedAt": "2026-09-29T17:24:37+00:00",
-    "topics": [],
-    "tags": [],
-    "categories": [
-      "tutorial"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "Building a post-quantum certificate authority with Merkle Tree Certificates",
-    "summarySource": "extractive",
-    "clusterId": "ab881b15a8c6e839",
-    "lang": "en",
-    "license": null,
-    "attribution": "via Cloudflare Blog"
-  },
-  {
-    "id": "724cedcf62f5f5ac",
-    "title": "We tested our own WAF with frontier AI models. Here’s what we found",
-    "url": "https://blog.cloudflare.com/adaptive-ai-waf-testing/",
-    "canonicalUrl": "https://blog.cloudflare.com/adaptive-ai-waf-testing",
-    "source": {
-      "id": "cloudflare-blog",
-      "name": "Cloudflare Blog",
-      "homepage": "https://blog.cloudflare.com"
-    },
-    "author": "Kuber Nandwani",
-    "publishedAt": "2026-09-29T13:00:00+00:00",
-    "fetchedAt": "2026-09-29T17:24:37+00:00",
-    "topics": [],
-    "tags": [],
-    "categories": [
-      "tutorial"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "We tested our own WAF with frontier AI models. Here’s what we found",
-    "summarySource": "extractive",
-    "clusterId": "724cedcf62f5f5ac",
-    "lang": "en",
-    "license": null,
-    "attribution": "via Cloudflare Blog"
-  },
-  {
-    "id": "4f6b0652e0ee1176",
-    "title": "Adaptive application security for the AI era: how Cloudflare connects code, traffic, and intelligence to stop attacks",
-    "url": "https://blog.cloudflare.com/ai-era-framework/",
-    "canonicalUrl": "https://blog.cloudflare.com/ai-era-framework",
-    "source": {
-      "id": "cloudflare-blog",
-      "name": "Cloudflare Blog",
-      "homepage": "https://blog.cloudflare.com"
-    },
-    "author": "Christian Reilly",
-    "publishedAt": "2026-09-29T13:00:00+00:00",
-    "fetchedAt": "2026-09-29T17:24:37+00:00",
-    "topics": [],
-    "tags": [],
-    "categories": [
-      "tutorial"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "Adaptive application security for the AI era: how Cloudflare connects code, traffic, and intelligence to stop attacks",
-    "summarySource": "extractive",
-    "clusterId": "4f6b0652e0ee1176",
-    "lang": "en",
-    "license": null,
-    "attribution": "via Cloudflare Blog"
-  },
-  {
-    "id": "2ae657c3256a1a13",
-    "title": "Introducing Threat Signals: agentic skills for open-source threat intelligence, free for every Cloudflare account",
-    "url": "https://blog.cloudflare.com/threat-signals/",
-    "canonicalUrl": "https://blog.cloudflare.com/threat-signals",
-    "source": {
-      "id": "cloudflare-blog",
-      "name": "Cloudflare Blog",
-      "homepage": "https://blog.cloudflare.com"
-    },
-    "author": "Jacob Crisp",
-    "publishedAt": "2026-09-29T13:00:00+00:00",
-    "fetchedAt": "2026-09-29T17:24:37+00:00",
-    "topics": [],
-    "tags": [],
-    "categories": [
-      "tutorial"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "Introducing Threat Signals: agentic skills for open-source threat intelligence, free for every Cloudflare account",
-    "summarySource": "extractive",
-    "clusterId": "2ae657c3256a1a13",
-    "lang": "en",
-    "license": null,
-    "attribution": "via Cloudflare Blog"
-  },
-  {
-    "id": "0999f45f4e9f500e",
-    "title": "Is your domain using post-quantum encryption? Now you can see for yourself",
-    "url": "https://blog.cloudflare.com/post-quantum-visibility/",
-    "canonicalUrl": "https://blog.cloudflare.com/post-quantum-visibility",
-    "source": {
-      "id": "cloudflare-blog",
-      "name": "Cloudflare Blog",
-      "homepage": "https://blog.cloudflare.com"
-    },
-    "author": "Sharon Goldberg",
-    "publishedAt": "2026-09-29T13:00:00+00:00",
-    "fetchedAt": "2026-09-29T17:24:37+00:00",
-    "topics": [],
-    "tags": [],
-    "categories": [
-      "tutorial"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "Is your domain using post-quantum encryption? Now you can see for yourself",
-    "summarySource": "extractive",
-    "clusterId": "0999f45f4e9f500e",
-    "lang": "en",
-    "license": null,
-    "attribution": "via Cloudflare Blog"
-  },
-  {
-    "id": "6b9f69d0d98758b7",
-    "title": "Introducing the nDPI TCP Fingerprint: A Stable, Patent-Free Way to Fingerprint TCP Stacks",
-    "url": "https://ntop.org/introducing-the-ndpi-tcp-fingerprint-a-stable-patent-free-way-to-fingerprint-tcp-stacks/",
-    "canonicalUrl": "https://ntop.org/introducing-the-ndpi-tcp-fingerprint-a-stable-patent-free-way-to-fingerprint-tcp-stacks",
-    "source": {
-      "id": "ntop-blog",
-      "name": "ntop Blog",
-      "homepage": "https://www.ntop.org/blog"
-    },
-    "author": "admin",
-    "publishedAt": "2026-09-29T09:19:01+00:00",
-    "fetchedAt": "2026-11-03T22:44:56+00:00",
-    "topics": [],
-    "tags": [
-      "ntopng"
-    ],
-    "categories": [
-      "tutorial"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "Introducing the nDPI TCP Fingerprint: A Stable, Patent-Free Way to Fingerprint TCP Stacks",
-    "summarySource": "extractive",
-    "clusterId": "344edd6dd9fdf8ae",
-    "lang": "en",
-    "license": null,
-    "attribution": "via ntop Blog"
-  },
-  {
-    "id": "344edd6dd9fdf8ae",
-    "title": "Introducing the nDPI TCP Fingerprint: A Stable, Patent-Free Way to Fingerprint TCP Stacks",
-    "url": "https://www.ntop.org/introducing-the-ndpi-tcp-fingerprint-a-stable-patent-free-way-to-fingerprint-tcp-stacks/",
-    "canonicalUrl": "https://www.ntop.org/introducing-the-ndpi-tcp-fingerprint-a-stable-patent-free-way-to-fingerprint-tcp-stacks",
-    "source": {
-      "id": "ntop-blog",
-      "name": "ntop Blog",
-      "homepage": "https://www.ntop.org/blog"
-    },
-    "author": "admin",
-    "publishedAt": "2026-09-29T09:19:01+00:00",
-    "fetchedAt": "2026-09-29T11:54:29+00:00",
-    "topics": [],
-    "tags": [
-      "ntopng"
-    ],
-    "categories": [
-      "tutorial"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "Introducing the nDPI TCP Fingerprint: A Stable, Patent-Free Way to Fingerprint TCP Stacks",
-    "summarySource": "extractive",
-    "clusterId": "344edd6dd9fdf8ae",
-    "lang": "en",
-    "license": null,
-    "attribution": "via ntop Blog"
-  },
-  {
-    "id": "36492ceb7be09970",
-    "title": "OpenTelemetry as an Enterprise Data Asset - Snowflake",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1uLVJ3S2JpUThyRFRDYmNma1dIQVNnRkdRTjFtSlRHaFNkR0JuRkNkdUpfcUdla0xRdmZ3VEhWemRzNW9HU3RCeDJfQ1hlUFJhOWplYUc4UjNPNWpTdmVpRzN5WXNHLXl3dDZaOTROcVZESGlPUHVxZGZB?oc=5",
-    "canonicalUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1uLVJ3S2JpUThyRFRDYmNma1dIQVNnRkdRTjFtSlRHaFNkR0JuRkNkdUpfcUdla0xRdmZ3VEhWemRzNW9HU3RCeDJfQ1hlUFJhOWplYUc4UjNPNWpTdmVpRzN5WXNHLXl3dDZaOTROcVZESGlPUHVxZGZB?oc=5",
-    "source": {
-      "id": "gnews-opentelemetry-network",
-      "name": "Snowflake",
-      "homepage": "https://news.google.com/search?q=OpenTelemetry%20network"
-    },
-    "author": null,
-    "publishedAt": "2026-09-29T07:00:00+00:00",
-    "fetchedAt": "2026-12-20T03:04:41+00:00",
-    "topics": [
-      "network-observability"
-    ],
-    "tags": [
-      "opentelemetry"
-    ],
-    "categories": [
-      "news"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "OpenTelemetry as an Enterprise Data Asset - Snowflake",
-    "summarySource": "extractive",
-    "clusterId": "36492ceb7be09970",
-    "lang": "en",
-    "license": null,
-    "attribution": "via Snowflake (Google News)"
-  },
-  {
-    "id": "6bbf354314064a01",
-    "title": "(+) Studie: «Forgiftning» av KI-modeller truer påliteligheten - digi.no",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcFFfenNLNDZrNEhkSDFTcW5JU0pBc3Z0eHNnVWZ3bmdPa19UN2VzajZCRjZPREdab0JORHA2UU1FaTB5LWplVFU1VEtLT05rRk9tWVVZZk9iWTNIWVoxU3BoT3pTc1ZPUHJ1ZENWTnFqTkdOQ29nYWYzSk1fVEdITnB5d0Q5SllZZWpaRWRGMENKR1RCeW1TMTZLX19UT0hSRnlPUQ?oc=5",
-    "canonicalUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcFFfenNLNDZrNEhkSDFTcW5JU0pBc3Z0eHNnVWZ3bmdPa19UN2VzajZCRjZPREdab0JORHA2UU1FaTB5LWplVFU1VEtLT05rRk9tWVVZZk9iWTNIWVoxU3BoT3pTc1ZPUHJ1ZENWTnFqTkdOQ29nYWYzSk1fVEdITnB5d0Q5SllZZWpaRWRGMENKR1RCeW1TMTZLX19UT0hSRnlPUQ?oc=5",
-    "source": {
-      "id": "gnews-splunk-nordics-no",
-      "name": "digi.no",
-      "homepage": "https://news.google.com/"
-    },
-    "author": null,
-    "publishedAt": "2026-09-29T06:32:32+00:00",
-    "fetchedAt": "2026-12-27T03:44:53+00:00",
-    "topics": [],
-    "tags": [],
-    "categories": [
-      "news"
-    ],
-    "audiences": [
-      "global",
-      "nordics",
-      "nordics-no"
-    ],
-    "summary": "(+) Studie: «Forgiftning» av KI-modeller truer påliteligheten - digi.no",
-    "summarySource": "extractive",
-    "clusterId": "6bbf354314064a01",
-    "lang": "en",
-    "license": null,
-    "attribution": "via digi.no (Google News)"
   },
   {
     "id": "6ae37150f8034b95",
