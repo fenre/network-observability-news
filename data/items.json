@@ -20,7 +20,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "In 2026, PQC moved closer to real networks and started appearing in DNSSEC, TLS handshakes, and vendor pilots. These three posts examine what that means for operators.",
+    "summary": "Three of the best: Post-quantum cryptography",
     "summarySource": "extractive",
     "clusterId": "d53d43370d65143d",
     "lang": "en",
@@ -261,7 +261,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Guest Post: When an AI model outgrows a single GPU server, adding a high-performance network isn’t necessarily the first step. Understanding how the model is split, measuring its performance, and scaling progressively can help you decide when standard Ethernet is enough and when RDMA becomes necessary.",
+    "summary": "When does a small GPU cluster need RDMA? RoCE on a single switch",
     "summarySource": "extractive",
     "clusterId": "7341ff51a0a72a3b",
     "lang": "en",
@@ -384,7 +384,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Observing BGP During the November RPKI Incident",
+    "summary": "Thousands of previously Invalid routes suddenly became visible in BGP during the RIPE NCC’s RPKI incident on 18 November. Others disappeared from view altogether. We take a closer look at what this has to tell us about the role of RPKI in the stability of Internet routing.",
     "summarySource": "extractive",
     "clusterId": "8116624dba7e9e75",
     "lang": "en",
@@ -903,7 +903,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Guest Post: SIDN Labs has released the RootViz source code and daily datasets, giving researchers and network operators new ways to analyse DNS root server reachability and latency. The release also includes API access to aggregated measurement results.",
+    "summary": "RootViz source code and daily datasets now available",
     "summarySource": "extractive",
     "clusterId": "f8df10fcfcd188a4",
     "lang": "en",
@@ -1294,6 +1294,34 @@
     "attribution": "via Cisco Networking Blog"
   },
   {
+    "id": "d791ee6ed0ed1b3d",
+    "title": "Engineering for Continuity in RPKI Certification",
+    "url": "https://labs.ripe.net/author/job/engineering-for-continuity-in-rpki-certification/",
+    "canonicalUrl": "https://labs.ripe.net/author/job/engineering-for-continuity-in-rpki-certification",
+    "source": {
+      "id": "ripe-labs",
+      "name": "RIPE Labs",
+      "homepage": "https://labs.ripe.net"
+    },
+    "author": "Job Snijders",
+    "publishedAt": "2026-12-09T14:00:37+00:00",
+    "fetchedAt": "2026-12-31T13:44:23+00:00",
+    "topics": [],
+    "tags": [],
+    "categories": [
+      "standards"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "On 18 November 2026 the RIPE NCC published a renewed RPKI Trust Anchor certificate before the start of its usability period. Some validators fell back to a previously fetched, still-valid certificate. Others rejected the entire RIPE NCC RPKI hierarchy.",
+    "summarySource": "extractive",
+    "clusterId": "d791ee6ed0ed1b3d",
+    "lang": "en",
+    "license": null,
+    "attribution": "via RIPE Labs"
+  },
+  {
     "id": "b7804f40c809e947",
     "title": "Why Cloudflare supports Freedom House's Freedom on the Net",
     "url": "https://blog.cloudflare.com/freedom-on-the-net/",
@@ -1435,7 +1463,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Guest Post: South Korea is testing post-quantum cryptography on live infrastructure, offering valuable lessons for network operators across the Asia Pacific region. For QUIC deployments, larger post-quantum handshakes could expose problems with load balancers, firewalls, and HTTP/3 that operators should start testing now.",
+    "summary": "What South Korea’s PQC pilots could teach Asia Pacific operators about QUIC",
     "summarySource": "extractive",
     "clusterId": "33760d494624d5c6",
     "lang": "en",
@@ -1703,7 +1731,7 @@
     "topics": [],
     "tags": [],
     "categories": [
-      "research"
+      "tutorial"
     ],
     "audiences": [
       "global"
@@ -1766,7 +1794,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Dangling DNS in DMARC: An Expired Reporting Endpoint for 80 Dutch Organisations",
+    "summary": "While scanning Dutch domains, we found 80 DMARC records pointing to the same reporting address on an expired domain. We registered the domain and began receiving reports. Here’s what they revealed.",
     "summarySource": "extractive",
     "clusterId": "750d210bfab280b5",
     "lang": "en",
@@ -1849,8 +1877,7 @@
       "enterprise-security"
     ],
     "categories": [
-      "product-release",
-      "security"
+      "tutorial"
     ],
     "audiences": [
       "global"
@@ -1891,6 +1918,35 @@
     "lang": "en",
     "license": null,
     "attribution": "via Cisco Blogs — Splunk"
+  },
+  {
+    "id": "371b29bf25f1d255",
+    "title": "Introducing Registry Check: A Simpler Way to Keep Registry Information Accurate",
+    "url": "https://labs.ripe.net/author/smahena-amakran/introducing-registry-check-a-simpler-way-to-keep-registry-information-accurate/",
+    "canonicalUrl": "https://labs.ripe.net/author/smahena-amakran/introducing-registry-check-a-simpler-way-to-keep-registry-information-accurate",
+    "source": {
+      "id": "ripe-labs",
+      "name": "RIPE Labs",
+      "homepage": "https://labs.ripe.net"
+    },
+    "author": "Smahena Amakran",
+    "publishedAt": "2026-12-07T13:49:10+00:00",
+    "fetchedAt": "2026-12-31T13:44:23+00:00",
+    "topics": [],
+    "tags": [],
+    "categories": [
+      "product-release",
+      "standards"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "Registry Check, now available in the LIR Portal, lets invited RIPE NCC members review and confirm their details in their own time. The goal: less time arranging checks, an easier process for members, and a RIPE Registry that stays accurate and up to date.",
+    "summarySource": "extractive",
+    "clusterId": "371b29bf25f1d255",
+    "lang": "en",
+    "license": null,
+    "attribution": "via RIPE Labs"
   },
   {
     "id": "346e998242067093",
@@ -2089,7 +2145,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Guest Post: SPF and DKIM can both pass while DMARC fails because authentication alone is not enough. Here's how to troubleshoot the failure.",
+    "summary": "Why SPF or DKIM can pass while DMARC fails",
     "summarySource": "extractive",
     "clusterId": "fc43b0be7681aed6",
     "lang": "en",
@@ -2153,6 +2209,34 @@
     "lang": "en",
     "license": null,
     "attribution": "via Cloudflare Blog"
+  },
+  {
+    "id": "15ea3bbd8bc61469",
+    "title": "What the RETN Order Exposes",
+    "url": "https://labs.ripe.net/author/remco-van-mook/what-the-retn-order-exposes/",
+    "canonicalUrl": "https://labs.ripe.net/author/remco-van-mook/what-the-retn-order-exposes",
+    "source": {
+      "id": "ripe-labs",
+      "name": "RIPE Labs",
+      "homepage": "https://labs.ripe.net"
+    },
+    "author": "Remco van Mook",
+    "publishedAt": "2026-12-03T09:38:12+00:00",
+    "fetchedAt": "2026-12-31T13:44:23+00:00",
+    "topics": [],
+    "tags": [],
+    "categories": [
+      "standards"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "On 27 November the US Department of Commerce filed an order that bars RETN (AS9002) from providing transit, peering, exchange access and BGP routing in the US or to US persons from 1 January 2027. I want to look at what follows from it and what it shows about how exposed the rest of us are.",
+    "summarySource": "extractive",
+    "clusterId": "15ea3bbd8bc61469",
+    "lang": "en",
+    "license": null,
+    "attribution": "via RIPE Labs"
   },
   {
     "id": "2daf101270818382",
@@ -2613,8 +2697,7 @@
     "topics": [],
     "tags": [],
     "categories": [
-      "security",
-      "outage"
+      "security"
     ],
     "audiences": [
       "global"
@@ -3145,7 +3228,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "The 2027 APNIC Activity Plan is now available.",
+    "summary": "2027 Activity Plan published",
     "summarySource": "extractive",
     "clusterId": "e4e54bb494f75e94",
     "lang": "en",
@@ -3264,7 +3347,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Small AI inference deployments do not necessarily need the expensive network architecture of a large training cluster. When a model fits within each GPU server, existing data centre networks can often handle the workload with careful attention to uplinks, reverse proxies, model transfers, and QoS.",
+    "summary": "The model inside the server: Network design for inference on a few GPU nodes",
     "summarySource": "extractive",
     "clusterId": "b2444db8cb00572f",
     "lang": "en",
@@ -3468,7 +3551,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Would You Have Noticed? A Blind Test of BGP Anomaly Detection",
+    "summary": "We built a BGP anomaly detector on public RIPE RIS data and tested it on the 2025 Iberian blackout and in a blind test with a network's operations team. It holds up within one network, but not across networks of different shapes. We describe the results and ask for operator input.",
     "summarySource": "extractive",
     "clusterId": "cae25aa55d97cfed",
     "lang": "en",
@@ -3602,7 +3685,7 @@
       "homepage": "https://news.google.com/search?q=Splunk%20Enterprise%20Security"
     },
     "author": null,
-    "publishedAt": "2026-11-20T08:50:31+00:00",
+    "publishedAt": "2026-11-20T08:00:00+00:00",
     "fetchedAt": "2026-11-20T23:32:02+00:00",
     "topics": [
       "splunk"
@@ -3649,6 +3732,36 @@
     "lang": "en",
     "license": null,
     "attribution": "via Cloudflare Blog"
+  },
+  {
+    "id": "05676ae8b52f819a",
+    "title": "Is It the Network or the Website?",
+    "url": "https://labs.ripe.net/author/ciprian-lucanu/is-it-the-network-or-the-website/",
+    "canonicalUrl": "https://labs.ripe.net/author/ciprian-lucanu/is-it-the-network-or-the-website",
+    "source": {
+      "id": "ripe-labs",
+      "name": "RIPE Labs",
+      "homepage": "https://labs.ripe.net"
+    },
+    "author": "Ciprian Lucanu",
+    "publishedAt": "2026-11-19T09:57:50+00:00",
+    "fetchedAt": "2026-12-31T13:44:23+00:00",
+    "topics": [
+      "network-observability"
+    ],
+    "tags": [],
+    "categories": [
+      "standards"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "Some visitors couldn't open a US school's website. Packet captures showed a mobile carrier forging TLS replies and a VPN refusing DNS lookups, both because the domain was on a reputation blocklist. With a credit grant from RIPE Atlas, we checked DNS and TLS from 45 probes inside 21 US ISPs.",
+    "summarySource": "extractive",
+    "clusterId": "05676ae8b52f819a",
+    "lang": "en",
+    "license": null,
+    "attribution": "via RIPE Labs"
   },
   {
     "id": "776f5ce51945a1b4",
@@ -3828,6 +3941,34 @@
     "lang": "en",
     "license": null,
     "attribution": "via Cloudflare Blog"
+  },
+  {
+    "id": "3749ee056c29fa76",
+    "title": "Who’s Delivering GTA 6? A RIPE Atlas Measurement Story",
+    "url": "https://labs.ripe.net/author/emileaben/whos-delivering-gta-6-a-ripe-atlas-measurement-story/",
+    "canonicalUrl": "https://labs.ripe.net/author/emileaben/whos-delivering-gta-6-a-ripe-atlas-measurement-story",
+    "source": {
+      "id": "ripe-labs",
+      "name": "RIPE Labs",
+      "homepage": "https://labs.ripe.net"
+    },
+    "author": "Emile Aben",
+    "publishedAt": "2026-11-18T13:48:32+00:00",
+    "fetchedAt": "2026-12-31T13:44:23+00:00",
+    "topics": [],
+    "tags": [],
+    "categories": [
+      "standards"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "How do you deliver a 200 GB game to millions of players? As GTA 6 pre-loads got underway last week, we turned to RIPE Atlas to examine how DNS and content delivery networks help PlayStation and Xbox share the load.",
+    "summarySource": "extractive",
+    "clusterId": "3749ee056c29fa76",
+    "lang": "en",
+    "license": null,
+    "attribution": "via RIPE Labs"
   },
   {
     "id": "d3bb4231a0289eec",
@@ -8935,12 +9076,12 @@
   },
   {
     "id": "4f398ea0df833203",
-    "title": "Troubleshoot Splunk AI Assistant | Splunk Enterprise, Splunk Cloud Platform (last updated 2026-10-15T00:28:12.903Z) - Splunk",
+    "title": "Troubleshoot Splunk AI Assistant | Splunk Enterprise, Splunk Cloud Platform (last updated 2026-10-15T00:28:12.903Z) - Splunk Docs",
     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWWxqMEcxOVFnaWdHZWFPZmVJd0xHekU4TzM1TXNwWTl4SDFtTHhLYlRBdW5XVnlKclhiOGU2OUFwNXFkaXJsVC1FM3J5a3JlekFRc0h6eFIyelFVallZc0N3MEx0ZEhia2NzM1dSaFZaVDdiU2xLWTYtZVZJU3dIaDdrUUFRZTJuZ2JJMVlGLTdrUlZIZWZPUk9HWWRNeUIxWFhrZHdJM0xlUzF6ekt3bDhrUm80Q1BMRmVIZVFMYjA3Z09sVlUtNXltYW1HRFg2QTVNTg?oc=5",
     "canonicalUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWWxqMEcxOVFnaWdHZWFPZmVJd0xHekU4TzM1TXNwWTl4SDFtTHhLYlRBdW5XVnlKclhiOGU2OUFwNXFkaXJsVC1FM3J5a3JlekFRc0h6eFIyelFVallZc0N3MEx0ZEhia2NzM1dSaFZaVDdiU2xLWTYtZVZJU3dIaDdrUUFRZTJuZ2JJMVlGLTdrUlZIZWZPUk9HWWRNeUIxWFhrZHdJM0xlUzF6ekt3bDhrUm80Q1BMRmVIZVFMYjA3Z09sVlUtNXltYW1HRFg2QTVNTg?oc=5",
     "source": {
       "id": "gnews-splunk-blog",
-      "name": "Splunk",
+      "name": "Splunk Docs",
       "homepage": "https://www.splunk.com/en_us/blog"
     },
     "author": null,
@@ -8956,12 +9097,12 @@
     "audiences": [
       "global"
     ],
-    "summary": "Troubleshoot Splunk AI Assistant | Splunk Enterprise, Splunk Cloud Platform (last updated 2026-10-15T00:28:12.903Z) Splunk",
+    "summary": "Troubleshoot Splunk AI Assistant | Splunk Enterprise, Splunk Cloud Platform (last updated 2026-10-15T00:28:12.903Z) Splunk Docs",
     "summarySource": "extractive",
     "clusterId": "4f398ea0df833203",
     "lang": "en",
     "license": null,
-    "attribution": "via Splunk (Google News)"
+    "attribution": "via Splunk Docs (Google News)"
   },
   {
     "id": "d99ce6561eba5656",
@@ -10669,230 +10810,6 @@
     "summary": "Streamline: custom video pipelines with Cloudflare Stream and Workers",
     "summarySource": "extractive",
     "clusterId": "429215ba772b9078",
-    "lang": "en",
-    "license": null,
-    "attribution": "via Cloudflare Blog"
-  },
-  {
-    "id": "5282f8714e4cbe00",
-    "title": "Introducing Web Search API via AI Gateway",
-    "url": "https://blog.cloudflare.com/introducing-web-search-api/",
-    "canonicalUrl": "https://blog.cloudflare.com/introducing-web-search-api",
-    "source": {
-      "id": "cloudflare-blog",
-      "name": "Cloudflare Blog",
-      "homepage": "https://blog.cloudflare.com"
-    },
-    "author": "Gabriel Massadas",
-    "publishedAt": "2026-10-02T13:28:10+00:00",
-    "fetchedAt": "2026-10-02T17:11:08+00:00",
-    "topics": [],
-    "tags": [],
-    "categories": [
-      "tutorial"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "Introducing Web Search API via AI Gateway",
-    "summarySource": "extractive",
-    "clusterId": "5282f8714e4cbe00",
-    "lang": "en",
-    "license": null,
-    "attribution": "via Cloudflare Blog"
-  },
-  {
-    "id": "c5769abc90da248d",
-    "title": "2026 Birthday week: network performance update",
-    "url": "https://blog.cloudflare.com/network-performance-birthday-week-2026/",
-    "canonicalUrl": "https://blog.cloudflare.com/network-performance-birthday-week-2026",
-    "source": {
-      "id": "cloudflare-blog",
-      "name": "Cloudflare Blog",
-      "homepage": "https://blog.cloudflare.com"
-    },
-    "author": "Lai Yi Ohlsen",
-    "publishedAt": "2026-10-02T13:00:00+00:00",
-    "fetchedAt": "2026-10-02T17:11:08+00:00",
-    "topics": [],
-    "tags": [],
-    "categories": [
-      "tutorial"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "2026 Birthday week: network performance update",
-    "summarySource": "extractive",
-    "clusterId": "c5769abc90da248d",
-    "lang": "en",
-    "license": null,
-    "attribution": "via Cloudflare Blog"
-  },
-  {
-    "id": "bc7eda42cb3f75f7",
-    "title": "Introducing Cloudflare Traces: follow requests through our entire platform",
-    "url": "https://blog.cloudflare.com/cloudflare-tracing/",
-    "canonicalUrl": "https://blog.cloudflare.com/cloudflare-tracing",
-    "source": {
-      "id": "cloudflare-blog",
-      "name": "Cloudflare Blog",
-      "homepage": "https://blog.cloudflare.com"
-    },
-    "author": "Daniel Walsh",
-    "publishedAt": "2026-10-02T13:00:00+00:00",
-    "fetchedAt": "2026-10-02T17:11:08+00:00",
-    "topics": [],
-    "tags": [],
-    "categories": [
-      "tutorial"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "Introducing Cloudflare Traces: follow requests through our entire platform",
-    "summarySource": "extractive",
-    "clusterId": "bc7eda42cb3f75f7",
-    "lang": "en",
-    "license": null,
-    "attribution": "via Cloudflare Blog"
-  },
-  {
-    "id": "72f49031912f98c0",
-    "title": "Updates on our pledge to make Cloudflare features accessible to everyone",
-    "url": "https://blog.cloudflare.com/enterprise-for-all-update/",
-    "canonicalUrl": "https://blog.cloudflare.com/enterprise-for-all-update",
-    "source": {
-      "id": "cloudflare-blog",
-      "name": "Cloudflare Blog",
-      "homepage": "https://blog.cloudflare.com"
-    },
-    "author": "Chase Catelli",
-    "publishedAt": "2026-10-02T13:00:00+00:00",
-    "fetchedAt": "2026-10-02T17:11:08+00:00",
-    "topics": [],
-    "tags": [],
-    "categories": [
-      "tutorial"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "Updates on our pledge to make Cloudflare features accessible to everyone",
-    "summarySource": "extractive",
-    "clusterId": "72f49031912f98c0",
-    "lang": "en",
-    "license": null,
-    "attribution": "via Cloudflare Blog"
-  },
-  {
-    "id": "5e1d1c7f45993a25",
-    "title": "Announcing Cloudflare OHTTP Gateway – expanding access to Cloudflare’s privacy-preserving infrastructure",
-    "url": "https://blog.cloudflare.com/announcing-cloudflare-ohttp-gateway/",
-    "canonicalUrl": "https://blog.cloudflare.com/announcing-cloudflare-ohttp-gateway",
-    "source": {
-      "id": "cloudflare-blog",
-      "name": "Cloudflare Blog",
-      "homepage": "https://blog.cloudflare.com"
-    },
-    "author": "Akshat Mahajan",
-    "publishedAt": "2026-10-02T13:00:00+00:00",
-    "fetchedAt": "2026-10-02T17:11:08+00:00",
-    "topics": [],
-    "tags": [],
-    "categories": [
-      "product-release"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "Announcing Cloudflare OHTTP Gateway – expanding access to Cloudflare’s privacy-preserving infrastructure",
-    "summarySource": "extractive",
-    "clusterId": "5e1d1c7f45993a25",
-    "lang": "en",
-    "license": null,
-    "attribution": "via Cloudflare Blog"
-  },
-  {
-    "id": "3836babc9c5a1ca6",
-    "title": "Follow the thread: a new dashboard to investigate account abuse",
-    "url": "https://blog.cloudflare.com/account-abuse-protection-dashboard/",
-    "canonicalUrl": "https://blog.cloudflare.com/account-abuse-protection-dashboard",
-    "source": {
-      "id": "cloudflare-blog",
-      "name": "Cloudflare Blog",
-      "homepage": "https://blog.cloudflare.com"
-    },
-    "author": "Nicole Justus",
-    "publishedAt": "2026-10-02T13:00:00+00:00",
-    "fetchedAt": "2026-10-02T17:11:08+00:00",
-    "topics": [],
-    "tags": [],
-    "categories": [
-      "tutorial"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "Follow the thread: a new dashboard to investigate account abuse",
-    "summarySource": "extractive",
-    "clusterId": "3836babc9c5a1ca6",
-    "lang": "en",
-    "license": null,
-    "attribution": "via Cloudflare Blog"
-  },
-  {
-    "id": "34c5734222cd3ed3",
-    "title": "Protected Quick Tunnels: simple accountless authentication for your next dev project",
-    "url": "https://blog.cloudflare.com/protected-quick-tunnels/",
-    "canonicalUrl": "https://blog.cloudflare.com/protected-quick-tunnels",
-    "source": {
-      "id": "cloudflare-blog",
-      "name": "Cloudflare Blog",
-      "homepage": "https://blog.cloudflare.com"
-    },
-    "author": "Alessandro Frigerio",
-    "publishedAt": "2026-10-02T13:00:00+00:00",
-    "fetchedAt": "2026-10-02T17:11:08+00:00",
-    "topics": [],
-    "tags": [],
-    "categories": [
-      "tutorial"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "Protected Quick Tunnels: simple accountless authentication for your next dev project",
-    "summarySource": "extractive",
-    "clusterId": "34c5734222cd3ed3",
-    "lang": "en",
-    "license": null,
-    "attribution": "via Cloudflare Blog"
-  },
-  {
-    "id": "19ec3340e630282c",
-    "title": "Building for good: How civil society organizations are automating on Cloudflare",
-    "url": "https://blog.cloudflare.com/civil-society-automation/",
-    "canonicalUrl": "https://blog.cloudflare.com/civil-society-automation",
-    "source": {
-      "id": "cloudflare-blog",
-      "name": "Cloudflare Blog",
-      "homepage": "https://blog.cloudflare.com"
-    },
-    "author": "Jocelyn Woolbright",
-    "publishedAt": "2026-10-02T13:00:00+00:00",
-    "fetchedAt": "2026-10-02T17:11:08+00:00",
-    "topics": [],
-    "tags": [],
-    "categories": [
-      "tutorial"
-    ],
-    "audiences": [
-      "global"
-    ],
-    "summary": "Building for good: How civil society organizations are automating on Cloudflare",
-    "summarySource": "extractive",
-    "clusterId": "19ec3340e630282c",
     "lang": "en",
     "license": null,
     "attribution": "via Cloudflare Blog"
