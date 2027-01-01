@@ -380,11 +380,11 @@
       "splunk"
     ],
     "tags": [
-      "splunk-enterprise",
-      "splunk-cloud",
       "10.4",
+      "dashboard-studio",
       "federated-search",
-      "dashboard-studio"
+      "splunk-cloud",
+      "splunk-enterprise"
     ],
     "categories": [
       "product-release"
@@ -431,12 +431,12 @@
   },
   {
     "id": "0de63ac87b808a57",
-    "title": "MCP Server release notes - Splunk Docs",
+    "title": "MCP Server release notes - Splunk",
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQT28wNzVaRm5KdzNzWkE5MnRIQmg0NDhlR0l5Vk9GT2VtS0ZFdW5tZTFob1phd3RUNHpfNXhkOThHWEJIWWVGQlhOX3lpUHRHSkJ5WTZkMUdrbHozak9zSHl1REdvVFZRaFVfYndGb3NpWVp4VEhSSVpYdzFVMGR6UkxjUGlCYVo3MWhjdmsxSHp4YnlTZkxxNA?oc=5",
     "canonicalUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQT28wNzVaRm5KdzNzWkE5MnRIQmg0NDhlR0l5Vk9GT2VtS0ZFdW5tZTFob1phd3RUNHpfNXhkOThHWEJIWWVGQlhOX3lpUHRHSkJ5WTZkMUdrbHozak9zSHl1REdvVFZRaFVfYndGb3NpWVp4VEhSSVpYdzFVMGR6UkxjUGlCYVo3MWhjdmsxSHp4YnlTZkxxNA?oc=5",
     "source": {
       "id": "gnews-splunk-blog",
-      "name": "Splunk Docs",
+      "name": "Splunk",
       "homepage": "https://www.splunk.com/en_us/blog"
     },
     "author": null,
@@ -452,12 +452,12 @@
     "audiences": [
       "global"
     ],
-    "summary": "MCP Server release notes Splunk Docs",
+    "summary": "MCP Server release notes Splunk",
     "summarySource": "extractive",
     "clusterId": "0de63ac87b808a57",
     "lang": "en",
     "license": null,
-    "attribution": "via Splunk Docs (Google News)"
+    "attribution": "via Splunk (Google News)"
   },
   {
     "id": "ff695bbf039f185f",
@@ -1354,6 +1354,39 @@
     ]
   },
   {
+    "id": "5ee709e0262e5624",
+    "title": "Specify the time to run detections in Splunk Enterprise Security - Splunk",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPLTBOODJMaENyT2ZyTFNRakZ1bGg1QkNOR24yaVZMal9GMGxOOVRybHBid2J0QXlkOEIwRTVIVE5ZblM3WDE3VklEQmdvZHlXbDlIWjdOMkRjTG5KWjkzZ1F4NnAyQUswR0V6UWEyRXBPZWFLMW9neFNFRGZiRWtnb0FtM25RSDZPWFM0bFozSG8yc2NHcHhHZlJQWWNZcXNfQndNNUItSWUzSm10LUs0UnRnbTZTSXhaNmlfdm12U1I5VVEtXzdJMGxfWUZpQVFxeXZoamtXTTl4bWVKNVdj?oc=5",
+    "canonicalUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPLTBOODJMaENyT2ZyTFNRakZ1bGg1QkNOR24yaVZMal9GMGxOOVRybHBid2J0QXlkOEIwRTVIVE5ZblM3WDE3VklEQmdvZHlXbDlIWjdOMkRjTG5KWjkzZ1F4NnAyQUswR0V6UWEyRXBPZWFLMW9neFNFRGZiRWtnb0FtM25RSDZPWFM0bFozSG8yc2NHcHhHZlJQWWNZcXNfQndNNUItSWUzSm10LUs0UnRnbTZTSXhaNmlfdm12U1I5VVEtXzdJMGxfWUZpQVFxeXZoamtXTTl4bWVKNVdj?oc=5",
+    "source": {
+      "id": "gnews-splunk-blog",
+      "name": "Splunk",
+      "homepage": "https://www.splunk.com/en_us/blog"
+    },
+    "author": null,
+    "publishedAt": "2026-12-09T08:00:00+00:00",
+    "fetchedAt": "2027-01-01T14:17:57+00:00",
+    "topics": [
+      "splunk"
+    ],
+    "tags": [
+      "enterprise-security"
+    ],
+    "categories": [
+      "product-release",
+      "security"
+    ],
+    "audiences": [
+      "global"
+    ],
+    "summary": "Specify the time to run detections in Splunk Enterprise Security Splunk",
+    "summarySource": "extractive",
+    "clusterId": "5ee709e0262e5624",
+    "lang": "en",
+    "license": null,
+    "attribution": "via Splunk (Google News)"
+  },
+  {
     "id": "09f22d91dcb2e4d7",
     "title": "Overview of threat intelligence in Splunk Enterprise Security - Splunk",
     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE53ZEdWZHV6bXplUDlqbXVLbDNnLUwtSk9TRElqdGNmQ3Y1MmZEMXZ6SVpPanc5bDFnZjZ2QTgyNjU4Sjh6Rnk4WFI2QVljWDRlek5MUjJ0enliUUFYWnI4cHhoTzRoNzB3SnV1MlEzM0tzZw?oc=5",
@@ -1647,7 +1680,7 @@
     "topics": [],
     "tags": [],
     "categories": [
-      "research"
+      "tutorial"
     ],
     "audiences": [
       "global"
@@ -1793,8 +1826,7 @@
       "enterprise-security"
     ],
     "categories": [
-      "product-release",
-      "security"
+      "tutorial"
     ],
     "audiences": [
       "global"
@@ -2529,8 +2561,7 @@
     "topics": [],
     "tags": [],
     "categories": [
-      "security",
-      "outage"
+      "security"
     ],
     "audiences": [
       "global"
@@ -3052,17 +3083,21 @@
     "author": "Bartłomiej Płotka (@bwplotka), Jan Fajerski (@jan--f)",
     "publishedAt": "2026-11-26T00:00:00+00:00",
     "fetchedAt": "2026-11-30T17:57:57+00:00",
-    "topics": [],
+    "topics": [
+      "network-observability"
+    ],
     "tags": [
       "grafana"
     ],
     "categories": [
-      "news"
+      "product-release",
+      "tutorial",
+      "research"
     ],
     "audiences": [
       "global"
     ],
-    "summary": "Exploring Distributed Prometheus.rs: Horizontally Scalable Metrics in Rust",
+    "summary": "At the November 2026 Prometheus DevSummit , the Prometheus community reached consensus on PROM-116: Horizontally scalable Prometheus in Rust and merged the proposal. Let's get the most important expectation straight right at the top. No, Prometheus is not being rewritten in Rust next month, and Go prometheus/prometheus is not going anywhere.",
     "summarySource": "extractive",
     "clusterId": "ed118398e6d6a3f3",
     "lang": "en",
@@ -9006,8 +9041,7 @@
     "publishedAt": "2026-10-13T07:00:00+00:00",
     "fetchedAt": "2026-10-14T10:57:42+00:00",
     "topics": [
-      "splunk",
-      "cisco-data-fabric"
+      "splunk"
     ],
     "tags": [],
     "categories": [
@@ -9016,7 +9050,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Warning: Multiple Vulnerabilities in Splunk Enterprise including critical RCE, Patch Immediately! CCB Belgium",
+    "summary": "Warning: Multiple Vulnerabilities in Splunk Enterprise including critical RCE, Patch Immediately! - CCB Belgium",
     "summarySource": "extractive",
     "clusterId": "b82b48ea6c29de92",
     "lang": "en",
@@ -9194,7 +9228,7 @@
     ],
     "summary": "Prometheus and OpenTelemetry interoperability in 2026: Survey results",
     "summarySource": "extractive",
-    "clusterId": "9f4e954020b92b37",
+    "clusterId": "6421a883222beb21",
     "lang": "en",
     "license": null,
     "attribution": "via OpenTelemetry Blog"
