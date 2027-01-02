@@ -380,11 +380,11 @@
       "splunk"
     ],
     "tags": [
-      "splunk-enterprise",
-      "splunk-cloud",
       "10.4",
+      "dashboard-studio",
       "federated-search",
-      "dashboard-studio"
+      "splunk-cloud",
+      "splunk-enterprise"
     ],
     "categories": [
       "product-release"
@@ -1680,7 +1680,7 @@
     "topics": [],
     "tags": [],
     "categories": [
-      "research"
+      "tutorial"
     ],
     "audiences": [
       "global"
@@ -1826,8 +1826,7 @@
       "enterprise-security"
     ],
     "categories": [
-      "product-release",
-      "security"
+      "tutorial"
     ],
     "audiences": [
       "global"
@@ -2562,8 +2561,7 @@
     "topics": [],
     "tags": [],
     "categories": [
-      "security",
-      "outage"
+      "security"
     ],
     "audiences": [
       "global"
@@ -5729,7 +5727,7 @@
       "global",
       "nordics"
     ],
-    "summary": "Cisco Systems (CSCO): Company Profile, Stock Price, News, Rankings - Fortune",
+    "summary": "Cisco Systems (CSCO): Company Profile, Stock Price, News, Rankings Fortune",
     "summarySource": "extractive",
     "clusterId": "136404d5681ce3d9",
     "lang": "en",
@@ -9039,7 +9037,8 @@
     "publishedAt": "2026-10-13T07:00:00+00:00",
     "fetchedAt": "2026-10-14T10:57:42+00:00",
     "topics": [
-      "splunk"
+      "splunk",
+      "cisco-data-fabric"
     ],
     "tags": [],
     "categories": [
@@ -9048,7 +9047,7 @@
     "audiences": [
       "global"
     ],
-    "summary": "Warning: Multiple Vulnerabilities in Splunk Enterprise including critical RCE, Patch Immediately! - CCB Belgium",
+    "summary": "Warning: Multiple Vulnerabilities in Splunk Enterprise including critical RCE, Patch Immediately! CCB Belgium",
     "summarySource": "extractive",
     "clusterId": "b82b48ea6c29de92",
     "lang": "en",
